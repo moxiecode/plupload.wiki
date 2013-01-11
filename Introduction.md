@@ -7,7 +7,7 @@ Historically Plupload comes from dark and hostile age of no HTML5, hence all the
 * [Structure](#structure)
 * [Support](#support)
 * [Contributing](#contribute)
-* [Contact](http://www.moxiecode.com/contact.php)
+* [Contact Us](http://www.moxiecode.com/contact.php)
 
 <a name="backstory" />
 ### Backstory
