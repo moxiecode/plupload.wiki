@@ -21,7 +21,7 @@ It was very logical that developers started to look for alternatives and writing
 
 Currently Plupload may be considered as consisting of three parts: low-level pollyfills, Plupload API and Widgets (UI and Queue). Initially Widgets were meant to only serve as examples to the API, but quickly formed into fully-functional API implementations that now come bundled with the Plupload API. This has been a source for multiple misconceptions about the API as Widgets were easily mistaken for the Plupload itself, while they are only implementations. Such as any of you can build by yourself out of the API.
 
-* [Low-level pollyfills (mOxie)](https://github.com/moxiecode/moxie) - have their own [code base](https://github.com/moxiecode/moxie) and [documentation](https://github.com/moxiecode/moxie/wiki) on gitHub.
+* [Low-level pollyfills (mOxie)](https://github.com/moxiecode/moxie) - have their own [code base](https://github.com/moxiecode/moxie) and [documentation](https://github.com/moxiecode/moxie/wiki) on GitHub.
 * [Plupload API]()
 * [UI Widget]()
 * [Queue Widget]()
@@ -31,7 +31,7 @@ Currently Plupload may be considered as consisting of three parts: low-level pol
 
 We are actively standing behind the Plupload and now that we are done with major rewrites and refactoring, the only real goal that we have ahead is making it as reliable and bulletproof as possible. We are open to all the suggestions and feature requests. We ask you to file the bug reports, if you encounter any. We may not react to them instantly, but we constantly bear them in my mind as we extend the code base.
 
-In addition to dedicated support for those who dare to buy our OEM licenses, we got [discussion boards](http://www.plupload.com/punbb/index.php), that basically can be considered as an enormous FAQ, covering every possible application case. And of course you are welcome to file a bug report or feature request, here on [gitHub](https://github.com/moxiecode/plupload/issues).
+In addition to dedicated support for those who dare to buy our OEM licenses, we got [discussion boards](http://www.plupload.com/punbb/index.php), that basically can be considered as an enormous FAQ, covering every possible application case. And of course you are welcome to file a bug report or feature request, here on [GitHub](https://github.com/moxiecode/plupload/issues).
 
 <a name="contribute" />
 ### Contributing
