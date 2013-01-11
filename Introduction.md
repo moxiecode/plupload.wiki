@@ -6,7 +6,7 @@ Historically Plupload comes from dark and hostile age of no HTML5, hence all the
 * [Backstory](#backstory)
 * [Structure](#structure)
 * [Support](#support)
-* [Contribute](#contribute)
+* [Contributing](#contribute)
 
 <a name="backstory" />
 ### Backstory
@@ -33,14 +33,13 @@ We are actively standing behind the Plupload and now that we are done with major
 In addition to dedicated support for those who dare to buy our OEM licenses, we got [discussion boards](http://www.plupload.com/punbb/index.php), that basically can be considered as an enormous FAQ, covering every possible application case. And of course you are welcome to file a bug report or feature request, here on [gitHub](https://github.com/moxiecode/plupload/issues).
 
 <a name="contribute" />
-### Contribute
+### Contributing
 
 We are open to suggestions and code revisions, however there are some rules and limitations that you might want to consider first.
 
-* All the code that you contribute will automatically be licensed under the LGPL, but will not be limited to LGPL.
-* Copyright notices will be changed to Moxiecode Systems AB, although all contributors will get the credit for their work.
+* Code that you contribute will automatically be licensed under the LGPL, but will not be limited to LGPL.
+* Although all contributors will get the credit for their work, copyright notices will be changed to [Moxiecode Systems AB](http://www.moxiecode.com/).
 * Third party code will be reviewed, tested and possibly modified before being released.
 
-These basic rules make it possible for us to earn for our living and also ensure that code remains Open Source and compatible with LGPL license. All contributions will be added to the changelog and appear in every release and on the site. 
-
+These basic rules help us earn for the living and ensure that code remains Open Source and compatible with LGPL license. All contributions will be added to the changelog and appear in every release and on the site. 
 
