@@ -7,6 +7,7 @@ Historically Plupload comes from dark and hostile age of no HTML5, hence all the
 * [Structure](#structure)
 * [Support](#support)
 * [Contributing](#contribute)
+* [Contact](http://www.moxiecode.com/contact.php)
 
 <a name="backstory" />
 ### Backstory
@@ -42,4 +43,3 @@ We are open to suggestions and code revisions, however there are some rules and 
 * Third party code will be reviewed, tested and possibly modified before being released.
 
 These basic rules help us earn for the living and ensure that code remains Open Source and compatible with LGPL license. All contributions will be added to the changelog and appear in every release and on the site. 
-
