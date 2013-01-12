@@ -7,6 +7,10 @@ Historically Plupload comes from dark and hostile age of no HTML5, hence all the
 ## Table of Contents
 * [Backstory](#backstory)
 * [Structure](#structure)
+  * [File API and XHR L2 pollyfills](https://github.com/moxiecode/moxie)
+  * [Plupload API](/moxiecode/plupload/wiki/API)
+  * UI Widget
+  * Queue Widget
 * [Building Instructions](#build)
 * Getting Started
 * [Support](#support)
