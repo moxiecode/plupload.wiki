@@ -1,7 +1,7 @@
 <a name="can-i-trigger-file-dialog-programmatically" />
 ### Can I trigger file dialog programmatically?
 
-It depends on the runtime, but the short answer is - _no_, since it is not possible to achieve consistent behavior across the runtimes for this feature anyway. Specifically it is about Flash and Silverlight shims, that allow opening of browse dialog only as a reaction to an event - mouse click or key press. This is security constraint.
+It depends on the runtime, but the short answer is - _no_, since it is not possible to achieve consistent behavior across the runtimes for this feature anyway. Specifically it is about Flash and Silverlight shims, that allow opening of browse dialog only as a reaction to an event of some kind - mouse click or key press. This is security constraint.
 
 > In Flash Player 10 and Flash Player 9 Update 5, you can only call this method successfully in response to a user event (for example, in an event handler for a mouse click or keypress event). Otherwise, calling this method results in Flash Player throwing an Error exception.
 [Adobe Livedocs - FileReference.browse()](http://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/net/FileReference.html#browse\(\)) 
