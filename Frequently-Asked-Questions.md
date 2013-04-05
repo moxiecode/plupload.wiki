@@ -2,7 +2,7 @@
 
 Plupload 2 is not strictly attached to a single runtime anymore. File picker might be Flash and drop zone html5, at the same time. Not that we make a particular use of this at the moment, but it is potentially possible, so providing specific runtime as uploader's property wouldn't be correct. However every UI component, bet it file picker or drop zone is wrapped into a container that usually has unique id of the following format: `flash_17nclds0r1j4j5gva0th18rnp3_container`. E.g.:
 
-```javascript
+```html
 <div id="flash_17nclds0r1j4j5gva0th18rnp3_container" class="moxie-shim moxie-shim-flash" ... >
 	<object id="flash_17nclds0r1j4j5gva0th18rnp3" ...>...</object>
 </div>
