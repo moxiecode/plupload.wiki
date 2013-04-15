@@ -2,7 +2,7 @@ Being able to upload files to Amazon S3, especially in HTML5, has been a goal fo
 
 So now it's possible. And here we will tell you how.
 
-## Disclammers
+## Disclaimers
 
 * This is a working draft;
 * Silverlight has not been tested. This article focuses on HTML5 and Flash runtimes;
@@ -43,7 +43,7 @@ In order for this to work, CORS configs and `crossdomain.xml` are required.
 
 Uploading to S3 with multipart requires a policy and a signature. See [this article](http://aws.amazon.com/articles/1434) for detailed information. These two will be passed to Plupload as multipart params (more on this later).
 
-Heres a working policy generator written in Ruby. The code is intentionnaly simple and uses globals, please **do not blindly copy-paste**)  :
+Heres a working policy generator written in Ruby. The code is intentionnaly simple and uses globals, please **do not blindly copy-paste** :
 
 ```ruby
 require 'base64'
