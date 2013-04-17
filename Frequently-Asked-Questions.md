@@ -6,7 +6,7 @@
 <a name="how-do-i-upload-to-a-page-on-a-different-domain-host" />
 ### How do I upload to a page on a different domain/host?
 
-Different runtimes have different pre-requisites. Be ready to implement them all if your runtime list includes all runtimes.
+Different runtimes have different pre-requisites. 
 
 For `html5` you need to send `Access-Control-Allow-Origin` header from the server, with the comma-separated list of domains to accept. Something like:
 
@@ -16,7 +16,7 @@ header("Access-Control-Allow-Origin: *"); // * - stands for all domains
 ```
 You should put this in your server-side handler, before any output. If you are using our bundled `upload.php`, then that's the place to put it.
 
-In case of `flash/silverlight` you need to have a crossdomain.xml file in the document root of your destination server (it should be accessible at: `http://your-domain.com/crossdomain.xml`. Here is the typical contents for it, that will allow upload from any domain:
+In case of `flash/silverlight` you need to have a crossdomain.xml file in the document root of your destination server (it should be accessible at: `http://your-domain.com/crossdomain.xml`. Contents like this will allow you to upload from any domain:
 
 ```xml
 <?xml version="1.0" ?>
