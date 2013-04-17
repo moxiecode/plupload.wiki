@@ -8,7 +8,7 @@
 
 Different runtimes have different pre-requisites. 
 
-For `html5` you need to send `Access-Control-Allow-Origin` header from the server, with the comma-separated list of domains to accept. Something like:
+For `html5` you need to send `Access-Control-Allow-Origin` header from the remote server, with the comma-separated list of domains to accept. Something like:
 
 ```php
 // example in PHP
