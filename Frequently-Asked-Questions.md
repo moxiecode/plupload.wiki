@@ -1,3 +1,30 @@
+## Table of Contents
+* [How do I upload to a page on a different domain/host?](#how-do-i-upload-to-a-page-on-a-different-domain-host)
+* [Can I trigger file dialog programmatically?](#can-i-trigger-file-dialog-programmatically)
+* [How can I find out what runtime is currently in use in Plupload 2 beta?](#how-can-i-find-out-the-current-runtime-in-use)
+
+<a name="how-do-i-upload-to-a-page-on-a-different-domain-host" />
+### How do I upload to a page on a different domain/host?
+
+Different runtimes have different pre-requisites. Be ready to implement them all if your runtime list includes all runtimes.
+
+For `html5` you need to send `Access-Control-Allow-Origin` header from the server, with the comma-separated list of domains to accept. Something like:
+
+```php
+// example in PHP
+header("Access-Control-Allow-Origin: *"); // * - stands for all domains
+```
+You should put this in your server-side handler, before any output. If you are using our bundled `upload.php`, then that's the place to put it.
+
+In case of `flash/silverlight` you need to have a crossdomain.xml file in the document root of your destination server (it should be accessible at: `http://your-domain.com/crossdomain.xml`. Here is the typical contents for it, that will allow upload from any domain:
+
+```xml
+<?xml version="1.0" ?>
+<cross-domain-policy>
+    <allow-access-from domain="*" />
+</cross-domain-policy>
+```
+
 <a name="can-i-trigger-file-dialog-programmatically" />
 ### Can I trigger file dialog programmatically?
 
@@ -8,7 +35,7 @@ It depends on the runtime, but the short answer is - _no_, since it is not possi
 
 
 <a name="how-can-i-find-out-the-current-runtime-in-use" />
-### Recently I've switched to Plupload 2 beta and I'm missing the property uploader.runtime. How can I find out the current runtime in use?
+### How can I find out what runtime is currently in use in Plupload 2 beta?
 
 Plupload 2 is not strictly attached to a single runtime anymore. File picker might be `flash` and drop zone `html5`, at the same time. Not that we make a particular use of this at the moment, but it is potentially possible, so providing specific runtime as uploader's property wouldn't be correct. However every UI component, be it file picker or drop zone is wrapped into a container that usually has unique id of the following format: `flash_17nclds0r1j4j5gva0th18rnp3_container`. E.g.:
 
