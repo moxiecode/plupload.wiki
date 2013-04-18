@@ -2,6 +2,7 @@
 * [How do I upload to a page on a different domain/host?](#how-do-i-upload-to-a-page-on-a-different-domain-host)
 * [Can I trigger file dialog programmatically?](#can-i-trigger-file-dialog-programmatically)
 * [How can I find out what runtime is currently in use in Plupload 2 beta?](#how-can-i-find-out-the-current-runtime-in-use)
+* [Is there a way to slow down upload for testing purposes?](#is-there-a-way-to-make-upload-go-slowly-for-testing)
 
 <a name="how-do-i-upload-to-a-page-on-a-different-domain-host" />
 ### How do I upload to a page on a different domain/host?
@@ -46,3 +47,17 @@ Plupload 2 is not strictly attached to a single runtime anymore. File picker mig
 ```
 
 So the prefix in the beginning of id always shows what the runtime for the component is. Notice the class of `moxie-shim-flash` as well. Hope that helps.
+
+<a name="is-there-a-way-to-make-upload-go-slowly-for-testing" />
+### Is there a way to slow down upload for testing purposes?
+
+In upload.php, we got a line:
+
+```php
+// Uncomment this one to fake upload time
+// usleep(5000);
+```
+
+Uncomment it and regulate value in parenthesis to meet your expectations. If you are using your own upload handler, you will have to add something like this, yourself. 
+
+You can also decrease the size of `chunk_size` option relative to overall file size (for testing purposes you can add it to your config if it's not there yet). This will make `UploadProgress` event to fire more frequently. For example if the size of the file is around `2mb`, and you set the `chunk_size` to `200kb`, you will get `UploadProgress` fired _at least_ 20 times.
