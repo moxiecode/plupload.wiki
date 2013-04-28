@@ -69,7 +69,9 @@ To support cross-origin requests, Flash requires `crossdomain.xml` - special pol
 </cross-domain-policy>
 ```
 
-Again, we simply allow all domains here. You might want to restrict this to specific ones only. Also notice an attribute `secure="false"` - it will make your bucket accessible via HTTPS. If you want to allow only secured connections, then set it to `true`.
+Again, we simply allow all domains here. You might want to restrict this to specific ones only. Also notice an attribute `secure="false"` - it will make your bucket accessible via HTTPS. If you want to allow only secured connections, then set this attribute to `true`.
+
+Finally, _do not forget_ to make `crossdomain.xml` public - files do not automatically inherit bucket permissions and you have to set them manually.
 
 <a name="for-silverlight-runtime" />
 ### ... for Silverlight runtime
