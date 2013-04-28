@@ -1,4 +1,4 @@
-Being able to upload files to Amazon S3, especially in HTML5, has been a goal for quite some time and while it was somehow possible in Flash and Silverlight, HTML5 was out of the game. Amazon S3 simply refused to send `Access-Control-Allow-Origin` header - that single miraculous one that makes AJAX requests to suddenly reach the server across domains. Finally, after [continuous lament from users](https://forums.aws.amazon.com/thread.jspa?threadID=34281&start=0&tstart=0), with bleeding shouts like: _"Two and a half year later, still no cigar..." - Amazon made it happen. 
+Being able to upload files to Amazon S3, especially in HTML5, has been a goal for quite some time and while it was somehow possible in Flash and Silverlight, HTML5 was out of the game. Amazon S3 simply refused to send `Access-Control-Allow-Origin` header - that single miraculous one that makes AJAX requests to suddenly reach the server across domains. Finally, after [continuous lament from users](https://forums.aws.amazon.com/thread.jspa?threadID=34281&start=0&tstart=0), with bleeding shouts like: "Two and a half year later, still no cigar?.." - Amazon made it happen. 
 
 So now it's possible. 
 
