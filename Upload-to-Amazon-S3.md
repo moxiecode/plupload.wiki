@@ -6,8 +6,8 @@ So now it's possible.
 * [Disclaimer](#disclaimer)
 * [Preface](#preface)
 * [Prepare server-side (S3)](#prepare-server-side)
-  * ... for HTML5 runtime
-  * ... for Flash runtime
+  * ... [for HTML5 runtime](#for-html5-runtime)
+  * ... [for Flash runtime](#for-flash-runtime)
   * ... for Silverlight runtime
 
 <a name="disclaimer" />
@@ -33,6 +33,7 @@ Then we grant `Upload/Delete` permissions to group `Everyone`. And done.
 
 Next step.
 
+<a name="for-html5-runtime" />
 ### ... for HTML5 runtime
 
 In the same `Permissions` section there is an option to `Add CORS Configuration` (if you do not know what the CORS is, HTML5Rocks has an [excellent write-up about it](http://www.html5rocks.com/en/tutorials/cors/)):
@@ -52,28 +53,12 @@ As always [there are some options](http://docs.aws.amazon.com/AmazonS3/latest/de
     </CORSRule>
 </CORSConfiguration>
 ```
-What we say here is that we allow cross-domain access from any domain, using requests with any headers, via GET or POST methods. [Preflight requests](http://www.html5rocks.com/en/tutorials/cors/#toc-handling-a-not-so-simple-request) will be cached for 3000 secs.
+What we say here is that we allow cross-domain access from any domain, using requests with any headers, via GET or POST. [Preflight requests](http://www.html5rocks.com/en/tutorials/cors/#toc-handling-a-not-so-simple-request) will be cached for 3000 secs.
 
+<a name="for-flash-runtime" />
+### ... for Flash runtime
 
-## 1. CORS & crossdomain.xml
-In order for this to work, CORS configs and `crossdomain.xml` are required.
-
-**HTML** : Edit the CORS cofig in your S3 Console ([guide](http://docs.aws.amazon.com/AmazonS3/latest/dev/ManageCorsUsingConsole.html)) with something like :
-
-```xml
-<CORSConfiguration>
-    <CORSRule>
-        <AllowedOrigin>*</AllowedOrigin>
-        <AllowedHeader>*</AllowedHeader>
-        <AllowedMethod>GET</AllowedMethod>
-        <AllowedMethod>PUT</AllowedMethod>
-        <AllowedMethod>POST</AllowedMethod>
-        <MaxAgeSeconds>3000</MaxAgeSeconds>
-    </CORSRule>
-</CORSConfiguration>
-```
-
-**Flash :** Create a public file named `crossdomain.xml` at the root of your bucket with this content :
+To support cross-origin requests, Flash requires `crossdomain.xml` policy file at the root of your bucket with such content for example:
 
 ```xml
 <?xml version="1.0"?>
@@ -83,6 +68,13 @@ In order for this to work, CORS configs and `crossdomain.xml` are required.
   <allow-access-from domain="*" secure="false" />
 </cross-domain-policy>
 ```
+
+Again, we simply allow all domains here. You might want to restrict this to specific ones only. Also notice `secure="false"` attribute - it will make your bucket accessible via HTTPS. If you want to allow only secured connections, then set it to `true`.
+
+<a name="for-silverlight-runtime" />
+### ... for Silverlight runtime
+
+
 
 ## 2. Generating a policy and a signature
 
