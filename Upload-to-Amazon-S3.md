@@ -1,14 +1,59 @@
 Being able to upload files to Amazon S3, especially in HTML5, has been a goal for quite some time and while it was somehow possible in Flash and Silverlight, HTML5 was out of the game. Amazon S3 simply refused to add support for `Access-Control-Allow-Origin` - that single miraculous header that helps cross-domain AJAX requests to reach the server. Finally, after [continuous lament from users](https://forums.aws.amazon.com/thread.jspa?threadID=34281&start=0&tstart=0), with bleeding shouts like: _"Two and a half year later, still no cigar... AWS, Y U MAKIN ME CRY? :'("_, Amazon made it happen. 
 
-So now it's possible. And here we will tell you how.
+So now it's possible. 
 
-## Disclaimers
+## Table of Contents
+* [Disclaimer](#disclaimer)
+* [Preface](#preface)
+* [Prepare server-side (S3)](#prepare-server-side)
+  * ... for HTML5 runtime
+  * ... for Flash runtime
+  * ... for Silverlight runtime
 
-* This is a working draft;
-* Silverlight has not been tested. This article focuses on HTML5 and Flash runtimes;
-* There are several workarounds for this method to work. I'm hoping we can work together to improve plupload to make this process easier.
-* This guide assumes intermediate-to-advanced overall knowledge. Don't expect to copy-paste the examples and things to just work.
+<a name="disclaimer" />
+## Disclaimer
+
+* We assume that you already have active S3 account.
+* We describe the most generic scenario. Feel free to customize it to your needs.
+* This is a working draft. Suggestions are welcome.
   
+<a name="preface" />
+## Preface
+
+Do not expect it to just work. It is definitely achievable, but still requires some effort (not that much though). Each runtime has it's own specifics and requirements. Flash and Silverlight are similar in some sense and in general can share exactly the same configuration, both server- and client-side. But again - there's an option.
+
+<a name="prepare-server-side" />
+## Prepare server-side (S3)
+
+First you need to create a bucket and [make it accessible](http://docs.aws.amazon.com/AmazonS3/latest/UG/EditingBucketPermissions.html):
+
+![edit bucket permissions](http://docs.aws.amazon.com/AmazonS3/latest/UG/images/BucketProperties_Permissions-700w.png)
+
+Then we grant `Upload/Delete` permissions to group `Everyone`. And done.
+
+Next step.
+
+### ... for HTML5 runtime
+
+In the same `Permissions` section there is an option to `Add CORS Configuration` (if you do not know what the CORS is, HTML5Rocks has an [excellent write-up about it](http://www.html5rocks.com/en/tutorials/cors/)):
+
+![Add CORS Configuration](http://docs.aws.amazon.com/AmazonS3/latest/UG/images/BucketProperties_PermissionsCORS.png)
+
+As always [there are some options](http://docs.aws.amazon.com/AmazonS3/latest/dev/cors.html), but we will use the most generic configuration to make sure that S3 bucket is indeed compatible with our HTML5 upload:
+
+```xml
+<CORSConfiguration>
+    <CORSRule>
+        <AllowedOrigin>*</AllowedOrigin>
+        <AllowedHeader>*</AllowedHeader>
+        <AllowedMethod>GET</AllowedMethod>
+        <AllowedMethod>POST</AllowedMethod>
+        <MaxAgeSeconds>3000</MaxAgeSeconds>
+    </CORSRule>
+</CORSConfiguration>
+```
+What we say here is that we allow cross-domain access from any domain, using requests with any headers, via GET or POST methods. [Preflight requests](http://www.html5rocks.com/en/tutorials/cors/#toc-handling-a-not-so-simple-request) will be cached for 3000 secs.
+
 
 ## 1. CORS & crossdomain.xml
 In order for this to work, CORS configs and `crossdomain.xml` are required.
