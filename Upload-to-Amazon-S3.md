@@ -1,4 +1,4 @@
-Being able to upload files to Amazon S3, especially in HTML5, has been a goal for quite some time and while it was somehow possible in Flash and Silverlight, HTML5 was out of the game. Amazon S3 simply refused to add support for `Access-Control-Allow-Origin` - that single miraculous header that helps cross-domain AJAX requests to reach the server. Finally, after [continuous lament from users](https://forums.aws.amazon.com/thread.jspa?threadID=34281&start=0&tstart=0), with bleeding shouts like: _"Two and a half year later, still no cigar... AWS, Y U MAKIN ME CRY? :'("_, Amazon made it happen. 
+Being able to upload files to Amazon S3, especially in HTML5, has been a goal for quite some time and while it was somehow possible in Flash and Silverlight, HTML5 was out of the game. Amazon S3 simply refused to send `Access-Control-Allow-Origin` header - that single miraculous one that makes AJAX requests to suddenly reach the server across domains. Finally, after [continuous lament from users](https://forums.aws.amazon.com/thread.jspa?threadID=34281&start=0&tstart=0), with bleeding shouts like: _"Two and a half year later, still no cigar..." - Amazon made it happen. 
 
 So now it's possible. 
 
@@ -25,18 +25,18 @@ Do not expect it to just work. It is definitely achievable, but still requires s
 <a name="prepare-server-side" />
 ## Prepare server-side (S3)
 
-First you need to create a bucket and [make it accessible](http://docs.aws.amazon.com/AmazonS3/latest/UG/EditingBucketPermissions.html):
+First, you need to create a bucket and [make it accessible](http://docs.aws.amazon.com/AmazonS3/latest/UG/EditingBucketPermissions.html). We simply grant `Upload/Delete` permissions to `Everyone`. 
 
 ![edit bucket permissions](http://docs.aws.amazon.com/AmazonS3/latest/UG/images/BucketProperties_Permissions-700w.png)
 
-Then we grant `Upload/Delete` permissions to group `Everyone`. And done.
+And done. 
 
 Next step.
 
 <a name="for-html5-runtime" />
 ### ... for HTML5 runtime
 
-In the same `Permissions` section there is an option to `Add CORS Configuration` (if you do not know what the CORS is, HTML5Rocks has an [excellent write-up about it](http://www.html5rocks.com/en/tutorials/cors/)):
+In the same `Permissions` section there is an option to `Add CORS Configuration` (if you do not know what the CORS is - HTML5 Rocks has an [excellent write-up about it](http://www.html5rocks.com/en/tutorials/cors/)):
 
 ![Add CORS Configuration](http://docs.aws.amazon.com/AmazonS3/latest/UG/images/BucketProperties_PermissionsCORS.png)
 
@@ -58,7 +58,7 @@ What we say here is that we allow cross-domain access from any domain, using req
 <a name="for-flash-runtime" />
 ### ... for Flash runtime
 
-To support cross-origin requests, Flash requires `crossdomain.xml` policy file at the root of your bucket with such content for example:
+To support cross-origin requests, Flash requires `crossdomain.xml` - special policy file at the root of your bucket with such content for example:
 
 ```xml
 <?xml version="1.0"?>
@@ -69,12 +69,12 @@ To support cross-origin requests, Flash requires `crossdomain.xml` policy file a
 </cross-domain-policy>
 ```
 
-Again, we simply allow all domains here. You might want to restrict this to specific ones only. Also notice `secure="false"` attribute - it will make your bucket accessible via HTTPS. If you want to allow only secured connections, then set it to `true`.
+Again, we simply allow all domains here. You might want to restrict this to specific ones only. Also notice an attribute `secure="false"` - it will make your bucket accessible via HTTPS. If you want to allow only secured connections, then set it to `true`.
 
 <a name="for-silverlight-runtime" />
 ### ... for Silverlight runtime
 
-
+In fact you can stop here and do nothing else for Silverlight.
 
 ## 2. Generating a policy and a signature
 
