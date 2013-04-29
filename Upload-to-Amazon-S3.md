@@ -163,6 +163,7 @@ $signature = base64_encode(hash_hmac('sha1', $policy, $secret, true));
 
 More details here: [Signing and Authenticating REST Requests](http://docs.aws.amazon.com/AmazonS3/latest/dev/RESTAuthentication.html)
 
+<a name="configure-plupload" />
 ## Configuring Plupload
 
 ```javascript
@@ -190,6 +191,6 @@ More details here: [Signing and Authenticating REST Requests](http://docs.aws.am
 <a name="putting-together" />
 ## Putting it all together
 
-We bundle full PHP example with Plupload. You check it out [in the repo](https://github.com/moxiecode/plupload/blob/master/examples/jquery/s3.php).
+We bundle full PHP example with the Plupload itself. You check it out [in the repo](https://github.com/moxiecode/plupload/blob/master/examples/jquery/s3.php).
 
 There is also [example written as Sinatra app](https://github.com/jbourassa/plupload-s3) that illustrates the same approach in Ruby.
