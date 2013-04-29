@@ -143,7 +143,7 @@ $policy = base64_encode(json_encode(array(
 )));
 ```
 
-As you see the Policy is simply Base64 encoded JSON document.Additional details [here](http://docs.aws.amazon.com/AmazonS3/latest/dev/HTTPPOSTExamples.html).
+As you see the Policy is simply [Base64 encoded JSON document](http://docs.aws.amazon.com/AmazonS3/latest/dev/HTTPPOSTExamples.html).
 
 <a name="generate-signature" />
 ### Generate Signature
@@ -191,6 +191,6 @@ More details here: [Signing and Authenticating REST Requests](http://docs.aws.am
 <a name="putting-together" />
 ## Putting it all together
 
-We bundle full PHP example with the Plupload itself. You check it out [in the repo](https://github.com/moxiecode/plupload/blob/master/examples/jquery/s3.php).
+We bundle full PHP example with [the Plupload itself](https://github.com/moxiecode/plupload/blob/master/examples/jquery/s3.php).
 
 There is also [example written as Sinatra app](https://github.com/jbourassa/plupload-s3) that illustrates the same approach in Ruby.
