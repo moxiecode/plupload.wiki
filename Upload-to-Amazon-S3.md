@@ -5,10 +5,15 @@ So now it's possible.
 ## Table of Contents
 * [Disclaimer](#disclaimer)
 * [Preface](#preface)
-* [Prepare server-side (S3)](#prepare-server-side)
+* [Prepare Server-side (S3)](#prepare-server-side)
   * ... [for HTML5 runtime](#for-html5-runtime)
   * ... [for Flash runtime](#for-flash-runtime)
-  * ... for Silverlight runtime
+  * ... [for Silverlight runtime](#for-silverlight-runtime)
+* [Prepare Client-side](#prepare-client-side)
+  * [Generate Policy](#generate-policy)
+  * [Generate Signature](#generate-signature)
+  * [Configuring Plupload](#configure-plupload)
+  * [Putting it all together](#putting-together)
 
 <a name="disclaimer" />
 ## Disclaimer
@@ -71,103 +76,198 @@ To support cross-origin requests, Flash requires `crossdomain.xml` - special pol
 
 Again, we simply allow all domains here. You might want to restrict this to specific ones only. Also notice an attribute `secure="false"` - it will make your bucket accessible via HTTPS. If you want to allow only secured connections, then set this attribute to `true`.
 
-Finally, **do not forget** to make `crossdomain.xml` public - files do not automatically inherit bucket permissions and you have to set them manually.
+Finally, **do not forget** to make `crossdomain.xml` public - files do not automatically inherit bucket permissions and you have to do it manually.
 
 <a name="for-silverlight-runtime" />
 ### ... for Silverlight runtime
 
-In fact you can stop here and do nothing else for Silverlight.
+In fact you can stop here and do nothing else for Silverlight. Although Silverlight uses it's own Security Policy File - `clientaccesspolicy.xml`, which has slightly different format, for **the most generic case** (when all domains are allowed) it can fallback to `crossdomain.xml`. So it will basically make a request for `clientaccesspolicy.xml` and if it's not there it will request `crossdomain.xml` and try to use it.
 
-## 2. Generating a policy and a signature
+But if you do not like that single `404 Not Found` in your network log, or you would like to allow only specific domains, rather than giving access to everyone, than you have to provide an actual `clientaccesspolicy.xml` file. Here is how typical policy file will look like:
 
-Uploading to S3 with multipart requires a policy and a signature. See [this article](http://aws.amazon.com/articles/1434) for detailed information. These two will be passed to Plupload as multipart params (more on this later).
-
-Heres a working policy generator written in Ruby. The code is intentionnaly simple and uses globals, please **do not blindly copy-paste** :
-
-```ruby
-require 'base64'
-require 'json'
-require 'digest/sha1'
-
-$ACL = 'public-read' # Change this according to your needs
-$BUCKET = 'YOUR_BUCKET'
-$AWS_SECRET = 'YOUR_SECRET'
-
-def policy
-  conditions = [
-    ["starts-with", "$utf8", ""],
-    # Change this path if you need, but adjust the javascript config
-    ["starts-with", "$key", "uploads"],
-    ["starts-with", "$filename", ""],
-    { "bucket" => $BUCKET },
-    { "acl" => $ACL }
-  ]
-
-  policy = {
-    # Valid for 3 hours. Change according to your needs
-    'expiration' => (Time.now.utc + 3600 * 3).iso8601,
-    'conditions' => conditions
-  }
-
-  Base64.encode64(JSON.dump(policy)).gsub("\n","")
-end
-
-def signature
-  Base64.encode64(
-    OpenSSL::HMAC.digest(
-      OpenSSL::Digest::Digest.new('sha1'),
-      $AWS_SECRET, policy
-    )
-  ).gsub("\n","")
-end
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<access-policy>
+  <cross-domain-access>
+    <policy>
+      <allow-from http-request-headers="*">
+        <domain uri="*"/>
+      </allow-from>
+      <grant-to>
+        <resource path="/" include-subpaths="true"/>
+      </grant-to>
+    </policy>
+  </cross-domain-access>
+</access-policy>
 ```
 
-## 3. Configuring Plupload
+You can familiarize yourself with the peculiarities of the process [here](http://msdn.microsoft.com/en-us/library/cc645032(v=vs.95).aspx). 
+
+<a name="prepare-client-side" />
+## Prepare Client-side
+
+To begin with, you require **Access Key ID** and **Secret Access Key** to encrypt and sign your request. You can generate both under _Security Credentials_ section of your AWS account.
+
+<a name="generate-policy" />
+### Generate Policy
+
+In order to upload successfully to S3 you need to accompany each request with special Base64 encoded document - policy, or basically a set of rules your request should conform, if you don't - Amazon will reject it and respond with `403 Forbidden`. Additionally you need to sign your request with encrypted signature (more on this [below](#generate-signature)).
+
+While we can generate the policy (and signature) on client-side, this obviously ruins whole point of encryption, since all of your keys and secrets will inevitably get exposed to anyone interested. Therefore we need to do it on server-side, during page construction and simply inject already encrypted values into the Plupload configuration. 
+
+Here is how we do it in PHP (there is little [Sinatra one-file-app](https://github.com/jbourassa/plupload-s3) that illustrates the same approach in Ruby):
+
+```php
+<?php 
+// important variables that will be used throughout this example
+$bucket = 'BUCKET';
+
+// these can be found on your Account page, under Security Credentials > Access Keys
+$accessKeyId = 'ACCESS_KEY_ID';
+$secret = 'SECRET_ACCESS_KEY';
+
+$policy = base64_encode(json_encode(array(
+	// ISO 8601 - date('c'); generates uncompatible date, so better do it manually
+	'expiration' => date('Y-m-d\TH:i:s.000\Z', strtotime('+1 day')),  
+	'conditions' => array(
+		array('bucket' => $bucket),
+		array('acl' => 'public-read'),
+		array('starts-with', '$key', ''),
+		array('starts-with', '$Content-Type', ''), // accept all files
+		// Plupload internally adds name field, so we need to mention it here
+		array('starts-with', '$name', ''), 	
+		// One more field to take into account: Filename - gets silently sent by FileReference.upload() in Flash
+		// http://docs.amazonwebservices.com/AmazonS3/latest/dev/HTTPPOSTFlash.html
+		array('starts-with', '$Filename', ''), 
+	)
+)));
+```
+
+As you see the Policy is simply Base64 encoded JSON document.Additional details [here](http://docs.aws.amazon.com/AmazonS3/latest/dev/HTTPPOSTExamples.html).
+
+<a name="generate-signature" />
+### Generate Signature
+
+In addition to sending Policy you must sign your request with [HMAC-SHA1 encrypted](http://www.ietf.org/rfc/rfc2104.txt) and Base64 encoded [signature](http://docs.aws.amazon.com/AmazonS3/latest/dev/RESTAuthentication.html#ConstructingTheAuthenticationHeader).
+
+Quote from Amazon S3 documentation:
+
+> The algorithm takes as input two byte-strings: a key and a message. For Amazon S3 Request authentication, use your AWS Secret Access Key (YourSecretAccessKeyID) as the key, and the UTF-8 encoding of the StringToSign as the message. The output of HMAC-SHA1 is also a byte string, called the digest. The Signature request parameter is constructed by Base64 encoding this digest.
+
+Example in PHP:
+
+```php
+<?php
+$signature = base64_encode(hash_hmac('sha1', $policy, $secret, true));
+```
+
+More details here: [Signing and Authenticating REST Requests](http://docs.aws.amazon.com/AmazonS3/latest/dev/RESTAuthentication.html)
+
+## Configuring Plupload
 
 ```javascript
 {
-  // General settings
-  runtimes : 'flash,html5',
+	// General settings
+	runtimes : 'html5,flash,silverlight',
 
-  // Flash settings
-  flash_swf_url : '/plupload/src/moxie/bin/flash/Moxie.swf',
+        flash_swf_url : '../../src/moxie/bin/flash/Moxie.swf',
+	silverlight_xap_url : '../../src/moxie/bin/silverlight/Moxie.xap',
 
-  // S3 specific settings
-  url : "https://<%= $BUCKET %>.s3.amazonaws.com:443/",
-  file_name_name: false, // Custom option to our fork to remove file_name_name
-  multipart: true,
-  multipart_params : {
-    // Dummy filename to ensure the field is sent in HTML just like Flash
-    // This allow to have a consistent AWS policy for both HTML and Flash
-    filename: 'filename',
-    utf8: true,
+	// S3 specific settings
+	url : "https://<?php echo $bucket; ?>.s3.amazonaws.com:443/",
 
-    AWSAccessKeyId: "YOUR_AWS_ACCESS_KEY_ID",
-    acl: "public-read", // See http://docs.aws.amazon.com/AmazonS3/latest/dev/ACLOverview.html#CannedACL
-    // See Generating a policy and a signature
-    policy: "YOUR_POLICY",
-    signature: "YOUR_SIGNATURE",
-
-    // This is basically the resulting location of the file on S3.
-    // See http://docs.aws.amazon.com/AmazonS3/latest/API/RESTObjectPOST.html#RESTObjectPOST-requests-form-fields
-    //
-    // WARNING : Change this to suite your needs.
-    // You need to insert some sort of unique identifier to avoid
-    // overriding files if they share the same filename.
-    key: "uploads/${filename}",
-  }
+	multipart_params: {
+		'key': '${filename}', // use filename as a key
+		'Filename': '${filename}', // adding this to keep consistency across the runtimes
+		'acl': 'public-read',
+		'Content-Type': '',
+		'AWSAccessKeyId' : '<?php echo $accessKeyId; ?>',		
+		'policy': '<?php echo $policy; ?>',
+		'signature': '<?php echo $signature; ?>'
+	}
 }
 ```
+<a name="putting-together" />
+## Putting it all together
 
-## 4. Putting it all together
+There is also [example in Ruby](https://github.com/jbourassa/plupload-s3) that illustrates the same approach in Ruby.
 
-I made a little [Sinatra one-file-app](https://github.com/jbourassa/plupload-s3) that shows how to use all of this together.
+```php
+<?php 
+// important variables that will be used throughout this example
+$bucket = 'BUCKET';
 
-## Caveats
+// these can be found on your Account page, under Security Credentials > Access Keys
+$accessKeyId = 'ACCESS_KEY_ID';
+$secret = 'SECRET_ACCESS_KEY';
 
-* S3's `success_action_redirect` does not work in Chrome. I *think*  the problem is that Moxie's XHR does not handle well redirect codes, but investigation is needed.
-* This demo requires a patched version of Plupload. Pull request [#750](https://github.com/moxiecode/plupload/pull/750) has to be merged for this to work with master.
+$policy = base64_encode(json_encode(array(
+	// ISO 8601 - date('c'); generates uncompatible date, so better do it manually
+	'expiration' => date('Y-m-d\TH:i:s.000\Z', strtotime('+1 day')),  
+	'conditions' => array(
+		array('bucket' => $bucket),
+		array('acl' => 'public-read'),
+		array('starts-with', '$key', ''),
+		array('starts-with', '$Content-Type', ''), // accept all files
+		// Plupload internally adds name field, so we need to mention it here
+		array('starts-with', '$name', ''), 	
+		// One more field to take into account: Filename - gets silently sent by FileReference.upload() in Flash
+		// http://docs.amazonwebservices.com/AmazonS3/latest/dev/HTTPPOSTFlash.html
+		array('starts-with', '$Filename', ''), 
+	)
+)));
 
-## Refs
+// sign the request
+$signature = base64_encode(hash_hmac('sha1', $policy, $secret, true));
 
-* http://docs.aws.amazon.com/AmazonS3/latest/dev/cors.html
+?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+
+<title>Plupload to Amazon S3 Example</title>
+
+<link rel="stylesheet" href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8.9/themes/base/jquery-ui.css" type="text/css" />
+<link rel="stylesheet" href="../../src/jquery.ui.plupload/css/jquery.ui.plupload.css" type="text/css" />
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
+<script src="//ajax.googleapis.com/ajax/libs/jqueryui/1.10.2/jquery-ui.min.js"></script>
+<script type="text/javascript" src="../../js/plupload.full.min.js"></script>
+<script type="text/javascript" src="../../src/jquery.ui.plupload/jquery.ui.plupload.js"></script>
+
+</head>
+<body>
+
+<h1>Plupload to Amazon S3 Example</h1>
+
+<div id="uploader">
+    <p>Your browser doesn't have Flash, Silverlight or HTML5 support.</p>
+</div>
+
+<script type="text/javascript">
+$(function() {
+	$("#uploader").plupload({
+		runtimes : 'html5,flash,silverlight',
+		url : 'https://<?php echo $bucket; ?>.s3.amazonaws.com/',
+
+                flash_swf_url : '../../src/moxie/bin/flash/Moxie.swf',
+	        silverlight_xap_url : '../../src/moxie/bin/silverlight/Moxie.xap',
+		
+		multipart_params: {
+			'key': '${filename}', // use filename as a key
+			'Filename': '${filename}', // adding this to keep consistency across the runtimes
+			'acl': 'public-read',
+			'Content-Type': 'image/jpeg',
+			'success_action_status': '201',
+			'AWSAccessKeyId' : '<?php echo $accessKeyId; ?>',		
+			'policy': '<?php echo $policy; ?>',
+			'signature': '<?php echo $signature; ?>'
+		}
+	});
+});
+</script>
+
+</body>
+</html>
+```
