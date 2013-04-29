@@ -101,7 +101,7 @@ But if you do not like that single `404 Not Found` in your network log, or you w
 </access-policy>
 ```
 
-You can familiarize yourself with the peculiarities of the process [here](http://msdn.microsoft.com/en-us/library/cc645032\(v=vs.95\).aspx). 
+You can familiarize yourself with the peculiarities of the process [here](http://msdn.microsoft.com/en-us/library/cc645032.aspx). 
 
 <a name="prepare-client-side" />
 ## Prepare Client-side
