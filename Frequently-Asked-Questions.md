@@ -1,9 +1,27 @@
 ## Table of Contents
+* [Although I specify file extension in _filters_, I still cannot pick it up in file dialog or drag and drop from the desktop, why?](#cannot-select-file-format)
 * [How do I upload to a page on a different domain/host?](#how-do-i-upload-to-a-page-on-a-different-domain-host)
 * [Can I trigger file dialog programmatically?](#can-i-trigger-file-dialog-programmatically)
 * [How can I find out what runtime is currently in use in Plupload 2 beta?](#how-can-i-find-out-the-current-runtime-in-use)
 * [Is there a way to slow down upload for testing purposes?](#is-there-a-way-to-make-upload-go-slowly-for-testing)
 * [When to use chunking and when not?](#when-to-use-chunking-and-when-not)
+
+<a name="cannot-select-file-format" />
+### Although I specify file extension in _filters_, I still cannot pick it up in file dialog or drag and drop from the desktop, why?
+
+`HTML5` is the only runtime affected by this and main reason is `accept` attribute of the `input[type="file"]` element, which takes in _only mime types_ and not extensions (anyone knows why?). To support consistent behavior across the runtimes ('cause other runtimes use extensions) we chose to map extensions to mime types internally, transparently to users. But as you probably know there are hundreds of different mime types, if not thousands, much more then we could store internally. So at some point we stopped extending our built-in map and exposed a method: `mOxie.Mime.addMimeType()` to extend it from outside. This is how you can use it to add support for your own exotic extensions:
+
+```javascript
+$(function() {
+
+   mOxie.Mime.addMimeType("audio/x-aiff,aif aiff"); // notice that it is called before Plupload initialization
+
+    $("#uploader").plupload({
+    ...
+```
+Hence the format is: `mOxie.Mime.addMimeType("<mime-type>,<ext1> <ext2> <ext2>");`.
+
+If you are not sure what the mime type is for the extension in question, here's a nice reference: [http://www.freeformatter.com/mime-types-list.html#mime-types-list](List of MIME types / Internet Media Types)
 
 <a name="how-do-i-upload-to-a-page-on-a-different-domain-host" />
 ### How do I upload to a page on a different domain/host?
