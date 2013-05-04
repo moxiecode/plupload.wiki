@@ -21,7 +21,7 @@ $(function() {
 ```
 Hence the format is: `mOxie.Mime.addMimeType("<mime-type>,<ext1> <ext2> <ext2>");`.
 
-If you are not sure what the mime type is for the extension in question, here's a nice reference: [http://www.freeformatter.com/mime-types-list.html#mime-types-list](List of MIME types / Internet Media Types)
+If you are not sure what the mime type is for the extension in question, here's a nice reference: [List of MIME types / Internet Media Types](http://www.freeformatter.com/mime-types-list.html#mime-types-list)
 
 <a name="how-do-i-upload-to-a-page-on-a-different-domain-host" />
 ### How do I upload to a page on a different domain/host?
