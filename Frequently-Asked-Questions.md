@@ -9,7 +9,7 @@
 <a name="cannot-select-file-format" />
 ### Although I specify file extension in **filters**, I still cannot pick it up in file dialog or drag and drop, why?
 
-`HTML5` is the only runtime affected by this and main reason is `accept` attribute of the `input[type="file"]` element, which takes in _only mime types_ and not extensions (anyone knows why?). To support consistent behavior across the runtimes ('cause other runtimes use extensions) we chose to map extensions to mime types internally, transparently to users. But as you probably know there are hundreds of different mime types, if not thousands, much more then we could store internally. So at some point we stopped extending our built-in map and exposed a method: `mOxie.Mime.addMimeType()` to extend it from outside. This is how you can use it to add support for your own exotic extensions:
+`HTML5` is the only runtime affected by this and main reason is `accept` attribute of the `input[type="file"]` element, which takes in _only mime types_ and not extensions. To support consistent behavior across the runtimes ('cause other runtimes use extensions) we chose to map extensions to mime types internally, transparently to users. But as you probably know there are hundreds of different mime types, if not thousands, much more then we could store internally. So at some point we stopped extending our built-in map and exposed a method: `mOxie.Mime.addMimeType()` to extend it from outside. This is how you can use it to add support for your own exotic extensions:
 
 ```javascript
 $(function() {
