@@ -1,10 +1,34 @@
 ## Table of Contents
+* [What is mOxie?](#what-is-moxie)
+* [Sometimes I see components prefixed with moxie, or mOxie, or even simply - o, what is this?](#why-different-prefixes)
 * [Although I specify file extension in **filters**, I still cannot pick it up in file dialog or drag and drop, why?](#cannot-select-file-format)
 * [How do I upload to a page on a different domain/host?](#how-do-i-upload-to-a-page-on-a-different-domain-host)
 * [Can I trigger file dialog programmatically?](#can-i-trigger-file-dialog-programmatically)
 * [How can I find out what runtime is currently in use in Plupload 2 beta?](#how-can-i-find-out-the-current-runtime-in-use)
 * [Is there a way to slow down upload for testing purposes?](#is-there-a-way-to-make-upload-go-slowly-for-testing)
 * [When to use chunking and when not?](#when-to-use-chunking-and-when-not)
+
+<a name="what-is-moxie" />
+### What is mOxie?
+
+Quote from [moxie](https://github.com/moxiecode/moxie) repo:
+
+> mOxie is combined name for XHR2 and File API pollyfills that we've extracted from Plupload in order to make it more flexible and give it opportunity for further growth. But now that pollyfills are separate, they can be used independently.
+
+> XHR2 and File API pollyfills are multi-runtime, which means that they will fallback to Flash and SilverLight (additionally there's Java runtime in production) or even "good old" HTML4, when there are no HTML5 capabilities found in current browser.
+
+Plupload 2 runs on top of mOxie.
+
+<a name="why-different-prefixes" />
+### Sometimes I see components prefixed with moxie, or mOxie, or even simply - o, what is this?
+
+Plupload is based on [mOxie](#what-is-moxie), so it uses it's components where possible. _mOxie_ keeps complete hierarchy of all public classes and methods under single global namespace - `moxie`. It can be accessed as `window.moxie` as well. For example to instantiate _FileInput_ component using `moxie` namespace, one would have to reference it like this: `moxie.file.FileInput`. 
+
+Such approach is illustrative and convenient, but historically it was not always organized like that. So for backward compatibility we keep lightweight alias to all popular classes and methods under another global namespace - `o`. Here how you instantiate _FileInput_ with `o` namespace: `var fileInput = new o.FileInput(...)`. Much simpler and cleaner. 
+
+Although we've not encountered any other library using `o` as a namespace, but in order to avoid potential conflicts (`o` is too short after all), we also provide an alias to `o` and call it `mOxie`. 
+
+So `o` and `mOxie` are basically the same thing and represent some kind of compatibility layer, while `moxie` is the _main_ namespace of the library.
 
 <a name="cannot-select-file-format" />
 ### Although I specify file extension in **filters**, I still cannot pick it up in file dialog or drag and drop, why?
