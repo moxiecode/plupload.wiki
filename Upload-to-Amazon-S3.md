@@ -18,7 +18,7 @@ So now it's possible.
 <a name="disclaimer" />
 ## Disclaimer
 
-* We assume that you already have active S3 account.
+* We assume that you already have active [S3](http://aws.amazon.com/s3/) account.
 * We describe the most generic scenario. Feel free to customize it to your needs.
 * This is a working draft. Suggestions are welcome.
   
@@ -30,13 +30,11 @@ Do not expect it to just work. It is definitely achievable, but still requires s
 <a name="prepare-server-side" />
 ## Prepare server-side (S3)
 
-First, you need to create a bucket and [make it accessible](http://docs.aws.amazon.com/AmazonS3/latest/UG/EditingBucketPermissions.html). We simply grant `Upload/Delete` permissions to `Everyone`. 
+First, you need to create a bucket. This may sound simple, but there are [some implications](http://docs.aws.amazon.com/AmazonS3/latest/dev/BucketRestrictions.html) to take into account, specifically do not use `.` (dot) character in the name of the bucket, as it causes weird problems (see [#779](https://github.com/moxiecode/plupload/issues/779)) for HTTPS connections. Once the bucket is created, you need to [make it accessible](http://docs.aws.amazon.com/AmazonS3/latest/UG/EditingBucketPermissions.html) (we simply grant `Upload/Delete` permissions to `Everyone`).
 
 ![edit bucket permissions](http://docs.aws.amazon.com/AmazonS3/latest/UG/images/BucketProperties_Permissions-700w.png)
 
-And done. 
-
-Next step.
+Done. Next step.
 
 <a name="for-html5-runtime" />
 ### ... for HTML5 runtime
@@ -81,7 +79,7 @@ Finally, **do not forget** to make `crossdomain.xml` public - files do not autom
 <a name="for-silverlight-runtime" />
 ### ... for Silverlight runtime
 
-In fact you can stop here and do nothing else for Silverlight. Although Silverlight uses it's own Security Policy File - `clientaccesspolicy.xml`, which has slightly different format, for **the most generic case** (when all domains are allowed) it can fallback to `crossdomain.xml`. So it will basically make a request for `clientaccesspolicy.xml` and if it's not there it will request `crossdomain.xml` and try to use it.
+In fact you can stop here and do nothing else for Silverlight. Although Silverlight uses it's own _Security Policy File_ - `clientaccesspolicy.xml`, that has slightly different format, for **the most generic case** (when all domains are allowed) it can fallback to `crossdomain.xml`. So it will basically make a request for `clientaccesspolicy.xml` and if it's not there it will request `crossdomain.xml` and try to use it.
 
 But if you do not like that single `404 Not Found` in your network log, or you would like to allow only specific domains, rather than giving access to everyone, than you have to provide an actual `clientaccesspolicy.xml` file. Here is how typical policy file will look like:
 
