@@ -1,5 +1,4 @@
-## Table of Contents
-
+### Table of Contents
 * [[Plupload|Plupload]]
 * [[Uploader|Uploader]]
 * [[File|File]]
