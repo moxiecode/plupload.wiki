@@ -50,97 +50,97 @@
 ## Properties
 
 <a name="VERSION-property" />
-### [VERSION](/moxiecode/plupload/blob/master/src/plupload.js#L68 "Defined at: src/plupload.js:68") `static`
+### [VERSION](/moxiecode/plupload/blob/master/src/plupload.js#L73 "Defined at: src/plupload.js:73") `static`
 
 Plupload version will be replaced on build.
 
 <a name="STOPPED-property" />
-### [STOPPED](/moxiecode/plupload/blob/master/src/plupload.js#L78 "Defined at: src/plupload.js:78") `static`
+### [STOPPED](/moxiecode/plupload/blob/master/src/plupload.js#L83 "Defined at: src/plupload.js:83") `static`
 
 Inital state of the queue and also the state ones it's finished all it's uploads.
 
 <a name="STARTED-property" />
-### [STARTED](/moxiecode/plupload/blob/master/src/plupload.js#L87 "Defined at: src/plupload.js:87") `static`
+### [STARTED](/moxiecode/plupload/blob/master/src/plupload.js#L92 "Defined at: src/plupload.js:92") `static`
 
 Upload process is running
 
 <a name="QUEUED-property" />
-### [QUEUED](/moxiecode/plupload/blob/master/src/plupload.js#L96 "Defined at: src/plupload.js:96") `static`
+### [QUEUED](/moxiecode/plupload/blob/master/src/plupload.js#L101 "Defined at: src/plupload.js:101") `static`
 
 File is queued for upload
 
 <a name="UPLOADING-property" />
-### [UPLOADING](/moxiecode/plupload/blob/master/src/plupload.js#L105 "Defined at: src/plupload.js:105") `static`
+### [UPLOADING](/moxiecode/plupload/blob/master/src/plupload.js#L110 "Defined at: src/plupload.js:110") `static`
 
 File is being uploaded
 
 <a name="FAILED-property" />
-### [FAILED](/moxiecode/plupload/blob/master/src/plupload.js#L114 "Defined at: src/plupload.js:114") `static`
+### [FAILED](/moxiecode/plupload/blob/master/src/plupload.js#L119 "Defined at: src/plupload.js:119") `static`
 
 File has failed to be uploaded
 
 <a name="DONE-property" />
-### [DONE](/moxiecode/plupload/blob/master/src/plupload.js#L123 "Defined at: src/plupload.js:123") `static`
+### [DONE](/moxiecode/plupload/blob/master/src/plupload.js#L128 "Defined at: src/plupload.js:128") `static`
 
 File has been uploaded successfully
 
 <a name="GENERIC_ERROR-property" />
-### [GENERIC_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L134 "Defined at: src/plupload.js:134") `static`
+### [GENERIC_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L139 "Defined at: src/plupload.js:139") `static`
 
 Generic error for example if an exception is thrown inside Silverlight.
 
 <a name="HTTP_ERROR-property" />
-### [HTTP_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L143 "Defined at: src/plupload.js:143") `static`
+### [HTTP_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L148 "Defined at: src/plupload.js:148") `static`
 
 HTTP transport error. For example if the server produces a HTTP status other than 200.
 
 <a name="IO_ERROR-property" />
-### [IO_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L152 "Defined at: src/plupload.js:152") `static`
+### [IO_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L157 "Defined at: src/plupload.js:157") `static`
 
 Generic I/O error. For exampe if it wasn't possible to open the file stream on local machine.
 
 <a name="SECURITY_ERROR-property" />
-### [SECURITY_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L161 "Defined at: src/plupload.js:161") `static`
+### [SECURITY_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L166 "Defined at: src/plupload.js:166") `static`
 
 Generic I/O error. For exampe if it wasn't possible to open the file stream on local machine.
 
 <a name="INIT_ERROR-property" />
-### [INIT_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L170 "Defined at: src/plupload.js:170") `static`
+### [INIT_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L175 "Defined at: src/plupload.js:175") `static`
 
 Initialization error. Will be triggered if no runtime was initialized.
 
 <a name="FILE_SIZE_ERROR-property" />
-### [FILE_SIZE_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L179 "Defined at: src/plupload.js:179") `static`
+### [FILE_SIZE_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L184 "Defined at: src/plupload.js:184") `static`
 
 File size error. If the user selects a file that is too large it will be blocked and an error of this type will be triggered.
 
 <a name="FILE_EXTENSION_ERROR-property" />
-### [FILE_EXTENSION_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L188 "Defined at: src/plupload.js:188") `static`
+### [FILE_EXTENSION_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L193 "Defined at: src/plupload.js:193") `static`
 
 File extension error. If the user selects a file that isn't valid according to the filters setting.
 
 <a name="FILE_DUPLICATE_ERROR-property" />
-### [FILE_DUPLICATE_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L197 "Defined at: src/plupload.js:197") `static`
+### [FILE_DUPLICATE_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L202 "Defined at: src/plupload.js:202") `static`
 
 Duplicate file error. If prevent_duplicates is set to true and user selects the same file again.
 
 <a name="IMAGE_FORMAT_ERROR-property" />
-### [IMAGE_FORMAT_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L206 "Defined at: src/plupload.js:206") `static`
+### [IMAGE_FORMAT_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L211 "Defined at: src/plupload.js:211") `static`
 
 Runtime will try to detect if image is proper one. Otherwise will throw this error.
 
 <a name="IMAGE_MEMORY_ERROR-property" />
-### [IMAGE_MEMORY_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L215 "Defined at: src/plupload.js:215") `static`
+### [IMAGE_MEMORY_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L220 "Defined at: src/plupload.js:220") `static`
 
 While working on the image runtime will try to detect if the operation may potentially run out of memeory and will throw this error.
 
 <a name="IMAGE_DIMENSIONS_ERROR-property" />
-### [IMAGE_DIMENSIONS_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L224 "Defined at: src/plupload.js:224") `static`
+### [IMAGE_DIMENSIONS_ERROR](/moxiecode/plupload/blob/master/src/plupload.js#L229 "Defined at: src/plupload.js:229") `static`
 
 Each runtime has an upper limit on a dimension of the image it can handle. If bigger, will throw this error.
 
 <a name="mimeTypes-property" />
-### [mimeTypes](/moxiecode/plupload/blob/master/src/plupload.js#L233 "Defined at: src/plupload.js:233") 
+### [mimeTypes](/moxiecode/plupload/blob/master/src/plupload.js#L238 "Defined at: src/plupload.js:238") 
 
 Mime type lookup table.
 
@@ -149,7 +149,7 @@ Mime type lookup table.
 ## Methods
 
 <a name="typeOf-o-method" />
-### [typeOf(o)](/moxiecode/plupload/blob/master/src/plupload.js#L247 "Defined at: src/plupload.js:247") `static`
+### [typeOf(o)](/moxiecode/plupload/blob/master/src/plupload.js#L252 "Defined at: src/plupload.js:252") `static`
 
 Gets the true type of the built-in object (better version of typeof).
 
@@ -158,7 +158,7 @@ __Arguments__
 Object to check.
 
 <a name="extend-targetobj-method" />
-### [extend(target, obj)](/moxiecode/plupload/blob/master/src/plupload.js#L258 "Defined at: src/plupload.js:258") `static`
+### [extend(target, obj)](/moxiecode/plupload/blob/master/src/plupload.js#L263 "Defined at: src/plupload.js:263") `static`
 
 Extends the specified object with another object.
 
@@ -169,7 +169,7 @@ Object to extend.
 Multiple objects to extend with.
 
 <a name="guid--method" />
-### [guid()](/moxiecode/plupload/blob/master/src/plupload.js#L269 "Defined at: src/plupload.js:269") `static`
+### [guid()](/moxiecode/plupload/blob/master/src/plupload.js#L274 "Defined at: src/plupload.js:274") `static`
 
 Generates an unique ID. This is 99.99% unique since it takes the current time and 5 random numbers.
 The only way a user would be able to get the same ID is if the two persons at the same exact milisecond manages
@@ -178,7 +178,7 @@ It's more probable for the earth to be hit with an ansteriod. You can also if yo
 to an user unique key.
 
 <a name="each-objcallback-method" />
-### [each(obj, callback)](/moxiecode/plupload/blob/master/src/plupload.js#L282 "Defined at: src/plupload.js:282") `static`
+### [each(obj, callback)](/moxiecode/plupload/blob/master/src/plupload.js#L287 "Defined at: src/plupload.js:287") `static`
 
 Executes the callback function for each item in array/object. If you return false in the
 callback it will break the loop.
@@ -190,7 +190,7 @@ Object to iterate.
 Callback function to execute for each item.
 
 <a name="getPos-noderoot-method" />
-### [getPos(node, root)](/moxiecode/plupload/blob/master/src/plupload.js#L293 "Defined at: src/plupload.js:293") `static`
+### [getPos(node, root)](/moxiecode/plupload/blob/master/src/plupload.js#L298 "Defined at: src/plupload.js:298") `static`
 
 Returns the absolute x, y position of an Element. The position will be returned in a object with x, y fields.
 
@@ -201,7 +201,7 @@ HTML element or element id to get x, y position from.
 Optional root element to stop calculations at.
 
 <a name="getSize-node-method" />
-### [getSize(node)](/moxiecode/plupload/blob/master/src/plupload.js#L304 "Defined at: src/plupload.js:304") `static`
+### [getSize(node)](/moxiecode/plupload/blob/master/src/plupload.js#L309 "Defined at: src/plupload.js:309") `static`
 
 Returns the size of the specified node in pixels.
 
@@ -210,7 +210,7 @@ __Arguments__
 Node to get the size of.
 
 <a name="xmlEncode-s-method" />
-### [xmlEncode(s)](/moxiecode/plupload/blob/master/src/plupload.js#L314 "Defined at: src/plupload.js:314") `static`
+### [xmlEncode(s)](/moxiecode/plupload/blob/master/src/plupload.js#L319 "Defined at: src/plupload.js:319") `static`
 
 Encodes the specified string.
 
@@ -219,7 +219,7 @@ __Arguments__
 String to encode.
 
 <a name="toArray-obj-method" />
-### [toArray(obj)](/moxiecode/plupload/blob/master/src/plupload.js#L330 "Defined at: src/plupload.js:330") `static`
+### [toArray(obj)](/moxiecode/plupload/blob/master/src/plupload.js#L335 "Defined at: src/plupload.js:335") `static`
 
 Forces anything into an array.
 
@@ -228,7 +228,7 @@ __Arguments__
 Object with length field.
 
 <a name="inArray-needlearray-method" />
-### [inArray(needle, array)](/moxiecode/plupload/blob/master/src/plupload.js#L340 "Defined at: src/plupload.js:340") `static`
+### [inArray(needle, array)](/moxiecode/plupload/blob/master/src/plupload.js#L345 "Defined at: src/plupload.js:345") `static`
 
 Find an element in array and return it's index if present, otherwise return -1.
 
@@ -239,7 +239,7 @@ Element to find
 
 
 <a name="addI18n-pack-method" />
-### [addI18n(pack)](/moxiecode/plupload/blob/master/src/plupload.js#L351 "Defined at: src/plupload.js:351") `static`
+### [addI18n(pack)](/moxiecode/plupload/blob/master/src/plupload.js#L356 "Defined at: src/plupload.js:356") `static`
 
 Extends the language pack object with new items.
 
@@ -248,7 +248,7 @@ __Arguments__
 Language pack items to add.
 
 <a name="translate-str-method" />
-### [translate(str)](/moxiecode/plupload/blob/master/src/plupload.js#L361 "Defined at: src/plupload.js:361") `static`
+### [translate(str)](/moxiecode/plupload/blob/master/src/plupload.js#L366 "Defined at: src/plupload.js:366") `static`
 
 Translates the specified string by checking for the english string in the language pack lookup.
 
@@ -257,7 +257,7 @@ __Arguments__
 String to look for.
 
 <a name="isEmptyObj-obj-method" />
-### [isEmptyObj(obj)](/moxiecode/plupload/blob/master/src/plupload.js#L371 "Defined at: src/plupload.js:371") `static`
+### [isEmptyObj(obj)](/moxiecode/plupload/blob/master/src/plupload.js#L376 "Defined at: src/plupload.js:376") `static`
 
 Checks if object is empty.
 
@@ -266,7 +266,7 @@ __Arguments__
 Object to check.
 
 <a name="hasClass-objname-method" />
-### [hasClass(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L381 "Defined at: src/plupload.js:381") `static`
+### [hasClass(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L386 "Defined at: src/plupload.js:386") `static`
 
 Checks if specified DOM element has specified class.
 
@@ -277,7 +277,7 @@ DOM element like object to add handler to.
 Class name
 
 <a name="addClass-objname-method" />
-### [addClass(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L391 "Defined at: src/plupload.js:391") `static`
+### [addClass(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L396 "Defined at: src/plupload.js:396") `static`
 
 Adds specified className to specified DOM element.
 
@@ -288,7 +288,7 @@ DOM element like object to add handler to.
 Class name
 
 <a name="removeClass-objname-method" />
-### [removeClass(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L401 "Defined at: src/plupload.js:401") `static`
+### [removeClass(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L406 "Defined at: src/plupload.js:406") `static`
 
 Removes specified className from specified DOM element.
 
@@ -299,7 +299,7 @@ DOM element like object to add handler to.
 Class name
 
 <a name="getStyle-objname-method" />
-### [getStyle(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L411 "Defined at: src/plupload.js:411") `static`
+### [getStyle(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L416 "Defined at: src/plupload.js:416") `static`
 
 Returns a given computed style of a DOM element.
 
@@ -310,7 +310,7 @@ DOM element like object.
 Style you want to get from the DOM element
 
 <a name="addEvent-objnamecallbackoptional-method" />
-### [addEvent(obj, name, callback, (optional))](/moxiecode/plupload/blob/master/src/plupload.js#L421 "Defined at: src/plupload.js:421") `static`
+### [addEvent(obj, name, callback, (optional))](/moxiecode/plupload/blob/master/src/plupload.js#L426 "Defined at: src/plupload.js:426") `static`
 
 Adds an event handler to the specified object and store reference to the handler
 in objects internal Plupload registry (@see removeEvent).
@@ -326,7 +326,7 @@ Function to call when event occurs.
 key that might be used to add specifity to the event record.
 
 <a name="removeEvent-objnameoptional-method" />
-### [removeEvent(obj, name, (optional))](/moxiecode/plupload/blob/master/src/plupload.js#L434 "Defined at: src/plupload.js:434") `static`
+### [removeEvent(obj, name, (optional))](/moxiecode/plupload/blob/master/src/plupload.js#L439 "Defined at: src/plupload.js:439") `static`
 
 Remove event handler from the specified object. If third argument (callback)
 is not specified remove all events with the specified name.
@@ -340,7 +340,7 @@ Name of event listener to remove.
 might be a callback or unique key to match.
 
 <a name="removeAllEvents-objoptional-method" />
-### [removeAllEvents(obj, (optional))](/moxiecode/plupload/blob/master/src/plupload.js#L446 "Defined at: src/plupload.js:446") `static`
+### [removeAllEvents(obj, (optional))](/moxiecode/plupload/blob/master/src/plupload.js#L451 "Defined at: src/plupload.js:451") `static`
 
 Remove all kind of events from the specified object
 
@@ -351,7 +351,7 @@ DOM element to remove event listeners from.
 unique key to match, when removing events.
 
 <a name="cleanName-s-method" />
-### [cleanName(s)](/moxiecode/plupload/blob/master/src/plupload.js#L456 "Defined at: src/plupload.js:456") `static`
+### [cleanName(s)](/moxiecode/plupload/blob/master/src/plupload.js#L461 "Defined at: src/plupload.js:461") `static`
 
 Cleans the specified name from national characters (diacritics). The result will be a name with only a-z, 0-9 and _.
 
@@ -360,7 +360,7 @@ __Arguments__
 String to clean up.
 
 <a name="buildUrl-urlitems-method" />
-### [buildUrl(url, items)](/moxiecode/plupload/blob/master/src/plupload.js#L491 "Defined at: src/plupload.js:491") `static`
+### [buildUrl(url, items)](/moxiecode/plupload/blob/master/src/plupload.js#L496 "Defined at: src/plupload.js:496") `static`
 
 Builds a full url out of a base URL and an object with items to append as query string items.
 
@@ -371,7 +371,7 @@ Base URL to append query string items to.
 Name/value object to serialize as a querystring.
 
 <a name="formatSize-size-method" />
-### [formatSize(size)](/moxiecode/plupload/blob/master/src/plupload.js#L514 "Defined at: src/plupload.js:514") `static`
+### [formatSize(size)](/moxiecode/plupload/blob/master/src/plupload.js#L519 "Defined at: src/plupload.js:519") `static`
 
 Formats the specified number as a size string for example 1024 becomes 1 KB.
 
@@ -380,7 +380,7 @@ __Arguments__
 Size to format as string.
 
 <a name="parseSize-size-method" />
-### [parseSize(size)](/moxiecode/plupload/blob/master/src/plupload.js#L551 "Defined at: src/plupload.js:551") `static`
+### [parseSize(size)](/moxiecode/plupload/blob/master/src/plupload.js#L556 "Defined at: src/plupload.js:556") `static`
 
 Parses the specified size string into a byte value. For example 10kb becomes 10240.
 
@@ -389,7 +389,7 @@ __Arguments__
 String to parse or number to just pass through.
 
 <a name="predictRuntime-features-method" />
-### [predictRuntime(features)](/moxiecode/plupload/blob/master/src/plupload.js#L562 "Defined at: src/plupload.js:562") `static`
+### [predictRuntime(features)](/moxiecode/plupload/blob/master/src/plupload.js#L567 "Defined at: src/plupload.js:567") `static`
 
 A way to predict what runtime will be choosen in the current environment with the
 specified settings or a list of features/caps.

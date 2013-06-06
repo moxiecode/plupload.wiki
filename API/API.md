@@ -3,4 +3,5 @@
 * [[Uploader|Uploader]]
 * [[File|File]]
 * [[QueueProgress|QueueProgress]]
+* [[pluploadQueue|pluploadQueue]]
 * [[UI.Plupload|UI.Plupload]]
