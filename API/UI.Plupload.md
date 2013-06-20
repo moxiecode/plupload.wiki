@@ -10,6 +10,7 @@
 	* [removeFile(file)](#removeFile-file-method) 
 	* [clearQueue()](#clearQueue--method) 
 	* [getUploader()](#getUploader--method) 
+	* [refresh()](#refresh--method) 
 	* [notify(type, message)](#notify-typemessage-method) 
 	* [destroy()](#destroy--method) 
 * [Events](#events)
@@ -217,8 +218,16 @@ Clear the file queue.
 
 Retrieve internal plupload.Uploader object (usually not required).
 
+<a name="refresh--method" />
+### [refresh()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L724 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:724") 
+
+Trigger refresh procedure, specifically browse_button re-measure and re-position operations.
+Might get handy, when UI Widget is placed within the popup, that is constantly hidden and shown
+again - without calling this method after each show operation, dialog trigger might get displaced
+and disfunctional.
+
 <a name="notify-typemessage-method" />
-### [notify(type, message)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L724 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:724") 
+### [notify(type, message)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L737 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:737") 
 
 Display a message in notification area.
 
@@ -229,7 +238,7 @@ Type of the message, either `error` or `info`
 The text message to display.
 
 <a name="destroy--method" />
-### [destroy()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L754 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:754") 
+### [destroy()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L767 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:767") 
 
 Destroy the widget, the uploader, free associated resources and bring back original html.
 
