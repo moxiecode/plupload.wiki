@@ -50,7 +50,7 @@ Almost any DOM element can be turned into a file dialog trigger, but usually it 
 ### url 
 _Required_  
 
-For upload procedure to work, you should have an upload handler on the server-side, which will accept the files, do some security checks on them and finally move them to a destination folder. In `url` you must specify it's URI, either relative or absolute.
+Url of the server-side upload handler, which will accept the files, do some security checks on them and finally move them to a destination folder. Might be relative or absolute.
 
 <a name="filter" />
 ## Filter
