@@ -83,7 +83,7 @@ uploader.bind('FilesAdded', function(up, files) {
 	for (var i in files) {
 		html += '<li id="' + files[i].id + '">' + files[i].name + ' (' + plupload.formatSize(files[i].size) + ') <b></b></li>';
 	}
-	document.getElementById('filelist').innerHTML = html;
+	document.getElementById('filelist').innerHTML += html;
 });
 ```
 
@@ -142,9 +142,9 @@ uploader.init();
 uploader.bind('FilesAdded', function(up, files) {
 	var html = '';
 	for (var i in files) {
-		html += '<div id="' + files[i].id + '">' + files[i].name + ' (' + plupload.formatSize(files[i].size) + ') <b></b></div>';
+		html += '<li id="' + files[i].id + '">' + files[i].name + ' (' + plupload.formatSize(files[i].size) + ') <b></b></li>';
 	}
-	document.getElementById('filelist').innerHTML = html;
+	document.getElementById('filelist').innerHTML += html;
 });
 
 uploader.bind('UploadProgress', function(up, file) {
