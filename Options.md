@@ -77,7 +77,7 @@ Unfortunately browsers do not always interpret this option consistently (especia
 
 _Default:_ `0 (unlimited)`
 
-By default, file of any size may be added to the queue, if you want to constrain it, use `max_file_size`, it accepts either numeric or formatted values - e.g.: 204800 or "204800b" or "200kb". 
+By default, file of any size may be added to the queue, if you want to constrain it, use `max_file_size`, it accepts either numeric or formatted values - e.g.: `204800` or `"204800b"` or `"200kb"`. 
 
 _But_, in legacy browsers, that do not have support for `window.File` this option will cause `html4` runtime to fail and be ignored.
 
@@ -106,9 +106,7 @@ Not compatible with `html4` runtime. Requires special operational mode in case o
 ### multipart
 _Default:_ `true`
 
-Whether to send the file as _multipart/form-data_ or a binary stream. The latter case requires special care at  server-side.
-
-An excerpt from the bundled example `upload.php`:
+Whether to send the file as _multipart/form-data_ or simple binary stream. The latter case requires special care at  server-side. Here's an excerpt from bundled `upload.php`:
 
 ```php
 <?php
@@ -118,6 +116,15 @@ if (!$in = @fopen("php://input", "rb")) {
 }
 ...
 ```
+
+<a name="multipart_params" />
+### multipart_params
+
+Set of additional parameters to be passed along with each upload request. Each parameter should be represented by key/value pair. Arrays and objects are also supported. For example:
+
+
+
+
 
 <a name="useful-options" />
 ## Useful Options
