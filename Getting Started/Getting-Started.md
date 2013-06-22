@@ -11,7 +11,11 @@
 ### Prepare
 The latest build is always available from [Plupload 2 Beta Download](http://plupload.com/download.php) section on the [Plupload](http://plupload.com/) site.
 
-For the sake of simplicity let's copy the whole `js/` folder to the same place where our sample html will reside. Let's start by including `js/plupload.full.min.js`. Core API doesn't depend on jQuery or any other framework, so it can be used as it is.
+For the sake of simplicity let's copy the whole `js/` folder to the same place where our sample html will reside. 
+
+![File Structure](https://raw.github.com/wiki/moxiecode/plupload/Getting%20Started/01-file-structure.png)
+
+Let's start by including `js/plupload.full.min.js`. Core API doesn't depend on jQuery or any other framework, so it can be used as it is.
 
 <a name="html-structure" />
 ### Add minimal HTML structure
