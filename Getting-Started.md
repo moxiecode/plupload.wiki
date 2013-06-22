@@ -71,7 +71,7 @@ For simplicity we just move the file, without any checks (in real life this is w
 
 <a name="activate-queue" />
 ### Activate the File Queue
-This step is completely up to you. Here we simply reflect the fact of file selection by adding file names and their sizes to the improvised queue. Also we are going to display upload progress along each of the entries. To achieve this, let's hook our handlers onto _FilesAdded_ and _UploadProgress_ events:
+This step is completely up to you. In our example we simply add selected files to the improvised queue and will display upload progress along each one of them. To achieve this, let's hook onto _FilesAdded_ and _UploadProgress_ events:
 
 ```javascript
 uploader.bind('FilesAdded', function(up, files) {
@@ -83,7 +83,7 @@ uploader.bind('FilesAdded', function(up, files) {
 });
 ```
 
-For each file we generate a line in the list. Notice `<b></b>` tags, this is were we will display upload progress for the file.
+For each file we generate a line in the list. Notice empty `<b></b>` tags, this is were we will put the progress percentage.
 
 ```javascript
 uploader.bind('UploadProgress', function(up, file) {
@@ -94,7 +94,7 @@ That's it. There are plenty of other events fired by the uploader, you can find 
 
 <a name="activate-start-upload" />
 ### Activate Start Upload button
-Finally we need to initiate the upload when _Start Upload_ is clicked:
+Finally we initiate the upload when _Start Upload_ is clicked:
 
 ```javascript
 document.getElementById('start-upload').onclick = function() {
