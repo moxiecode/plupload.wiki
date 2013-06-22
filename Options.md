@@ -2,21 +2,21 @@
 * [Required Options](#required-options)
   * [browse_button](#browse_button)
   * [url](#url)
-* [Filtering](#filtering)
+* [Filter](#filter)
   * [filters](#filters) `[]`
   * [max_file_size](#max_file_size) `0 (unlimited)`
   * [prevent_duplicates](#prevent_duplicates) `false`
-* [Controlling the Request](#controlling-the-request)
+* [Control the Request](#control-the-request)
   * [headers](#headers) `undefined`
   * [multipart](#multipart) `true`
   * [multipart_params](#multipart_params) `undefined`
   * [max_retries](#max_retries) `0`
-* [Chunking](#chunking) _Disabled by default_
+* [Chunk](#chunk) _Disabled by default_
   * [chunks](#chunks) `undefined`
       * [size](#chunks.size) `0 (disabled)`
       * [send_chunk_number](#send_chunk_number) `false`
   * [chunk_size](#chunk_size) `0 (disabled)` _Alias for [chunks.size](#chunks.size) (depricated)_
-* [Client-Side Image Resizing](#client-side-resize) _Disabled by default_
+* [Client-Side Image Resize](#client-side-resize) _Disabled by default_
   * [resize](#resize) `undefined`
       * [width](#resize.width) _Defaults to original width of the image_
       * [height](#resize.height) _Defaults to original height of the image_
