@@ -3,31 +3,39 @@
   * [browse_button](#browse_button)
   * [url](#url)
 * [Filtering](#filtering)
-  * [filters](#filters)
+  * [filters](#filters) `[]`
   * [max_file_size](#max_file_size) `0 (unlimited)`
   * [prevent_duplicates](#prevent_duplicates) `false`
 * [Controlling the Request](#controlling-the-request)
-  * [headers](#headers)
+  * [headers](#headers) `undefined`
   * [multipart](#multipart) `true`
-  * [multipart_params](#multipart_params)
+  * [multipart_params](#multipart_params) `undefined`
   * [max_retries](#max_retries) `0`
-* [Chunking](#chunking)
-  * [chunks](#chunks) `disabled`
+* [Chunking](#chunking) _Disabled by default_
+  * [chunks](#chunks) `undefined`
       * [size](#chunks.size) `0 (disabled)`
       * [send_chunk_number](#send_chunk_number) `false`
   * [chunk_size](#chunk_size) `0 (disabled)` _Alias for [chunks.size](#chunks.size) (depricated)_
-* [Client-Side Image Resizing](#client-side-resize)
-  * [resize](#resize)
-      * [width](#resize.width)
-      * [height](#resize.height)
+* [Client-Side Image Resizing](#client-side-resize) _Disabled by default_
+  * [resize](#resize) `undefined`
+      * [width](#resize.width) _Defaults to original width of the image_
+      * [height](#resize.height) _Defaults to original height of the image_
       * [quality](#resize.quality) `90`
       * [crop](#resize.crop) `false`
       * [preserve_headers](#resize.preserve_headers) `true`
+* [Drag'n'Drop Files from the Desktop](#drag-and-drop-files) _Disabled by default_
+  * [drop_element](#drop_element) `undefined`
 * [Useful Options](#useful-options)
   * [multi_selection](#multi_selection) `false`
-* [Other Options](#notable-options)
+  * [required_features](#required_features) `undefined`
+  * [unique_names](#unique_names) `false`
+* [Optional](#optional)
   * [runtimes](#runtimes) `"html5,flash,silverlight,html4"`
   * [file_data_name](#file_data_name) `"file"`
+  * [container](#container) _Defaults to a parent node of [browse_button](#browse_button)_
+  * [flash_swf_url](#flash_swf_url) `"js/Moxie.swf"`
+  * [silverlight_xap_url](#silverlight_xap_url) `js/Moxie.xap`
+
 
 
 <a name="useful-options" />
@@ -50,5 +58,4 @@ Usually you do not even need to care about this optionBy default, Plupload will 
 <a name="file_data_name" />
 ### file_data_name `"file"`
 Value of `file_data_name` will be used as the name for the actual file field in multipart request. So that in PHP, for example, you will be able to access it through: `$_FILES["file"]`. If for some reason you need it to be named differently, you can do it here.
-
 
