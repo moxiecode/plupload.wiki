@@ -48,13 +48,13 @@ uploader.init();
 </script>
 ```
 
-Notice that we explicitly call `init()` method on the uploader object to actually initialize it. There's is a reason for that, but let's leave the explanation for later. For now just remember that we call it, _before_ we bind any event listeners to the uploader.
+Notice that we explicitly call `init()` method on the uploader object to actually initialize it. There's is a reason for that, but let's leave the explanation for later. For now simply remember that we call it, _before_ we bind any event listeners to the uploader.
 
 Typically your configuration will be larger, but for now this is all you need - browse button and url of a server-side handler, that will accept the files, do some security checks on them and finally move them to a destination folder. 
 
 <a name="create-upload-handler" />
 ### Create upload handler
-Let's do a couple of things right away - create the destination folder `uploads/` where we will put the files (it should have write permissions) and `upload.php` that will move the files to it. 
+Let's do a couple of things right away - create destination folder - `uploads/`, where we will put the files (it should have write permissions) and the upload handler - `upload.php`, which will put them. 
 
 You might not be using PHP of course, but the main logic is very simple and easily portable to any other server-side language.
 
@@ -71,7 +71,7 @@ move_uploaded_file($_FILES["file"]["tmp_name"], "uploads/$fileName");
 die('{"OK": 1}');
 ```
 
-For simplicity we just move the file, without any checks (in real life this is wrong of course). Also it is better to output some response from the server (simple JSON for example), this way you will make sure that Plupload will detect the end of request, whatever the runtime.
+For simplicity we only move the file, without any checks (in real life this is wrong of course). Also it is better to output some response from the server (simple JSON for example), this way you will make sure that Plupload will detect the end of request, whatever the runtime.
 
 <a name="activate-queue" />
 ### Activate the File Queue
