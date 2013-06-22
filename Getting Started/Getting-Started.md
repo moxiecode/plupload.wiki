@@ -71,7 +71,7 @@ move_uploaded_file($_FILES["file"]["tmp_name"], "uploads/$fileName");
 die('{"OK": 1}');
 ```
 
-For simplicity we only move the file, without any checks (in real life this is wrong of course). Also it is better to output some response from the server (simple JSON for example), this way you will make sure that Plupload will detect the end of request, whatever the runtime.
+For simplicity we only move the file, without any checks (in real life this is wrong of course). Also it is better to output some response from the server (simple JSON for example), this way you will make sure that Plupload will detect the end of a request, whatever the runtime.
 
 <a name="activate-queue" />
 ### Activate the File Queue
