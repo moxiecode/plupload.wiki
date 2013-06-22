@@ -1,11 +1,24 @@
-The latest build is always available in [Plupload 2 Beta Download](http://plupload.com/download.php) section from the [Plupload](http://plupload.com/) site.
+### Table of Contents
+* [Prepare](#prepare)
+* [Add minimal HTML structure](#html-structure)
+* [Initialize Plupload](#init-plupload)
+* [Create upload handler](#create-upload-handler)
+* [Activate the file queue](#activate-queue)
+* [Activate Start Upload button](#activate-start-upload)
+* [Full example](#full-example)
 
-Let's start with `plupload.full.min.js` - you can find it in `js/` folder, along with other compilations of the same code base and Flash or Silverlight shims (we will talk about them later). By the way, for the sake of simplicity we assume that you copy the Core API doesn't depend on jQuery or any other framework, so it can be used as it is. Simply include `plupload.full.min.js` in the `head` tag (for simplicity) of your html document (see an example below) and proceed to the next step.
+<a name="prepare" />
+### Prepare
+The latest build is always available from [Plupload 2 Beta Download](http://plupload.com/download.php) section on the [Plupload](http://plupload.com/) site.
 
-Now we need a couple of DOM elements to turn into the main functional components of any file uploader - Browse button, Upload button and the File Queue:
+For the sake of simplicity let's copy the whole `js/` folder to the same place where our sample html will reside. Let's start by including `js/plupload.full.min.js`. Core API doesn't depend on jQuery or any other framework, so it can be used as it is.
+
+<a name="html-structure" />
+### Add minimal HTML structure
+Now we need a couple of DOM elements to turn into the main functional components of a typical file uploader - browse button, upload button and the file queue:
 
 ```html
-<div id="filelist"></div>
+<ul id="filelist"></ul>
 <br />
 
 <div id="container">
@@ -16,15 +29,130 @@ Now we need a couple of DOM elements to turn into the main functional components
 
 Let's bring these to life now.
 
-First we instantiate Plupload Uploader:
+<a name="init-plupload" />
+### Initialize Plupload
+First, we instantiate Plupload uploader:
 
 ```html
 <script type="text/javascript">
 var uploader = new plupload.Uploader({
-	browse_button: 'browse', 
+	browse_button: 'browse', // this can be an id of a DOM element or the DOM element itself
 	url: 'upload.php'
 });
+
+uploader.init();
 </script>
 ```
 
-Usually your configuration object will be larger, but for now this is all we need - browse button and url of the server-side upload handler, that will accept the files, do some security checks on them and move to a destination directory (here we mean it to be `upload.php`). Let's do a couple of things right away - create a folder `uploads/` (having write permissions of course) where we will move our uploaded files and `upload.php` that will do just that. You might not be using PHP of course, but the main logic is very simple and easily portable to any other server-side technology.
+Notice that we explicitly call `init()` method on the uploader object to actually initialize it. There's is a reason for that, but let's leave the explanation for later.
+
+Typically your configuration will be larger, but for now this is all you need - browse button and url of a server-side handler, that will accept the files, do some security checks on them and finally move them to a destination folder. 
+
+<a name="create-upload-handler" />
+### Create upload handler
+Let's do a couple of things right away - create the destination folder `uploads/` where we will put the files (it should have write permissions) and `upload.php` that will move the files to it. 
+
+You might not be using PHP of course, but the main logic is very simple and easily portable to any other server-side language.
+
+```php
+<?php
+
+if (empty($_FILES) || $_FILES["file"]["error"]) {
+	die('{"OK": 0}');
+}
+
+$fileName = $_FILES["file"]["name"];
+move_uploaded_file($_FILES["file"]["tmp_name"], "uploads/$fileName");
+
+die('{"OK": 1}');
+```
+
+For simplicity we just move the file, without any checks (in real life this is wrong of course). Also it is better to output some response from the server (simple JSON for example), this way you will make sure that Plupload will detect the end of request, whatever the runtime.
+
+<a name="activate-queue" />
+### Activate the file queue
+This step is completely up to you. Here we simply reflect the fact of file selection by adding file names and their sizes to the improvised queue. Also we are going to display upload progress along each of the entries. To achieve this, let's hook our handlers onto _FilesAdded_ and _UploadProgress_ events:
+
+```javascript
+uploader.bind('FilesAdded', function(up, files) {
+	var html = '';
+	for (var i in files) {
+		html += '<li id="' + files[i].id + '">' + files[i].name + ' (' + plupload.formatSize(files[i].size) + ') <b></b></li>';
+	}
+	document.getElementById('filelist').innerHTML = html;
+});
+```
+
+For each file we generate a line in the list. Notice `<b></b>` tags, this is were we will display upload progress for the file.
+
+```javascript
+uploader.bind('UploadProgress', function(up, file) {
+	document.getElementById(file.id).getElementsByTagName('b')[0].innerHTML = '<span>' + file.percent + "%</span>";
+});
+```
+That's it. There are plenty of other events fired by the uploader, you can find the full reference in the [API pages](https://github.com/moxiecode/plupload/wiki/Uploader#wiki-events).
+
+<a name="activate-start-upload" />
+### Activate Start Upload button
+Finally we need to initiate the upload when _Start Upload_ is clicked:
+
+```javascript
+document.getElementById('start-upload').onclick = function() {
+	uploader.start();
+};
+```
+
+<a name="full-example" />
+### Full example
+
+```javascript
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+
+<title>Plupload - Getting Started</title>
+
+<script type="text/javascript" src="js/plupload.full.min.js"></script>
+
+</head>
+<body>
+
+<ul id="filelist"></ul>
+<br />
+
+<div id="container">
+    <a id="browse" href="javascript:;">[Browse...]</a> 
+    <a id="start-upload" href="javascript:;">[Start Upload]</a>
+</div>
+
+<script type="text/javascript">
+
+var uploader = new plupload.Uploader({
+	browse_button: 'browse', // this can be an id of a DOM element or the DOM element itself
+	url: 'upload.php'
+});
+
+uploader.init();
+
+uploader.bind('FilesAdded', function(up, files) {
+	var html = '';
+	for (var i in files) {
+		html += '<div id="' + files[i].id + '">' + files[i].name + ' (' + plupload.formatSize(files[i].size) + ') <b></b></div>';
+	}
+	document.getElementById('filelist').innerHTML = html;
+});
+
+uploader.bind('UploadProgress', function(up, file) {
+	document.getElementById(file.id).getElementsByTagName('b')[0].innerHTML = '<span>' + file.percent + "%</span>";
+});
+
+document.getElementById('start-upload').onclick = function() {
+	uploader.start();
+};
+
+</script>
+</body>
+</html>
+```
+And here's the [Gist](https://gist.github.com/jayarjo/5836202#file-getting-started-01).
