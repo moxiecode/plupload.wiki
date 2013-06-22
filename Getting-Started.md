@@ -3,7 +3,7 @@
 * [Add minimal HTML structure](#html-structure)
 * [Initialize Plupload](#init-plupload)
 * [Create upload handler](#create-upload-handler)
-* [Activate the file queue](#activate-queue)
+* [Activate the File Queue](#activate-queue)
 * [Activate Start Upload button](#activate-start-upload)
 * [Full example](#full-example)
 
@@ -70,7 +70,7 @@ die('{"OK": 1}');
 For simplicity we just move the file, without any checks (in real life this is wrong of course). Also it is better to output some response from the server (simple JSON for example), this way you will make sure that Plupload will detect the end of request, whatever the runtime.
 
 <a name="activate-queue" />
-### Activate the file queue
+### Activate the File Queue
 This step is completely up to you. Here we simply reflect the fact of file selection by adding file names and their sizes to the improvised queue. Also we are going to display upload progress along each of the entries. To achieve this, let's hook our handlers onto _FilesAdded_ and _UploadProgress_ events:
 
 ```javascript
@@ -105,7 +105,7 @@ document.getElementById('start-upload').onclick = function() {
 <a name="full-example" />
 ### Full example
 
-```javascript
+```html
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" dir="ltr">
 <head>
