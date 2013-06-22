@@ -36,7 +36,17 @@
   * [flash_swf_url](#flash_swf_url) `"js/Moxie.swf"`
   * [silverlight_xap_url](#silverlight_xap_url) `js/Moxie.xap`
 
+<a name="required-options" />
+## Required Options
+Plupload has only two required options: [browse_button](#browse_button) and [url](#url). The rest is optional.
 
+<a name="browse_button" />
+### browse_button _required_
+Almost any DOM element can be turned into a file dialog trigger, but usually it is either a button, actual file input or an image. Value for the option can be either a DOM element itself or it's _id_.
+
+<a name="url" />
+### url _required_
+For upload procedure to work, you should have an upload handler on the server-side, which will accept the files, do some security checks on them and finally move them to a destination folder. In `url` you must specify it's URI, either relative or absolute.
 
 <a name="useful-options" />
 ## Useful Options
@@ -58,4 +68,3 @@ Usually you do not even need to care about this optionBy default, Plupload will 
 <a name="file_data_name" />
 ### file_data_name `"file"`
 Value of `file_data_name` will be used as the name for the actual file field in multipart request. So that in PHP, for example, you will be able to access it through: `$_FILES["file"]`. If for some reason you need it to be named differently, you can do it here.
-
