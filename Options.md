@@ -41,18 +41,43 @@
 Plupload has only two required options: [browse_button](#browse_button) and [url](#url). The rest is optional.
 
 <a name="browse_button" />
-### browse_button _required_
+### browse_button
+_required_  
+
 Almost any DOM element can be turned into a file dialog trigger, but usually it is either a button, actual file input or an image. Value for the option can be either a DOM element itself or it's _id_.
 
 <a name="url" />
-### url _required_
+### url 
+_required_  
+
 For upload procedure to work, you should have an upload handler on the server-side, which will accept the files, do some security checks on them and finally move them to a destination folder. In `url` you must specify it's URI, either relative or absolute.
+
+<a name="filter" />
+## Filter
+
+<a name="filters" />
+### filters
+_Default:_ `[]`
+
+By default any file type is allowed to be picked, which is obviously a rarely wanted feature. By supplying array of file types you can narrow the spectre down to only desired ones.
+
+Accept only images and zip archives:
+```javascript
+filters : [
+	{title : "Image files", extensions : "jpg,gif,png"},
+	{title : "Zip files", extensions : "zip"}
+]
+```
+`title` property will be used as a title for the filter, where supported.
+
+Unfortunately browsers do not always interpret this option consistently (especially if `html5` runtime is chosen). For example, no matter what, Firefox will always make it possible to select any file type, and provide file type filters only in a drop-down box below, as if they were optional and not intended. Additionally the _accept_ attribute of the `input[type="file"]` element 'causes some problems, for more information on this check ["Although I specify file extension in filters, I still cannot pick it up in file dialog or drag and drop, why?"](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-cannot-select-file-format) entry from our [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions).
 
 <a name="useful-options" />
 ## Useful Options
 
 <a name="multi_selection" />
-### multi_selection `false`
+### multi_selection 
+_Default_: `false`
 
 By default, Plupload lets you select only one file from the browse dialog at a time. Setting `multi_selection` to `true`, will allow you to select multiple. 
 
