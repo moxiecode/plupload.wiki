@@ -38,17 +38,17 @@
 
 <a name="required-options" />
 ## Required Options
-Plupload has only two required options: [browse_button](#browse_button) and [url](#url). The rest is optional.
+Plupload has only two required options: [browse_button](#browse_button) and [url](#url). The rest is optional. If any of these is missing, initialization will result in `Error` event with the code of `plupload.INIT_ERROR`.
 
 <a name="browse_button" />
 ### browse_button
-_required_  
+_Required_  
 
 Almost any DOM element can be turned into a file dialog trigger, but usually it is either a button, actual file input or an image. Value for the option can be either a DOM element itself or it's _id_.
 
 <a name="url" />
 ### url 
-_required_  
+_Required_  
 
 For upload procedure to work, you should have an upload handler on the server-side, which will accept the files, do some security checks on them and finally move them to a destination folder. In `url` you must specify it's URI, either relative or absolute.
 
@@ -71,6 +71,53 @@ filters : [
 `title` property will be used as a title for the filter, where supported.
 
 Unfortunately browsers do not always interpret this option consistently (especially if `html5` runtime is chosen). For example, no matter what, Firefox will always make it possible to select any file type, and provide file type filters only in a drop-down box below, as if they were optional and not intended. Additionally the _accept_ attribute of the `input[type="file"]` element 'causes some problems, for more information on this check ["Although I specify file extension in filters, I still cannot pick it up in file dialog or drag and drop, why?"](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-cannot-select-file-format) entry from our [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions).
+
+<a name="max_file_size" />
+### max_file_size
+
+_Default:_ `0 (unlimited)`
+
+By default, file of any size may be added to the queue, if you want to constrain it, use `max_file_size`, it accepts either numeric or formatted values - e.g.: 204800 or "204800b" or "200kb". 
+
+_But_, in legacy browsers, that do not have support for `window.File` this option will cause `html4` runtime to fail and be ignored.
+
+If violated, triggers `Error` event with the code of `plupload.FILE_SIZE_ERROR`.
+
+<a name="prevent_duplicates" />
+### prevent_duplicates
+
+_Default:_ `false`
+
+If set to `true`, Plupload will compare the files that are added to those that are already in the queue and if the match is found - having the same name and size, file will be ignored.
+
+If violated, triggers `Error` event with the code of `plupload.FILE_DUPLICATE_ERROR`.
+
+<a name="control-the-request" />
+## Control the Request
+
+<a name="headers" />
+### headers
+
+A way to pass custom HTTP headers with each upload request. Mere set of key/value pairs of header names and their values.
+
+Not compatible with `html4` runtime. Requires special operational mode in case of `flash` and `silverlight` runtimes.
+
+<a name="multipart" />
+### multipart
+_Default:_ `true`
+
+Whether to send the file as _multipart/form-data_ or a binary stream. The latter case requires special care at  server-side.
+
+An excerpt from the bundled example `upload.php`:
+
+```php
+<?php
+...
+if (!$in = @fopen("php://input", "rb")) {
+	die('{"jsonrpc" : "2.0", "error" : {"code": 101, "message": "Failed to open input stream."}, "id" : "id"}');
+}
+...
+```
 
 <a name="useful-options" />
 ## Useful Options
