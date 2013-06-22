@@ -48,7 +48,7 @@ uploader.init();
 </script>
 ```
 
-Notice that we explicitly call `init()` method on the uploader object to actually initialize it. There's is a reason for that, but let's leave the explanation for later.
+Notice that we explicitly call `init()` method on the uploader object to actually initialize it. There's is a reason for that, but let's leave the explanation for later. For now just remember that we call it, _before_ we bind any event listeners to the uploader.
 
 Typically your configuration will be larger, but for now this is all you need - browse button and url of a server-side handler, that will accept the files, do some security checks on them and finally move them to a destination folder. 
 
