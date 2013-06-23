@@ -44,13 +44,13 @@ uploader.bind('ChunkUploaded', function(up, file, info) {
 * `offset` - chunk offset in bytes from the beginning of the file
 * `total` - full file size
 * `status` - HTTP status code (e.g. 200)
-* `response` - full server response in the text form
+* `response` - full server response in text form
 * `responseHeaders` - HTTP response headers (in some cases might be empty, for example in `html4` runtime)
 
 <a name="server-side" />
 ### Server-side handling
 
-Along with each chunk three additional arguments are sent - the name of the file, total number of chunks and the ordinal number of the current chunk in a whole sequence. This is how you can handle it in PHP for example:
+Along with each chunk three additional arguments are sent - the name of the file, total number of chunks and the ordinal number of the current chunk in a whole sequence. This is how you handle it in PHP for example:
 
 ```php
 <?php
