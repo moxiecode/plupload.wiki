@@ -95,4 +95,4 @@ if (!$chunks || $chunk == $chunks - 1) {
 die('{"OK": 1, "info": "Upload successful."}');
 ```
 
-Notice that this code is written so that it can successfully handle upload with or without chunking.
+_Notice_ that this code is written so that it can successfully handle upload with or without chunking.
