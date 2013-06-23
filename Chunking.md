@@ -7,14 +7,14 @@
 <a name="some-insight" />
 ### Some insight
 
-Plupload has built-in support for chunking, although it is disabled by default. What happens when it is activated is that instead of sending a complete file, Plupload splits it into chunks of predefined size and uploads them one by one to be reassembled back to a complete file on server-side. Obviously such procedure requires some [additional care](#send_chunk_number) from upload handler (see below). 
+Plupload has a built-in support for chunking, although it is disabled by default. What happens when it is activated, is that instead of sending a complete file, Plupload splits it into chunks of predefined size and uploads them one by one to be reassembled back to a complete file on a server-side. Obviously such procedure requires some [additional care](#server-side) from upload handler ([see below](#server-side)). 
 
 Check: ["When to use chunking and when not?"](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-when-to-use-chunking-and-when-not) from our [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions) for a bit of history and theory behind the chunking feature in Plupload.
 
 <a name="configuration" />
 ### Configuration
 
-We will build up on a code from [Getting Started](https://github.com/moxiecode/plupload/wiki/Getting-Started#wiki-full-example), all we need to add though is a `chunk_size` option:
+We will build up on a code from [Getting Started](https://github.com/moxiecode/plupload/wiki/Getting-Started#wiki-full-example), all we need to add though is only a `chunk_size` option:
 
 ```javascript
 var uploader = new plupload.Uploader({
@@ -30,9 +30,9 @@ var uploader = new plupload.Uploader({
 <a name="events" />
 ### Events
 
-Each uploaded chunk triggers _ChunkUploaded_ event if upload was successful and _Error_ (`plupload.HTTP_ERROR`) if upload failed for some reason. Additionally if `max_retries` option is set and is bigger than `0`, which is default, chunk will be re-uploaded that many times in case of failure, until it actually results in _Error_ event.
+Each uploaded chunk triggers _ChunkUploaded_ event if upload was successful and _Error_ (`plupload.HTTP_ERROR`) if upload failed for some reason. Additionally if `max_retries` option is set and is bigger than `0`, which is default, chunk will be re-uploaded that many times in case of failure, before it actually results in _Error_ event.
 
-_ChunkUploaded_ is similar to _FileUploaded_ event, the only real difference is that the former relates to a part of the file and contains some additional properties in a third argument:
+_ChunkUploaded_ is similar to _FileUploaded_ event. The only real difference is that the former relates to a part of the file and contains some additional properties in a third argument:
 
 ```javascript
 uploader.bind('ChunkUploaded', function(up, file, info) {
@@ -40,7 +40,7 @@ uploader.bind('ChunkUploaded', function(up, file, info) {
 });
 ```
 
-`info` has the following properties: 
+`info` contains the following properties: 
 * `offset` - chunk offset in bytes from the beginning of the file
 * `total` - full file size
 * `status` - HTTP status code (e.g. 200)
@@ -50,7 +50,7 @@ uploader.bind('ChunkUploaded', function(up, file, info) {
 <a name="server-side" />
 ### Server-side handling
 
-Along with each chunk two additional arguments are sent - total number of chunks and the ordinal number of the current chunk in a whole sequence. This is how you can handle it in PHP for example:
+Along with each chunk three additional arguments are sent - the name of the file, total number of chunks and the ordinal number of the current chunk in a whole sequence. This is how you can handle it in PHP for example:
 
 ```php
 <?php
@@ -94,3 +94,5 @@ if (!$chunks || $chunk == $chunks - 1) {
 
 die('{"OK": 1, "info": "Upload successful."}');
 ```
+
+Notice that this code is written so that it can successfully handle upload with or without chunking.
