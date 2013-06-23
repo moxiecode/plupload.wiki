@@ -12,7 +12,7 @@
   * [multipart_params](#multipart_params) `undefined`
   * [max_retries](#max_retries) `0`
 * [Chunk](#chunk) _Disabled by default_
-  * [chunks](#chunks) `undefined`
+  * [chunks](#chunks)
       * [size](#chunks.size) `0 (disabled)`
       * [send_chunk_number](#send_chunk_number) `false`
   * [chunk_size](#chunk_size) `0 (disabled)` _Alias for [chunks.size](#chunks.size) (depricated)_
@@ -59,7 +59,7 @@ Url of the server-side upload handler, which will accept the files, do some secu
 ### filters
 _Default:_ `[]`
 
-By default any file type is allowed to be picked, which is obviously a rarely wanted feature. By supplying array of file types you can narrow the spectre down to only desired ones.
+By default any file type is allowed to be picked, which is obviously a rarely wanted case. By supplying array of file types you can narrow the spectre down to only desired ones.
 
 Accept only images and zip archives:
 ```javascript
@@ -122,7 +122,48 @@ if (!$in = @fopen("php://input", "rb")) {
 
 Set of additional parameters to be passed along with each upload request. Each parameter should be represented by key/value pair. Arrays and objects are also supported. For example:
 
+```javascript
+multipart_params: {
+	one: '1',
+	two: '2',
+	three: '3',
+	object: {
+		four: '4',
+		five: '5'
+	},
+	array: ['6', '7', '8']
+}
+```
 
+<a name="max_retries" />
+### max_retries
+
+_Default:_ `0 (no retries)`  
+
+If `max_retries` is greater than `0`, upload will be retried that many times in case of `plupload.HTTP_ERROR`. Be it complete file or a single [chunk](#chunk).
+
+<a name="chunk" />
+## Chunk
+Plupload has a built-in support for chunking - file is split into chunks and uploaded part by part and then reassembled on the server-side. Obviously this requires some [additional care](#send_chunk_number) from upload handler (see below). 
+
+For more information see: ["When to use chunking and when not?"](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-when-to-use-chunking-and-when-not) from our [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions).
+
+<a name="chunks" />
+### chunks
+
+#### chunks.size
+<a name="chunks.size" />
+
+_Default:_ `0 (disabled)`
+
+<a name="chunks.send_chunk_number" />
+#### chunks.send_chunk_number
+
+_Default:_ `false`
+
+Plupload currently supports two different formats for sending chunks. 
+
+The first one (`chunks.send_chunk_number = true`) comes from original Plupload ([1.x branch](https://github.com/moxiecode/plupload/tree/1.x)), when along with each chunk, two additional arguments are sent - total number of chunks (`chunks`) and the ordinal number of the current chunk in a whole sequence (`chunk`). This is how you would handle it in PHP:
 
 
 
