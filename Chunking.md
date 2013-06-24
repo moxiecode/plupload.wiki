@@ -25,7 +25,7 @@ var uploader = new plupload.Uploader({
 });
 ```
 
-`chunk_size` accepts either an amount in bytes or a formatted string, e.g: `204800` or `"204800b"`` or "200kb"`.
+`chunk_size` accepts either a size in bytes or a formatted string, e.g: `204800` or `"204800b"`` or "200kb"`.
 
 <a name="events" />
 ### Events
