@@ -114,7 +114,7 @@ But as the time went by and `HTML5` came into play, idea of chunking changed a b
 
 In general _chunking would be a very good_ and _actually recommended feature to enable_ by us, **if not Flash runtime**. Problem with Flash is that it doesn't allow access to raw file source and streaming upload (without preloading the file in memory) at the same time. So here's the paradox - to create a chunk we have to preload the file in memory first, but this operation by itself will obviously ruin the purpose of chunking in first place!.. Although it is still possible to overcome server limit on file size this way.
 
-**So to sum up - use chunking if:**
+**So to sum this up - use chunking if:**
 
 1. you got to overcome server limitation on file size
 2. you will be uploading huge files, **over 2gb** (but be sure **to omit Flash** from list of potential runtimes in this case)
