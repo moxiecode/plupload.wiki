@@ -72,7 +72,7 @@ To support cross-origin requests, Flash requires `crossdomain.xml` - special pol
 </cross-domain-policy>
 ```
 
-Again, we simply allow all domains here. You might want to restrict this to specific ones only. Also notice an attribute `secure="false"` - it will make your bucket accessible via HTTPS. If you want to allow only secured connections, then set this attribute to `true`.
+Again, we simply allow all domains here. You might want to restrict this to specific ones only. Also notice an attribute `secure="false"` - it will make your bucket accessible via both HTTP and HTTPS. If you want to allow only secured connections (HTTPS), then set this attribute to `true`.
 
 Finally, **do not forget** to make `crossdomain.xml` public - files do not automatically inherit bucket permissions and you have to do it manually.
 
