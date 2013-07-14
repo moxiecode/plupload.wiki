@@ -60,7 +60,12 @@ resize: {
 }
 ```
 
-Configuration like this will make sure that image will be center-cropped to 100x100 before it is actually uploaded. Hence it can be:
+Configuration like this will make sure that image will be center-cropped to 100x100 before it is actually uploaded. 
+
+### Drop JPEG quality
+<a name="drop-quality" />
+
+`quality` sub-option can be used with other resizing options or without them, since sometimes it might be required to decrease the images size without changing its dimensions. Hence it can be:
 
 ```javascript
 resize: {
@@ -80,11 +85,6 @@ resize: {
 ```
 
 It is worth to mention once more that this is applicable only to JPEGs, since PNG is lossless format and doesn't understand quality gradations.
-
-### Drop JPEG quality
-<a name="drop-quality" />
-
-`quality` sub-option can be used with other resizing options or without them, since sometimes it might be required to decrease the images size without changing its dimensions.
 
 ### Strip JPEG meta headers
 <a name="strip-headers" />
