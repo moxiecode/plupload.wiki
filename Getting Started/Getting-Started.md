@@ -80,8 +80,8 @@ This step is completely up to you. In our example we simply add selected files t
 ```javascript
 uploader.bind('FilesAdded', function(up, files) {
 	var html = '';
-	for (var i in files) {
-		html += '<li id="' + files[i].id + '">' + files[i].name + ' (' + plupload.formatSize(files[i].size) + ') <b></b></li>';
+	plupload.each(files, function(file) {
+		html += '<li id="' + file.id + '">' + file.name + ' (' + plupload.formatSize(file.size) + ') <b></b></li>';
 	}
 	document.getElementById('filelist').innerHTML += html;
 });
