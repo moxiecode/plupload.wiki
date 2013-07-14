@@ -4,6 +4,7 @@
 * [Initialize Plupload](#init-plupload)
 * [Create upload handler](#create-upload-handler)
 * [Activate the File Queue](#activate-queue)
+* [Error handling](#error-handling)
 * [Activate Start Upload button](#activate-start-upload)
 * [Full example](#full-example)
 
@@ -95,6 +96,26 @@ uploader.bind('UploadProgress', function(up, file) {
 });
 ```
 That's it. There are plenty of other events fired by the uploader, you can find the full reference in the [API pages](https://github.com/moxiecode/plupload/wiki/Uploader#wiki-events).
+
+### Error handling
+<a name="error-handling" />
+
+Another thing you absolutely need to implement is error handling. It may seem boring and completely unnecessary, when everything _just works_, but it might help you to save hours of beating your head against the wall, if suddenly something somewhere goes wrong.
+
+So, lets add just one more chunk of html to our structure:
+```html
+<br />
+<pre id="console"></pre>
+```
+
+And another event listener:
+```javascript
+uploader.bind('Error', function(up, err) {
+	document.getElementById('console').innerHTML += "\nError #" + err.code + ": " + err.message;
+});
+```
+
+What this does is simply logs all errors to the improvised console.
 
 <a name="activate-start-upload" />
 ### Activate Start Upload button
