@@ -68,6 +68,8 @@ var uploader = new plupload.Uploader({
 <a name="drop-quality" />
 
 
+### Strip JPEG meta headers
+<a name="strip-headers" />
 
 ### Limitations
 <a name="limitations" />
