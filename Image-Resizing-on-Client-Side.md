@@ -10,7 +10,7 @@
 ### Intro
 <a name="intro" />
 
-Plupload supports manipulating images (jpegs and pngs) on client-side, which includes downsizing them, dropping their quality (for jpegs only) and stripping off the meta headers (for jpegs only as well) - all to make them smaller in size and save the bandwidth. 
+Plupload supports manipulating images (JPEGs and PNGs) on client-side, which includes downsizing them, dropping their quality (for JPEGs only) and stripping off the meta headers (for JPEGs only as well) - all to make them smaller in size and save the bandwidth. 
 
 Might be very handy, when image is uploaded only to become a tiny avatar, etc. Currently it is not suitable for generating high-quality images (see [#707](https://github.com/moxiecode/plupload/issues/707)), because it is using a default algorithm (apparently a so called [nearest neighbor interpolation](http://en.wikipedia.org/wiki/Nearest-neighbor_interpolation)) for resizing. We are planning to adapt a [bilinear interpolation](http://en.wikipedia.org/wiki/Bilinear_interpolation) algorithm in the nearest releases.
 
@@ -25,7 +25,7 @@ Lets build up on [the code](https://gist.github.com/jayarjo/5836202#file-getting
 * `height` - if image is higher, it will be resized (if not specified original image height will be used).
 * `crop` - whether to crop the image to the exact dimensions, rather than resize proportionally (default `false`).
 * `quality` - quality of resulting JPEG (PNGs are not affected) (default `90`).
-* `preserve_headers` - whether to preserve JPEG meta headers (PNGs are not affected), e.g.: _exif_, _gps_, _iptc_, etc (default `true`).
+* `preserve_headers` - whether to preserve JPEG meta headers (PNGs are not affected), e.g.: _Exif_, _Gps_, _IPTC_, etc (default `true`).
 
 ### Enable resizing
 <a name="enable-resizing" />
@@ -89,7 +89,7 @@ It is worth to mention once more that this is applicable only to JPEGs, since PN
 ### Strip JPEG meta headers
 <a name="strip-headers" />
 
-It is normal for JPEGs to have meta headers inside: _exif_, _gps_, _iptc_, etc. Usually you would want them to survive the resizing operation and that's what happens by default. But when you do not care about _exif_ and such and all you need is the smallest possible file size, you might want them to be removed:
+It is normal for JPEGs to have meta headers inside: _Exif_, _Gps_, _IPTC_, etc. Usually you would want them to survive the resizing operation and that's what happens by default. But when you do not care about _exif_ and such and all you need is the smallest possible file size, you might want them to be removed:
 
 ```javascript
 resize: {
