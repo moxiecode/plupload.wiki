@@ -89,7 +89,7 @@ It is worth to mention once more that this is applicable only to JPEGs, since PN
 ### Strip JPEG meta headers
 <a name="strip-headers" />
 
-It is normal for JPEGs to have meta headers inside: _exif_, _gps_, _iptc_, etc. Usually you would want them to survive the resizing operation and that's what happens by default. But when the resulting size is all you care about you might want to explicitly request them to be removed:
+It is normal for JPEGs to have meta headers inside: _exif_, _gps_, _iptc_, etc. Usually you would want them to survive the resizing operation and that's what happens by default. But when you do not care about _exif_ and such and all you need is the smallest possible file size, you might want them to be removed:
 
 ```javascript
 resize: {
