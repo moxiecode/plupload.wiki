@@ -47,7 +47,29 @@ Plupload will take the larger side of the image and decrease it to fit the speci
 
 It is worth to mention that having `resize` option in configuration doesn't mean that Plupload will be constrained to images only (there's another option for that). It simply means that if Plupload will encounter an image in the queue it will try to process it prior to uploading (if it meets the [requirements](#limitations)), according to the specified settings. All other file types will be uploaded as usual.
 
+### Crop to the exact dimensions
+<a name="crop" />
+
+By default image will be resized proportionally, using the larger side as maximum. If you want to crop an image to fit the exact dimensions, you need to set the `crop` sub-option to _true_ (default `false`):
+
+```javascript
+var uploader = new plupload.Uploader({
+	browse_button: 'browse', // this can be an id of a DOM element or the DOM element itself
+	url: 'upload.php',
+	resize: {
+		width: 100,
+		height: 100,
+		crop: true
+	}
+});
+```
+
+### Drop JPEG quality
+<a name="drop-quality" />
+
+
+
 ### Limitations
 <a name="limitations" />
 
-Obviously client-side and specifically browser environment is not yet as powerful as server-side might be. So somewhere there must be a limitation on the resolution that might be handled in the browsers or their add-ons. We assume it to be 6500 by 6500 pixels (around 42MP). I say assume because there's no way to figure out the actual top line or detect when a browser (or it's add-on) runs out of memory - if this happens it simply hangs (the best case). So we came up with the safe margin, where browser can still reliably operate (read - breathe) and if either side of the image is larger than that margin, Plupload will bail out and upload the image as is, without any tampering.
+Obviously the client-side and specifically browser environment is not yet as powerful as the server-side might be. So somewhere there must be a limitation on the resolution that might be handled in the browsers or their add-ons. We assume it to be _6500 by 6500_ pixels (around 42MP). I say assume, because there's no way to figure out the actual top line or detect when browser (or it's add-on) runs out of memory - if this happens it simply hangs (the best case). So we came up with the safe margin, where browser can still reliably operate (read - breathe) and if either side of the image is larger than that margin, Plupload will simply bail out and upload the image as is, without any tampering.
