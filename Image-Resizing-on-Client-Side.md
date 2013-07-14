@@ -3,8 +3,8 @@
 * [Options](#options)
 * [Enable image resizing](#enable-resizing)
 * [Crop to exact dimensions](#crop)
-* [Drop JPEG quality](#drop-quality)
-* [Strip JPEG meta headers](#strip-headers)
+* [Drop quality](#drop-quality) `JPEGs only`
+* [Strip meta headers](#strip-headers) `JPEGs only`
 * [Limitations](#limitations)
 
 ### Intro
@@ -62,7 +62,7 @@ resize: {
 
 Configuration like this will make sure that image will be center-cropped to 100x100 before it is actually uploaded. 
 
-### Drop JPEG quality
+### Drop quality `JPEGs only`
 <a name="drop-quality" />
 
 `quality` sub-option can be used with other resizing options or without them, since sometimes it might be required to decrease the images size without changing its dimensions. Hence it can be:
@@ -86,7 +86,7 @@ resize: {
 
 It is worth to mention once more that this is applicable only to JPEGs, since PNG is lossless format and doesn't understand quality gradations.
 
-### Strip JPEG meta headers
+### Strip meta headers `JPEGs only`
 <a name="strip-headers" />
 
 It is normal for JPEGs to have meta headers inside: _Exif_, _Gps_, _IPTC_, etc. Usually you would want them to survive the resizing operation and that's what happens by default. But when you do not care about _exif_ and such and all you need is the smallest possible file size, you might want them to be removed:
