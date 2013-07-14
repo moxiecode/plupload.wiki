@@ -1,7 +1,7 @@
 ### Table of Contents
 * [Intro](#intro)
 * [Options](#options)
-* [Enable downsizing](#enable-downsizing)
+* [Enable image downsizing](#enable-downsizing)
 * [Crop to the exact dimensions](#crop)
 * [Drop JPEG quality](#drop-quality)
 * [Strip JPEG meta headers](#strip-headers)
@@ -10,11 +10,11 @@
 ### Intro
 <a name="intro" />
 
-Plupload supports manipulating images (jpegs and pngs) on client-side, which includes downsizing them, dropping their quality (for jpegs only) and stripping off the meta headers (for jpegs as well) - all to make them smaller in size and save the bandwidth. 
+Plupload supports manipulating images (jpegs and pngs) on client-side, which includes downsizing them, dropping their quality (for jpegs only) and stripping off the meta headers (for jpegs only as well) - all to make them smaller in size and save the bandwidth. 
 
-Might be very handy, when image is uploaded only to become a tiny avatar or similar. Currently it is not suitable for generating high-quality resized images (see [#707](https://github.com/moxiecode/plupload/issues/707)), since it is using a default algorithm for that (which I believe to be a so called [nearest neighbor interpolation](http://en.wikipedia.org/wiki/Nearest-neighbor_interpolation)). We are planning to adapt a [bilinear interpolation](http://en.wikipedia.org/wiki/Bilinear_interpolation) in coming releases though.
+Might be very handy, when image is uploaded only to become a tiny avatar, etc. Currently it is not suitable for generating high-quality images (see [#707](https://github.com/moxiecode/plupload/issues/707)), because it is using a default algorithm (apparently a so called [nearest neighbor interpolation](http://en.wikipedia.org/wiki/Nearest-neighbor_interpolation)) for resizing. We are planning to adapt a [bilinear interpolation](http://en.wikipedia.org/wiki/Bilinear_interpolation) algorithm in the nearest releases.
 
-We are building up on [the code that we've written](https://gist.github.com/jayarjo/5836202#file-getting-started-01) for [[Getting Started]].
+Lets build up on [the code](https://gist.github.com/jayarjo/5836202#file-getting-started-01) that we wrote for [[Getting Started]].
 
 ### Options
 <a name="options" />
