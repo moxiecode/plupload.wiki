@@ -3,20 +3,17 @@
   * [browse_button](#browse_button)
   * [url](#url)
 * [Filters](#filters)
-  * [filters](#filters) `[]`
-     * [mime_types](#mime_types) `[]`
-     * [max_file_size](#max_file_size) `0 (unlimited)`
-     * [prevent_duplicates](#prevent_duplicates) `false`
+  * [filters](#filters) `{}`
+     * [mime_types](#filters.mime_types) `[]`
+     * [max_file_size](#filters.max_file_size) `0 (unlimited)`
+     * [prevent_duplicates](#filters.prevent_duplicates) `false`
 * [Control the Request](#control-the-request)
   * [headers](#headers) `undefined`
   * [multipart](#multipart) `true`
   * [multipart_params](#multipart_params) `undefined`
   * [max_retries](#max_retries) `0`
 * [Chunk](#chunk) _Disabled by default_
-  * [chunks](#chunks)
-      * [size](#chunks.size) `0 (disabled)`
-      * [send_chunk_number](#send_chunk_number) `false`
-  * [chunk_size](#chunk_size) `0 (disabled)` _Alias for [chunks.size](#chunks.size) (depricated)_
+  * [chunk_size](#chunk_size) `0 (disabled)`
 * [Client-Side Image Resize](#client-side-resize) _Disabled by default_
   * [resize](#resize) `undefined`
       * [width](#resize.width) _Defaults to original width of the image_
@@ -53,28 +50,34 @@ _Required_
 
 Url of the server-side upload handler, which will accept the files, do some security checks on them and finally move them to a destination folder. Might be relative or absolute.
 
-<a name="filter" />
-## Filter
+<a name="filters" />
+## Filters
 
 <a name="filters" />
 ### filters
+_Default:_ `{}`
+
+<a name="filters.mime_types" />
+### filters.mime_types
 _Default:_ `[]`
 
 By default any file type is allowed to be picked, which is obviously a rarely wanted case. By supplying array of file types you can narrow the spectre down to only desired ones.
 
 Accept only images and zip archives:
 ```javascript
-filters : [
-	{title : "Image files", extensions : "jpg,gif,png"},
-	{title : "Zip files", extensions : "zip"}
-]
+filters: {
+	mime_types : [
+		{ title : "Image files", extensions : "jpg,gif,png" },
+		{ title : "Zip files", extensions : "zip" }
+	]
+}
 ```
 `title` property will be used as a title for the filter, where supported.
 
 Unfortunately browsers do not always interpret this option consistently (especially if `html5` runtime is chosen). For example, no matter what, Firefox will always make it possible to select any file type, and provide file type filters only in a drop-down box below, as if they were optional and not intended. Additionally the _accept_ attribute of the `input[type="file"]` element 'causes some problems, for more information on this check ["Although I specify file extension in filters, I still cannot pick it up in file dialog or drag and drop, why?"](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-cannot-select-file-format) entry from our [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions).
 
-<a name="max_file_size" />
-### max_file_size
+<a name="filters.max_file_size" />
+### filters.max_file_size
 
 _Default:_ `0 (unlimited)`
 
@@ -107,7 +110,7 @@ Not compatible with `html4` runtime. Requires special operational mode in case o
 ### multipart
 _Default:_ `true`
 
-Whether to send the file as _multipart/form-data_ or simple binary stream. The latter case requires special care at  server-side. Here's an excerpt from bundled `upload.php`:
+Whether to send the file as _multipart/form-data_ or simple binary stream. The latter case requires special care on server-side. Here's handling example from bundled `upload.php`:
 
 ```php
 <?php
@@ -141,30 +144,13 @@ multipart_params: {
 
 _Default:_ `0 (no retries)`  
 
-If `max_retries` is greater than `0`, upload will be retried that many times in case of `plupload.HTTP_ERROR`. Be it complete file or a single [chunk](#chunk).
+If `max_retries` is greater than `0`, upload will be retried that many times in case of `plupload.HTTP_ERROR`. Be it complete file or a single [chunk](#chunk_size).
 
 <a name="chunk" />
 ## Chunk
-Plupload has a built-in support for chunking - file is split into chunks and uploaded part by part and then reassembled on the server-side. Obviously this requires some [additional care](#send_chunk_number) from upload handler (see below). 
+Plupload has a built-in support for chunking: file is split into chunks and uploaded part by part and then reassembled on the server-side. Obviously this requires some [additional care](#send_chunk_number) from upload handler (see below). 
 
 For more information see: ["When to use chunking and when not?"](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-when-to-use-chunking-and-when-not) from our [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions).
-
-<a name="chunks" />
-### chunks
-
-#### chunks.size
-<a name="chunks.size" />
-
-_Default:_ `0 (disabled)`
-
-<a name="chunks.send_chunk_number" />
-#### chunks.send_chunk_number
-
-_Default:_ `false`
-
-Plupload currently supports two different formats for sending chunks. 
-
-The first one (`chunks.send_chunk_number = true`) comes from original Plupload ([1.x branch](https://github.com/moxiecode/plupload/tree/1.x)), when along with each chunk, two additional arguments are sent - total number of chunks (`chunks`) and the ordinal number of the current chunk in a whole sequence (`chunk`). This is how you would handle it in PHP:
 
 
 
