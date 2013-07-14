@@ -100,7 +100,7 @@ That's it. There are plenty of other events fired by the uploader, you can find 
 ### Error handling
 <a name="error-handling" />
 
-Another thing you absolutely need to implement is error handling. It may seem boring and completely unnecessary, when everything _just works_, but it might help you to save hours of beating your head against the wall, if suddenly something somewhere goes wrong.
+Another thing that you absolutely need to implement is error handling. It may seem boring and completely unnecessary, when everything _just works_, but it might help you save hours of beating your head against the wall, if suddenly something somewhere goes wrong.
 
 So, lets add just one more chunk of html to our structure:
 ```html
@@ -115,7 +115,7 @@ uploader.bind('Error', function(up, err) {
 });
 ```
 
-What this does is simply logs all errors to the improvised console.
+What this does is that it simply logs all errors to the improvised console (real-world error handler might do something more useful).
 
 <a name="activate-start-upload" />
 ### Activate Start Upload button
