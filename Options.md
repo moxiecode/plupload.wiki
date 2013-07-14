@@ -2,10 +2,11 @@
 * [Required Options](#required-options)
   * [browse_button](#browse_button)
   * [url](#url)
-* [Filter](#filter)
+* [Filters](#filters)
   * [filters](#filters) `[]`
-  * [max_file_size](#max_file_size) `0 (unlimited)`
-  * [prevent_duplicates](#prevent_duplicates) `false`
+     * [mime_types](#mime_types) `[]`
+     * [max_file_size](#max_file_size) `0 (unlimited)`
+     * [prevent_duplicates](#prevent_duplicates) `false`
 * [Control the Request](#control-the-request)
   * [headers](#headers) `undefined`
   * [multipart](#multipart) `true`
