@@ -151,6 +151,9 @@ document.getElementById('start-upload').onclick = function() {
     <a id="start-upload" href="javascript:;">[Start Upload]</a>
 </div>
 
+<br />
+<pre id="console"></pre>
+
 <script type="text/javascript">
 
 var uploader = new plupload.Uploader({
@@ -170,6 +173,10 @@ uploader.bind('FilesAdded', function(up, files) {
 
 uploader.bind('UploadProgress', function(up, file) {
 	document.getElementById(file.id).getElementsByTagName('b')[0].innerHTML = '<span>' + file.percent + "%</span>";
+});
+
+uploader.bind('Error', function(up, err) {
+	document.getElementById('console').innerHTML += "\nError #" + err.code + ": " + err.message;
 });
 
 document.getElementById('start-upload').onclick = function() {
