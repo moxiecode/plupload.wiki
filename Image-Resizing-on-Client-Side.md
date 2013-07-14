@@ -2,7 +2,7 @@
 * [Intro](#intro)
 * [Options](#options)
 * [Enable image resizing](#enable-resizing)
-* [Crop to the exact dimensions](#crop)
+* [Crop to exact dimensions](#crop)
 * [Drop JPEG quality](#drop-quality)
 * [Strip JPEG meta headers](#strip-headers)
 * [Limitations](#limitations)
@@ -47,7 +47,7 @@ Plupload will take the larger side of the image and decrease it to fit the speci
 
 It is worth to mention that having `resize` option in configuration doesn't mean that Plupload will be constrained to images only (there's another option for that). It simply means that if Plupload will encounter an image in the queue it will try to process it prior to uploading (if it meets the [requirements](#limitations)), according to the specified settings. All other file types will be uploaded as usual.
 
-### Crop to the exact dimensions
+### Crop to exact dimensions
 <a name="crop" />
 
 By default image will be resized proportionally, using the larger side as maximum. If you want to crop an image to fit the exact dimensions, you need to set the `crop` sub-option to _true_ (default `false`):
