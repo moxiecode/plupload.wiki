@@ -1,7 +1,7 @@
 ### Table of Contents
 * [Intro](#intro)
 * [Options](#options)
-* [Enable image downsizing](#enable-downsizing)
+* [Enable image resizing](#enable-resizing)
 * [Crop to the exact dimensions](#crop)
 * [Drop JPEG quality](#drop-quality)
 * [Strip JPEG meta headers](#strip-headers)
@@ -27,10 +27,10 @@ Lets build up on [the code](https://gist.github.com/jayarjo/5836202#file-getting
 * `quality` - quality of resulting JPEG (PNGs are not affected) (default `90`).
 * `preserve_headers` - whether to preserve JPEG meta headers (PNGs are not affected), e.g.: _exif_, _gps_, _iptc_, etc (default `true`).
 
-### Enable downsizing
-<a name="enable-downsizing" />
+### Enable resizing
+<a name="enable-resizing" />
 
-To enable client-side downsizing we need to pass in `resize` option with new `width` and `height` (obviously resize is not the best name for the options, since currently we can only downsize). Since we are building up on [[Getting Started]] code, updated configuration should look something like this:
+To enable resizing on the client-side we need to pass in `resize` option with new `width` and `height` (obviously _resize_ is not the best name for the option, since currently we can only downsize). Because we are building up on [[Getting Started]] code, updated configuration should look something like this:
 
 ```javascript
 var uploader = new plupload.Uploader({
@@ -43,6 +43,11 @@ var uploader = new plupload.Uploader({
 });
 ```
 
-Plupload will take the larger side of the image and decrease it to fit the specified dimensions. The other side will be downsized proportionally.
+Plupload will take the larger side of the image and decrease it to fit the specified dimensions. The other side will be resized proportionally.
 
-It is worth to mention that having `resize` option in configuration doesn't mean that Plupload will be constrained to only images (there's another option for that). It simply means that if Plupload will encounter an image in the queue it will try to process it prior to uploading, according to the specified settings. All other file types will be uploaded as usual.
+It is worth to mention that having `resize` option in configuration doesn't mean that Plupload will be constrained to images only (there's another option for that). It simply means that if Plupload will encounter an image in the queue it will try to process it prior to uploading (if it meets the [requirements](#limitations)), according to the specified settings. All other file types will be uploaded as usual.
+
+### Limitations
+<a name="limitations" />
+
+Obviously client-side and specifically browser environment is not yet as powerful as server-side might be. So somewhere there must be a limitation on the resolution that might be handled in the browsers or their add-ons. We assume it to be 6500 by 6500 pixels (around 42MP). I say assume because there's no way to figure out the actual top line or detect when a browser (or it's add-on) runs out of memory - if this happens it simply hangs (the best case). So we came up with the safe margin, where browser can still reliably operate (read - breathe) and if either side of the image is larger than that margin, Plupload will bail out and upload the image as is, without any tampering.
