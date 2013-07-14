@@ -53,23 +53,51 @@ It is worth to mention that having `resize` option in configuration doesn't mean
 By default image will be resized proportionally, using the larger side as maximum. If you want to crop an image to fit the exact dimensions, you need to set the `crop` sub-option to _true_ (default `false`):
 
 ```javascript
-var uploader = new plupload.Uploader({
-	browse_button: 'browse', // this can be an id of a DOM element or the DOM element itself
-	url: 'upload.php',
-	resize: {
-		width: 100,
-		height: 100,
-		crop: true
-	}
-});
+resize: {
+	width: 100,
+	height: 100,
+	crop: true
+}
 ```
+
+Configuration like this will make sure that image will be center-cropped to 100x100 before it is actually uploaded. Hence it can be:
+
+```javascript
+resize: {
+	width: 100,
+	height: 100,
+	crop: true,
+	quality: 70
+}
+```
+
+as well as simply:
+
+```javascript
+resize: {
+	quality: 70
+}
+```
+
+It is worth to mention once more that this is applicable only to JPEGs, since PNG is lossless format and doesn't understand quality gradations.
 
 ### Drop JPEG quality
 <a name="drop-quality" />
 
+`quality` sub-option can be used with other resizing options or without them, since sometimes it might be required to decrease the images size without changing its dimensions.
 
 ### Strip JPEG meta headers
 <a name="strip-headers" />
+
+It is normal for JPEGs to have meta headers inside: _exif_, _gps_, _iptc_, etc. Usually you would want them to survive the resizing operation and that's what happens by default. But when the resulting size is all you care about you might want to explicitly request them to be removed:
+
+```javascript
+resize: {
+	preserve_headers: false
+}
+```
+
+You might save some additional bytes with this.
 
 ### Limitations
 <a name="limitations" />
