@@ -54,7 +54,7 @@ Typically your configuration will be larger, but for now this is all you need - 
 
 <a name="create-upload-handler" />
 ### Create upload handler
-Let's do a couple of things right away - create destination folder - `uploads/`, where we will put the files (it should have write permissions) and the upload handler - `upload.php`, which will put them. 
+Let's do a couple of things right away - create destination folder - `uploads/`, where we will put the files (it should have write permissions) and the upload handler - `upload.php`, which will move them there. 
 
 You might not be using PHP of course, but the main logic is very simple and easily portable to any other server-side language.
 
