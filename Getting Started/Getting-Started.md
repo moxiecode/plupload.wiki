@@ -159,6 +159,6 @@ document.getElementById('start-upload').onclick = function() {
 </body>
 </html>
 ```
-And here's the [Gist](https://gist.github.com/jayarjo/5836202#file-getting-started-01). 
+Here's the [Gist](https://gist.github.com/jayarjo/5836202#file-getting-started-01). 
 
-Also be sure to check our `custom.html`, that we bundle with the Plupload, for alternative syntax and more complete example.
+Also be sure to check our `custom.html`, that we bundle with the package, for alternative syntax and more complete example.
