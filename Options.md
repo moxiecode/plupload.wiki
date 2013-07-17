@@ -48,7 +48,7 @@ Almost any DOM element can be turned into a file dialog trigger, but usually it 
 ### url 
 _Required_  
 
-Url of the server-side upload handler, which will accept the files, do some security checks on them and finally move them to a destination folder. Might be relative or absolute.
+Url of the server-side upload handler that will accept the files, do some security checks and finally move them to a destination folder. Might be relative or absolute.
 
 <a name="filters" />
 ## Filters
@@ -56,6 +56,8 @@ Url of the server-side upload handler, which will accept the files, do some secu
 <a name="filters" />
 ### filters
 _Default:_ `{}`
+
+Plupload comes with several built-in filters that provide a way to restrict selection (or perhaps an upload) of files to specific mime types or file size. In version 2 we exposed a way to define additional filters (check [plupload.addFileFilter()]() method). Although it was possible previously, this 
 
 <a name="filters.mime_types" />
 ### filters.mime_types
