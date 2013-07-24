@@ -7,7 +7,7 @@ Having a working and publicly available code sample might be immensely helpful i
 <a name="shortcut" />
 ### Shortcut
 
-Open one of [our demos](https://github.com/jayarjo/plupload-demos) and modify completely to your needs. You can also save the result under it's own unique url, by clicking the _Save_ button in the menu above.
+Open one of [our demos](https://github.com/jayarjo/plupload-demos/blob/master/README.md) and modify completely to your needs. You can also save the result under it's own unique url, by clicking the _Save_ button in the menu above.
 
 ![Save button](https://raw.github.com/wiki/moxiecode/plupload/Create a Fiddle/03-save-button.png)
 
@@ -47,6 +47,6 @@ And one more thing - jQuery Widgets require the jQuery framework (what a surpris
 
 ![Frameworks](https://raw.github.com/wiki/moxiecode/plupload/Create a Fiddle/02-frameworks.png)
 
-Some examples of pre-created fiddles can be found [here](https://github.com/jayarjo/plupload-demos).
+Some examples of pre-created fiddles can be found [here](https://github.com/jayarjo/plupload-demos/blob/master/README.md).
 
 That's it.
