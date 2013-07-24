@@ -47,4 +47,6 @@ And one more thing - jQuery Widgets require the jQuery framework (what a surpris
 
 ![Frameworks](https://raw.github.com/wiki/moxiecode/plupload/Create a Fiddle/02-frameworks.png)
 
+Some examples of pre-created fiddles can be found [here](https://github.com/jayarjo/plupload-demos).
+
 That's it.
