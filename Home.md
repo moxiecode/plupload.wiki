@@ -1,5 +1,4 @@
-
-## Table of Contents
+### Table of Contents
 * [Backstory](https://github.com/moxiecode/plupload/blob/master/readme.md#backstory)
 * [Structure](https://github.com/moxiecode/plupload/blob/master/readme.md#structure)
   * [File API and XHR L2 pollyfills](https://github.com/moxiecode/moxie/blob/master/README.md)
