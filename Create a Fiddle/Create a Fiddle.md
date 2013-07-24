@@ -2,7 +2,7 @@ Having a working and publicly available code sample might be immensely helpful i
 
 ### Table of Contents
 * [Take a Shortcut](#shortcut)
-* [Enlightening path through the woods and over the mountains](#quest)
+* [Enlightening quest through the woods and over the mountains](#quest)
 
 <a name="shortcut" />
 ### Shortcut
