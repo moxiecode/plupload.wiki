@@ -9,7 +9,11 @@ Having a working and publicly available code sample might be immensely helpful i
 
 Open one of [our demos](https://github.com/jayarjo/plupload-demos) and modify completely to your needs. You can also save the result under it's own unique url, by clicking the _Save_ button in the menu above.
 
+![Save button](https://raw.github.com/wiki/moxiecode/plupload/Create a Fiddle/03-save-button.png)
+
 _Notice:_ One complication with jsFiddle is that currently it doesn't respect the order of loading for _External Resources_. In our case it might become a breaking point, since the script for UI Widget should be included _after_ the Plupload. Therefore if the fiddle doesn't load or throws errors to the console, be sure to check the loading order under _External Resources_ section on the left (see [below](#external-resources)).
+
+![Wrong loading order](https://raw.github.com/wiki/moxiecode/plupload/Create a Fiddle/04-wrong-order.png)
 
 <a name="quest" />
 ### Quest
@@ -20,7 +24,13 @@ _Notice:_ If you are new to [jsFiddle](jsFiddle.net) and for some reason get con
 <a name="external-resources" />
 In brief, there are four panes - html, css, javascript (these are editable) and the result pane, which combines former three into an actual output. It is not required to populate them all - in majority of cases supplying only html and javascript will be enough. However for Plupload related code snippets to actually work, we need to also include Plupload scripts. It can be done under _External Resources_ section on the left:
 
-For simplicity we include compiled scripts directly from GitHub, however there is an important point to take into account - you can't simply supply a _raw_ url of the script (or stylesheet), 'cause GitHub serves them as `text/plain`, which effectively makes them unusable for jsFiddle. You need to take a _raw_ url and delete a dot between _raw_ and _github_, e.g. turning this:
+![External Resources](https://raw.github.com/wiki/moxiecode/plupload/Create a Fiddle/01-external-resources.png)
+
+For simplicity we include compiled scripts directly from GitHub, however there is an important point to take into account - you can't simply supply a _raw_ url of the script (or stylesheet), 'cause GitHub serves them as `text/plain`, which effectively makes them unusable for jsFiddle. 
+
+![Raw button](https://raw.github.com/wiki/moxiecode/plupload/Create a Fiddle/05-raw-button.png)
+
+You need to take a _raw_ url and delete a dot between _raw_ and _github_, e.g. turning this:
 
 _https://raw.github.com/moxiecode/plupload/master/js/plupload.full.min.js_
 
@@ -33,5 +43,7 @@ For now this works. Simply add the modified url as external resource to the fidd
 All compiled and minified Plupload scripts are available from under [js/](https://github.com/moxiecode/plupload/tree/master/js) folder and third party shims (prepared for inclusion from another domain) - from [bin/](https://github.com/moxiecode/moxie/tree/master/bin) folder in the [mOxie](https://github.com/moxiecode/moxie) repo.
 
 And one more thing - jQuery Widgets require the jQuery (what a surprise!) and UI Widget additionally depends on jQuery UI. You could probably include the corresponding scripts manually, but fortunately jsFiddle comes with built-in support for a multitude of various frameworks and of course jQuery/jQuery UI is among them. Simply choose it from the dropdown in _Frameworks & Extensions_ section and check the jQuery UI checkbox below for UI Widget.
+
+![Frameworks](https://raw.github.com/wiki/moxiecode/plupload/Create a Fiddle/02-frameworks.png)
 
 That's it.
