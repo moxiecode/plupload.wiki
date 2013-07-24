@@ -39,11 +39,11 @@ into this:
 
 https://rawgithub.com/moxiecode/plupload/master/js/plupload.full.min.js
 
-For now this works. Simply add the modified url as external resource to the fiddle and it will load just fine. _However_, remember (!) that **GitHub is not a CDN** (Content Delivery Network), so do not abuse this feature too much!
+For now this works. Simply add the modified url as the external resource and it will load just fine. _However_, remember (!) that **GitHub is not a CDN** (Content Delivery Network), so do not abuse this feature too much.
 
-All compiled and minified Plupload scripts are available from under [js/](https://github.com/moxiecode/plupload/tree/master/js) folder and third party shims (prepared for inclusion from another domain) - from [bin/](https://github.com/moxiecode/moxie/tree/master/bin) folder in the [mOxie](https://github.com/moxiecode/moxie) repo.
+All the compiled and minified Plupload scripts are available from under [js/](https://github.com/moxiecode/plupload/tree/master/js) folder and third party shims (prepared for inclusion from another domain) - from [bin/](https://github.com/moxiecode/moxie/tree/master/bin) folder inside the [mOxie](https://github.com/moxiecode/moxie) repo.
 
-And one more thing - jQuery Widgets require the jQuery (what a surprise!) and UI Widget additionally depends on jQuery UI. You could probably include the corresponding scripts manually, but fortunately jsFiddle comes with built-in support for a multitude of various frameworks and of course jQuery/jQuery UI is among them. Simply choose it from the dropdown in _Frameworks & Extensions_ section and check the jQuery UI checkbox below for UI Widget.
+And one more thing - jQuery Widgets require the jQuery framework (what a surprise!) and UI Widget additionally depends on jQuery UI. You could probably include the corresponding scripts manually, but fortunately jsFiddle comes with built-in support for a multitude of various frameworks and of course jQuery and jQuery UI are among them. Simply choose it from the dropdown in _Frameworks & Extensions_ section and check the jQuery UI checkbox below for UI Widget.
 
 ![Frameworks](https://raw.github.com/wiki/moxiecode/plupload/Create a Fiddle/02-frameworks.png)
 
