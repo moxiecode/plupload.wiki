@@ -32,11 +32,11 @@ For simplicity we include compiled scripts directly from GitHub, however there i
 
 You need to take a _raw_ url and delete a dot between _raw_ and _github_, e.g. turning this:
 
-_https://raw.github.com/moxiecode/plupload/master/js/plupload.full.min.js_
+https://raw.github.com/moxiecode/plupload/master/js/plupload.full.min.js
 
 into this:
 
-_https://rawgithub.com/moxiecode/plupload/master/js/plupload.full.min.js_
+https://rawgithub.com/moxiecode/plupload/master/js/plupload.full.min.js
 
 For now this works. Simply add the modified url as external resource to the fiddle and it will load just fine. _However_, remember (!) that **GitHub is not a CDN** (Content Delivery Network), so do not abuse this feature too much!
 
