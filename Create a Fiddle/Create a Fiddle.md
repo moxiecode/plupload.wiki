@@ -21,6 +21,7 @@ _Notice:_ One complication with jsFiddle is that currently it doesn't respect th
 In general [jsFiddle](jsFiddle.net) is quite intuitive by itself, however there are some small stumbling points that might not be directly obvious, so I will explain them here.
 
 _Notice:_ If you are new to [jsFiddle](jsFiddle.net) and for some reason get confused when you look at their interface (which I cannot believe of course), be sure to check the [intro](http://doc.jsfiddle.net/basic/introduction.html). And the whole thing will become plain and easy.
+
 <a name="external-resources" />
 In brief, there are four panes - html, css, javascript (these are editable) and the result pane, which combines former three into an actual output. It is not required to populate them all - in majority of cases supplying only html and javascript will be enough. However for Plupload related code snippets to actually work, we need to also include Plupload scripts. It can be done under _External Resources_ section on the left:
 
