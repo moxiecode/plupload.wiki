@@ -89,8 +89,8 @@ _But_, in legacy browsers, that do not have support for `window.File` this optio
 
 If violated, triggers `Error` event with the code of `plupload.FILE_SIZE_ERROR`.
 
-<a name="prevent_duplicates" />
-### prevent_duplicates
+<a name="filters.prevent_duplicates" />
+### filters.prevent_duplicates
 
 _Default:_ `false`
 
