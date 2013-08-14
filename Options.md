@@ -172,7 +172,7 @@ _However_, this option is not compatible with `html4` runtime and will effective
 
 <a name="runtimes" />
 ### runtimes `"html5,flash,silverlight,html4"`
-Usually you do not even need to care about this optionBy default, Plupload will try `html5` first
+Usually you do not even need to care about this optionBy default, Plupload will try `html5` first.
 
 <a name="file_data_name" />
 ### file_data_name `"file"`
