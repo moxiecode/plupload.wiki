@@ -57,15 +57,15 @@ Url of the server-side upload handler that will accept the files, do some securi
 ### filters
 _Default:_ `{}`
 
-Plupload comes with several built-in filters that provide a way to restrict selection (or perhaps an upload) of files to specific mime types or file size. In version 2 we exposed a way to define additional filters (check [plupload.addFileFilter()]() method). Although it was possible previously, this 
+Plupload comes with several built-in filters that provide a way to restrict a selection (or perhaps an upload) of files that do not meet specific requirements. 
 
 <a name="filters.mime_types" />
 ### filters.mime_types
 _Default:_ `[]`
 
-By default any file type is allowed to be picked, which is obviously a rarely wanted case. By supplying array of file types you can narrow the spectre down to only desired ones.
+By default any file type can be picked from file selection dialog, which is obviously a rarely desired case. So by supplying a `mime_types` filter one can constrain it to only specific file types.
 
-Accept only images and zip archives:
+For example to accept only images and zip archives:
 ```javascript
 filters: {
 	mime_types : [
@@ -76,16 +76,23 @@ filters: {
 ```
 `title` property will be used as a title for the filter, where supported.
 
-Unfortunately browsers do not always interpret this option consistently (especially if `html5` runtime is chosen). For example, no matter what, Firefox will always make it possible to select any file type, and provide file type filters only in a drop-down box below, as if they were optional and not intended. Additionally the _accept_ attribute of the `input[type="file"]` element 'causes some problems, for more information on this check ["Although I specify file extension in filters, I still cannot pick it up in file dialog or drag and drop, why?"](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-cannot-select-file-format) entry from our [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions).
+An alternative format for this option is also supported:
+
+```javascript
+filters: {
+	mime_types : "image/*,application/zip"
+}
+```
+But the former one is _recommended_.
+
+Unfortunately browsers do not always interpret this option consistently (especially in `html5` runtime). For example, no matter what, Firefox will still allow to select any file type by default and optionally provide a file filters at the bottom of the selection dialog. In addition to this there are differences in the interpretation of the _accept_ attribute of `input[type="file"]` itself, for more information check: ["Although I specify file extension in filters, I still cannot pick it up in file dialog or drag and drop, why?"](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-cannot-select-file-format) entry from our [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions).
 
 <a name="filters.max_file_size" />
 ### filters.max_file_size
 
 _Default:_ `0 (unlimited)`
 
-By default, file of any size may be added to the queue, if you want to constrain it, use `max_file_size`, it accepts either numeric or formatted values - e.g.: `204800` or `"204800b"` or `"200kb"`. 
-
-_But_, in legacy browsers, that do not have support for `window.File` this option will cause `html4` runtime to fail and be ignored.
+By default, file of any size is allowed to the queue. But it is possible to constrain it from the top with the `max_file_size` filter. It accepts numeric or formatted string values, e.g.: `204800` or `"204800b"` or `"200kb"`. 
 
 If violated, triggers `Error` event with the code of `plupload.FILE_SIZE_ERROR`.
 
