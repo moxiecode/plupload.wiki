@@ -63,9 +63,9 @@ Plupload comes with several built-in filters that provide a way to restrict a se
 ### filters.mime_types
 _Default:_ `[]`
 
-By default any file type can be picked from file selection dialog, which is obviously a rarely desired case. So by supplying a `mime_types` filter one can constrain it to only specific file types.
+By default any file type can be picked from file selection dialog (which is obviously a rarely desired case), so by supplying a `mime_types` filter one can constrain it to only specific file types.
 
-For example to accept only images and zip archives:
+For example to allow only images and zip archives:
 ```javascript
 filters: {
 	mime_types : [
@@ -76,14 +76,13 @@ filters: {
 ```
 `title` property will be used as a title for the filter, where supported.
 
-An alternative format for this option is also supported:
+Official format for the [accept](http://www.w3schools.com/tags/att_input_accept.asp) attribute,  where one can supply comma-separated list of mime types, is also supported (but the former one is _recommended_):
 
 ```javascript
 filters: {
 	mime_types : "image/*,application/zip"
 }
 ```
-But the former one is _recommended_.
 
 Unfortunately browsers do not always interpret this option consistently (especially in `html5` runtime). For example, no matter what, Firefox will still allow to select any file type by default and optionally provide a file filters at the bottom of the selection dialog. In addition to this there are differences in the interpretation of the _accept_ attribute of `input[type="file"]` itself, for more information check: ["Although I specify file extension in filters, I still cannot pick it up in file dialog or drag and drop, why?"](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-cannot-select-file-format) entry from our [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions).
 
