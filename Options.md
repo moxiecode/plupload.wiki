@@ -100,7 +100,7 @@ If violated, triggers `Error` event with the code of `plupload.FILE_SIZE_ERROR`.
 
 _Default:_ `false`
 
-If set to `true`, Plupload will compare the files that are added to those that are already in the queue and if the match is found - having the same name and size, file will be ignored.
+If set to `true`, Plupload will not allow duplicates. Duplicates are detected by matching file name and size.
 
 If violated, triggers `Error` event with the code of `plupload.FILE_DUPLICATE_ERROR`.
 
