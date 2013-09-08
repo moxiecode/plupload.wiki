@@ -1,3 +1,7 @@
+### Table of Contents
+* [Adding standalone and reusable file filter](#reusable)
+* [Not reusable, but simpler alternative](#simpler)
+
 Plupload comes with a number of built-in filters that provide a way to restrict selection of files to those that meet specific requirements. These are: 
 * [mime_types](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.mime_types) - a way to constrain file dialog to only specific file types, 
 * [max_file_size](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.max_file_size) - do not let files of size larger than the maximum to the queue, and 
@@ -18,7 +22,8 @@ filters: {
 
 However you might need more, for example restrict files by minimum size, or something even more fancier, like not allowing images that exceed specific resolution, etc. For this purpose (starting from version 2) we provide a way to define additional file filters, either via a dedicated static method - [plupload.addFileFilter()]() or - directly, hooking up on a handy _BeforeAdd_ event.
 
-### Adding fully functional filter
+<a name="reusable" />
+### Adding standalone and reusable file filter
 
 The truth is that `plupload.addFileFilter()` is used by the Plupload itself to define its internal file filters. For example this is how a definition for the `max_file_size` looks like:
 
@@ -82,4 +87,10 @@ filters: {
 
 From now on every file that is smaller than `100kb` will be filtered out.
 
-This is how you define standalone and reusable file filter for the Plupload - every consequent Plupload instance on the page will be able to use it. You can even store it in a separate js file and include after the Plupload.
+This is how you define standalone and reusable file filter for the Plupload - every consequent Plupload instance on the page will be able to use it. You can even store it in a separate js file and include after Plupload.
+
+<a name="simpler" />
+### Not reusable, but simpler alternative
+
+Another way to filter files is to hook up onto a _BeforeAdd_ event. This event is triggered for every selected file _before_ it is actually added to the queue. So it's a great place to do a custom checks and decide if the file meets specific requirements. If it - doesn't, you simply return `false` from the listener and file will be filtered out.
+
