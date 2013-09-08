@@ -32,7 +32,7 @@ However you might need - more! For example, restrict files by minimum size, or s
 <a name="add_file_filter" />
 ### plupload.addFileFilter()
 
-The truth is that `plupload.addFileFilter()` is used by the Plupload itself to define its internal file filters. For example this is how a definition for the `max_file_size` looks like:
+[plupload.addFileFilter()](https://github.com/moxiecode/plupload/wiki/Plupload#wiki-addFileFilter-namecb-method) is used by the Plupload itself to define its internal file filters. For example this is how a definition for the `max_file_size` looks like:
 
 ```javascript
 plupload.addFileFilter('max_file_size', function(maxSize, file, cb) {
