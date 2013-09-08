@@ -1,8 +1,11 @@
 ### Table of Contents
-* Intro
-* plupload.addFileFilter()
-* Example: min_file_size - _filter out files that are smaller than the specified size_
-* Example: max_img_resolution - _filter out images that exceed the specified resolution_
+* [File filters](#file_filters)
+* [plupload.addFileFilter()](#add_file_filter)
+* [Example: min_file_size](#min_file_size) - _filter out files that are smaller than the specified size_
+* [Example: max_img_resolution](#max_img_resolution) - _filter out images that exceed the specified resolution_
+
+<a name="file_filters" />
+### File filters
 
 Plupload comes with a number of built-in filters that provide a way to restrict selection of files to those that meet specific requirements. These are: 
 * [mime_types](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.mime_types) - a way to constrain file dialog to only specific file types, 
@@ -24,6 +27,7 @@ filters: {
 
 However you might need more, for example restrict files by minimum size, or something even more fancier, like not allowing images that exceed specific resolution, etc. For this purpose (starting from version 2) we provide a way to define additional file filters, either via a dedicated static method - [plupload.addFileFilter()]() or - directly, hooking up on a handy _BeforeAdd_ event.
 
+<a name="add_file_filter" />
 ### plupload.addFileFilter()
 
 The truth is that `plupload.addFileFilter()` is used by the Plupload itself to define its internal file filters. For example this is how a definition for the `max_file_size` looks like:
@@ -65,6 +69,8 @@ As you've probably noticed filter is asynchronous. This is done because the chec
 
 You can do all kind of checks on the file object and return `true` if it meets the requirements and `false` if it - doesn't. If you return `false` the file will be filtered out and won't be added to the queue, although we still fire the _Error_ event with an appropriate error code and message - just in case someone wants to know if file was added or - no and - why.
 
+Once you define the filter every consequent Plupload instance on the page will be able to use it. You can even store it in a separate js file and include after Plupload.
+
 <a name="min_file_size" />
 ### Example: min_file_size
 
@@ -98,5 +104,7 @@ filters: {
 
 From now on every file that is smaller than `100kb` will be filtered out.
 
-This is how you define standalone and reusable file filter for the Plupload - every consequent Plupload instance on the page will be able to use it. You can even store it in a separate js file and include after Plupload.
+<a name="max_img_resolution" />
+### Example: max_img_resolution
+
 
