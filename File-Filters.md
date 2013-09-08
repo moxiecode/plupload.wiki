@@ -144,10 +144,14 @@ plupload.addFileFilter('max_img_resolution', function(maxRes, file, cb) {
 });
 ```
 
-Image preloading is an asynchronous operation. We do not know when it will finish loading, so we listen to the events and resolve the filter once we have it. Let's enable the filter in the config now:
+Image preloading is an asynchronous operation. We do not know when it will finish loading, so we listen to the events and resolve the filter once we have it. 
+
+Let's apply the filter in the config now:
 
 ```javascript
 filters: {
         max_img_resolution: 1000000 // 1MP = 1 million pixels
 }
 ```
+
+Simple, aye?
