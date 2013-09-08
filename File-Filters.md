@@ -7,7 +7,9 @@
 <a name="intro" />
 ### Introduction
 
-Plupload comes with a number of built-in filters that provide a way to restrict selection of files to those that meet specific requirements. These are: 
+Plupload comes with a number of built-in filters that provide a way to restrict selection of files to those that meet specific requirements. 
+
+These are: 
 * [mime_types](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.mime_types) - a way to constrain file dialog to only specific file types, 
 * [max_file_size](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.max_file_size) - do not let files of size larger than the maximum to the queue, and 
 * [prevent_duplicates](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.prevent_duplicates) - ignore files of the same name and size.
@@ -25,7 +27,7 @@ filters: {
 }
 ```
 
-However you might need more, for example restrict files by minimum size, or something even more fancier, like not allowing images that exceed specific resolution, etc. For this purpose (starting from version 2) we provide a way to define additional file filters, either via a dedicated static method - [plupload.addFileFilter()]() or - directly, hooking up on a handy _BeforeAdd_ event.
+However you might need - more! For example, restrict files by minimum size, or something even more fancier, like not allowing images that exceed specific resolution, etc. For this purpose (starting from version 2) we provide a way to define additional file filters, via a dedicated static method: [plupload.addFileFilter()](#add_file_filter).
 
 <a name="add_file_filter" />
 ### plupload.addFileFilter()
@@ -59,13 +61,13 @@ filters: {
 ```
 
 As you see a logic is pretty simple there - the callback for the filter receives three arguments: 
-* _the value from the config (in the case above - `200mb`)_ 
-* _the file object that is being filtered_
-* _the callback which the filter must invoke once it comes up with the check result_
+* `maxSize` - _the value from the config (in the case above - `200mb`)_ 
+* `file` - _the file object that is being filtered_
+* `cb` - _the callback which the filter must invoke once it comes up with the check result_
 
 Additionally you have access to all the files that are already present in the queue, via `this.files`, because the callback is invoked in the context of the current uploader instance. 
 
-As you've probably noticed filter is asynchronous. This is done because the check for requirements might include some asynchronous operations, like doing ajax request to the server or preloading the image (see an example for image resolution filter below).
+As you've probably noticed, filter is asynchronous. This is done because the check for requirements might include some asynchronous operations, like _AJAX_ request or preloading the image (check [Example: max_img_resolution](#max_img_resolution) below).
 
 You can do all kind of checks on the file object and return `true` if it meets the requirements and `false` if it - doesn't. If you return `false` the file will be filtered out and won't be added to the queue, although we still fire the _Error_ event with an appropriate error code and message - just in case someone wants to know if file was added or - no and - why.
 
