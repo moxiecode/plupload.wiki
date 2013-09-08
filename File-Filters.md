@@ -1,11 +1,11 @@
 ### Table of Contents
-* [File filters](#file_filters)
+* [Introduction](#intro)
 * [plupload.addFileFilter()](#add_file_filter)
 * [Example: min_file_size](#min_file_size) - _filter out files that are smaller than the specified size_
 * [Example: max_img_resolution](#max_img_resolution) - _filter out images that exceed the specified resolution_
 
-<a name="file_filters" />
-### File filters
+<a name="intro" />
+### Introduction
 
 Plupload comes with a number of built-in filters that provide a way to restrict selection of files to those that meet specific requirements. These are: 
 * [mime_types](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.mime_types) - a way to constrain file dialog to only specific file types, 
@@ -74,7 +74,7 @@ Once you define the filter every consequent Plupload instance on the page will b
 <a name="min_file_size" />
 ### Example: min_file_size
 
-For example let's create a filter that will not allow files to the queue if they are smaller than a specific size and let's name it - `min_file_size`:
+For example let's create a filter that will not allow files to the queue if they are smaller than a specific size. We'll name it - `min_file_size`:
 
 ```javascript
 plupload.addFileFilter('min_file_size', function(minSize, file, cb) {
@@ -94,17 +94,48 @@ plupload.addFileFilter('min_file_size', function(minSize, file, cb) {
 }); 
 ```
 
-I bet, by now you could have come up with something like this yourself, but anyway - let's now leverage the power of our new filter in the config:
+I bet, by now you could have come up with something like this yourself, but anyway - let's now apply our new filter in the config:
 
 ```javascript
 filters: {
         min_file_size: "100kb"
 }
 ```
-
 From now on every file that is smaller than `100kb` will be filtered out.
 
 <a name="max_img_resolution" />
 ### Example: max_img_resolution
 
+As we've mentioned above, filters are asynchronous, but from the example above it is not clear why this might even come in handy. So let's try something more "complicated". Let's filter out the images for example depending on whether they exceed the specified resolution:
+
+```javascript
+plupload.addFileFilter('max_img_resolution', function(maxRes, file, cb) {
+	var self = this, img = new o.Image();
+
+	function finalize(result) {
+		img.destroy();
+		img = null;
+
+		if (!result) {
+			self.trigger('Error', {
+				code : plupload.IMAGE_DIMENSIONS_ERROR,
+				message : "Resolution exceeds the allowed limit of " + maxRes  + " pixels.",
+				file : file
+			});
+			
+		}
+		cb(result);
+	}
+
+	img.onload = function() {
+		finalize(img.width * img.height < maxRes);
+	};
+
+	img.onerror = function() {
+		finalize(false);
+	};
+
+	img.load(file.getSource());
+});
+```
 
