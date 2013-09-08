@@ -27,7 +27,7 @@ filters: {
 }
 ```
 
-However you might need - more! For example, restrict files by minimum size, or something even more fancier, like not allowing images that exceed specific resolution, etc. For this purpose (starting from version 2) we provide a way to define additional file filters, via a dedicated static method: [plupload.addFileFilter()](#add_file_filter).
+However you might need - more! For example, restrict files by minimum size, or something even more fancier, like not allowing images that exceed specific resolution, etc. For this purpose (_starting from version 2_) we provide a way to define additional file filters, via a dedicated static method: [plupload.addFileFilter()](#add_file_filter).
 
 <a name="add_file_filter" />
 ### plupload.addFileFilter()
@@ -69,14 +69,14 @@ Additionally you have access to all the files that are already present in the qu
 
 As you've probably noticed, filter is asynchronous. This is done because the check for requirements might include some asynchronous operations, like _AJAX_ request or preloading the image (check [Example: max_img_resolution](#max_img_resolution) below).
 
-You can do all kind of checks on the file object and return `true` if it meets the requirements and `false` if it - doesn't. If you return `false` the file will be filtered out and won't be added to the queue, although we still fire the _Error_ event with an appropriate error code and message - just in case someone wants to know if file was added or - no and - why.
+You can do all kind of checks on the file object and pass the boolean result to the callback. If you pass `false` the file will be filtered out and won't be added to the queue. But we still fire the _Error_ event with an appropriate error code and message (just in case someone wants to know if file was added or - not, and - why).
 
-Once you define the filter every consequent Plupload instance on the page will be able to use it. You can even store it in a separate js file and include after Plupload.
+Once you define the filter, every consequent Plupload instance on the page will be able to use it. You can even store it in a separate js file and include after Plupload script.
 
 <a name="min_file_size" />
 ### Example: min_file_size
 
-For example let's create a filter that will not allow files to the queue if they are smaller than a specific size. We'll name it - `min_file_size`:
+For example let's create a filter that will not allow files to the queue if they are smaller than a specific size. We name it - `min_file_size`:
 
 ```javascript
 plupload.addFileFilter('min_file_size', function(minSize, file, cb) {
@@ -108,7 +108,7 @@ From now on every file that is smaller than `100kb` will be filtered out.
 <a name="max_img_resolution" />
 ### Example: max_img_resolution
 
-As we've mentioned above, filters are asynchronous, but from the example above it is not clear why this might even come in handy. So let's try something more _"complicated"_. Let's filter out the images for example depending on whether they exceed the specified resolution:
+As we've mentioned above, filters are asynchronous, but from [the example above](#min_file_size) it is not even clear why this might come in handy. So let's try something more _complicated_. Let's filter out the images depending on whether they exceed the specified resolution:
 
 ```javascript
 plupload.addFileFilter('max_img_resolution', function(maxRes, file, cb) {
