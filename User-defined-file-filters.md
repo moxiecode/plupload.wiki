@@ -47,9 +47,13 @@ filters: {
 }
 ```
 
-As you see a logic is pretty simple there - the callback for the filter receives two arguments: the first one is the value from the config (in the case above - "200mb") and the second - the file object that is being filtered. You can do all kind of checks on the file and return `true` if it meets the requirements and `false`, if it - doesn't. The file that is filtered out won't be added to the queue, but we still fire the _Error_ event for it with an appropriate error code and message. Just in case someone has a necessity to listen to it.
+As you see a logic is pretty simple there - the callback for the filter receives two arguments: 
+* _the value from the config (in the case above - `200mb`) and_ 
+* _the file object that is being filtered._
 
-Let's create a filter that will not allow files to the queue if they are smaller than specific size. Let's name it - `min_file_size`:
+You can do all kind of checks on the file object and return `true` if it meets the requirements and `false` if it - doesn't. If you return `false` the file will be filtered out and won't be added to the queue, although we still fire the _Error_ event with an appropriate error code and message - just in case someone wants to know if file was added or - no and - why.
+
+Let's create a filter that will not allow files to the queue if they are smaller than a specific size and let's name it - `min_file_size`:
 
 ```javascript
 plupload.addFileFilter('min_file_size', function(minSize, file) {
@@ -68,7 +72,7 @@ plupload.addFileFilter('min_file_size', function(minSize, file) {
 }); 
 ```
 
-I bet by now you could have come up with something like this yourself. Now let's leverage the power of our new filter in the config:
+I bet, by now you could have come up with something like this yourself, but anyway - let's now leverage the power of our new filter in the config:
 
 ```javascript
 filters: {
@@ -76,4 +80,6 @@ filters: {
 }
 ```
 
-This is how you define a reusable file filter - every consequent Plupload instance on the page will be able to use it. You can even include it from a separate js file. The only requirement here is to include it after the Plupload.
+From now on every file that is smaller than `100kb` will be filtered out.
+
+This is how you define standalone and reusable file filter for the Plupload - every consequent Plupload instance on the page will be able to use it. You can even store it in a separate js file and include after the Plupload.
