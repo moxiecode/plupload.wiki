@@ -71,7 +71,7 @@ As you've probably noticed, filter is asynchronous. This is done because the che
 
 You can do all kind of checks on the file object and pass the boolean result to the callback. If you pass `false` the file will be filtered out and won't be added to the queue. But we still fire the _Error_ event with an appropriate error code and message (just in case someone wants to know if file was added or - not, and - why).
 
-Once you define the filter, every consequent Plupload instance on the page will be able to use it. You can even store it in a separate js file and include after Plupload script.
+Once you define the filter, every consequent Plupload instance on the page will be able to use it. You can even store it in a separate js file and include after you include the Plupload script. Obviously if you want your filter to have any effect you should add it _before_ you create an instance of Plupload uploader.
 
 <a name="min_file_size" />
 ### Example: min_file_size
