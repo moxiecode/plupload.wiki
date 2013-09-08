@@ -166,27 +166,27 @@ __Example__
 ## Methods
 
 <a name="start--method" />
-### [start()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L616 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:616") 
+### [start()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L612 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:612") 
 
 Start upload. Triggers `start` event.
 
 <a name="stop--method" />
-### [stop()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L627 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:627") 
+### [stop()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L623 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:623") 
 
 Stop upload. Triggers `stop` event.
 
 <a name="enable--method" />
-### [enable()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L638 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:638") 
+### [enable()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L634 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:634") 
 
 Enable browse button.
 
 <a name="disable--method" />
-### [disable()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L649 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:649") 
+### [disable()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L645 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:645") 
 
 Disable browse button.
 
 <a name="getFile-id-method" />
-### [getFile(id)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L660 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:660") 
+### [getFile(id)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L656 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:656") 
 
 Retrieve file by it's unique id.
 
@@ -195,12 +195,12 @@ __Arguments__
 Unique id of the file
 
 <a name="getFiles--method" />
-### [getFiles()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L678 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:678") 
+### [getFiles()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L674 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:674") 
 
 Return array of files currently in the queue.
 
 <a name="removeFile-file-method" />
-### [removeFile(file)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L689 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:689") 
+### [removeFile(file)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L685 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:685") 
 
 Remove the file from the queue.
 
@@ -209,17 +209,17 @@ __Arguments__
 File to remove, might be specified directly or by it's unique id
 
 <a name="clearQueue--method" />
-### [clearQueue()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L703 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:703") 
+### [clearQueue()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L699 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:699") 
 
 Clear the file queue.
 
 <a name="getUploader--method" />
-### [getUploader()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L713 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:713") 
+### [getUploader()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L709 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:709") 
 
 Retrieve internal plupload.Uploader object (usually not required).
 
 <a name="refresh--method" />
-### [refresh()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L724 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:724") 
+### [refresh()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L720 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:720") 
 
 Trigger refresh procedure, specifically browse_button re-measure and re-position operations.
 Might get handy, when UI Widget is placed within the popup, that is constantly hidden and shown
@@ -227,7 +227,7 @@ again - without calling this method after each show operation, dialog trigger mi
 and disfunctional.
 
 <a name="notify-typemessage-method" />
-### [notify(type, message)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L737 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:737") 
+### [notify(type, message)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L733 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:733") 
 
 Display a message in notification area.
 
@@ -238,7 +238,7 @@ Type of the message, either `error` or `info`
 The text message to display.
 
 <a name="destroy--method" />
-### [destroy()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L767 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:767") 
+### [destroy()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L763 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:763") 
 
 Destroy the widget, the uploader, free associated resources and bring back original html.
 
