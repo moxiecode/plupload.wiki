@@ -106,16 +106,18 @@ From now on every file that is smaller than `100kb` will be filtered out.
 <a name="max_img_resolution" />
 ### Example: max_img_resolution
 
-As we've mentioned above, filters are asynchronous, but from the example above it is not clear why this might even come in handy. So let's try something more "complicated". Let's filter out the images for example depending on whether they exceed the specified resolution:
+As we've mentioned above, filters are asynchronous, but from the example above it is not clear why this might even come in handy. So let's try something more _"complicated"_. Let's filter out the images for example depending on whether they exceed the specified resolution:
 
 ```javascript
 plupload.addFileFilter('max_img_resolution', function(maxRes, file, cb) {
 	var self = this, img = new o.Image();
 
 	function finalize(result) {
+		// cleanup
 		img.destroy();
 		img = null;
 
+		// if rule has been violated in one way or another, trigger an error
 		if (!result) {
 			self.trigger('Error', {
 				code : plupload.IMAGE_DIMENSIONS_ERROR,
@@ -128,6 +130,7 @@ plupload.addFileFilter('max_img_resolution', function(maxRes, file, cb) {
 	}
 
 	img.onload = function() {
+		// check if resolution cap is not exceeded
 		finalize(img.width * img.height < maxRes);
 	};
 
@@ -139,3 +142,10 @@ plupload.addFileFilter('max_img_resolution', function(maxRes, file, cb) {
 });
 ```
 
+Image preloading is an asynchronous operation. We do not know when it will finish loading, so we listen to the events and resolve the filter once we have it. Let's enable the filter in the config now:
+
+```javascript
+filters: {
+        max_img_resolution: 1000000 // 1MP = 1 million pixels
+}
+```
