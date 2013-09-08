@@ -3,7 +3,7 @@
 * [Options](#options)
 * [Enable image resizing](#enable-resizing)
 * [Crop to exact dimensions](#crop)
-* [Drop quality](#drop-quality) `JPEGs only`
+* [Decrease quality](#drop-quality) `JPEGs only`
 * [Strip meta headers](#strip-headers) `JPEGs only`
 * [Limitations](#limitations)
 
@@ -62,7 +62,7 @@ resize: {
 
 Configuration like this will make sure that image will be center-cropped to 100x100 before it is actually uploaded. 
 
-### Drop quality `JPEGs only`
+### Decrease quality `JPEGs only`
 <a name="drop-quality" />
 
 `quality` sub-option can be used with other resizing options or without them, since sometimes it might be required to decrease the images size without changing its dimensions. Hence it can be:
