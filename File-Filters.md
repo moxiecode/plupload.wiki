@@ -7,7 +7,7 @@
 <a name="intro" />
 ### Introduction
 
-Plupload comes with a number of built-in filters that provide a way to restrict selection of files to those that meet specific requirements. 
+Plupload comes with a number of built-in filters that provide a way to restrict selection of files to only those that meet specific requirements. 
 
 These are: 
 * [mime_types](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.mime_types) - a way to constrain file dialog to only specific file types, 
@@ -27,7 +27,7 @@ filters: {
 }
 ```
 
-However you might need - more! For example, restrict files by minimum size, or something even more fancier, like not allowing images that exceed specific resolution, etc. For this purpose (_starting from version 2_) we provide a way to define additional file filters, via a dedicated static method: [plupload.addFileFilter()](#add_file_filter).
+However you might need - more! For example, restrict files by minimum size, or something even more fancier, like not allowing images that exceed specific resolution, etc. For this purpose _(starting from version 2)_ we provide a way to define additional file filters, via a dedicated static method: [plupload.addFileFilter()](#add_file_filter).
 
 <a name="add_file_filter" />
 ### plupload.addFileFilter()
