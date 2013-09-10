@@ -15,7 +15,7 @@ To activate the language pack all you need to do is include the corresponding fi
 ```
 ### Contribute
 
-In case you are not satisfied with the quality of translation, or if there's no translation for your language at all, you can contribute to it yourself. We've moved our language management facilities to [Transifex](https://www.transifex.com/projects/p/plupload/). You can easily [create an account](https://www.transifex.com/signup/) on there and join translation team for your language or request a new one.
+In case you are not satisfied with the quality of translation, or if there's no translation for your language at all, you can contribute yourself. We've moved our language management facilities to [Transifex](https://www.transifex.com/projects/p/plupload/). After you have a [Transifex account](https://www.transifex.com/signup/) you can join a translation team for your language or request a new one.
 
 _**Notice:**_   
 We used to accept pull requests with translations in the past, but we've deprecated this approach now. Try [Transifex](https://www.transifex.com/projects/p/plupload/) instead.
