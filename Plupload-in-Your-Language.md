@@ -1,4 +1,4 @@
-Currently Plupload is translated into 30+ languages. Since in the Core API there is nothing to translate really, except the error messages, translations on big part cover the widgets (UI and Queue). 
+Currently Plupload is translated into _30+_ languages. Since in the Core API there is nothing to translate really, except the error messages, translations on big part cover the widgets (UI and Queue). 
 
 We bundle language packs with the Plupload packages - they are available under `js/i18n/` folder. Alternatively you can always download them from the [GitHub](https://github.com/moxiecode/plupload/tree/master/js/i18n). 
 
