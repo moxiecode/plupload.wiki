@@ -14,7 +14,7 @@
   * [Chunking](https://github.com/moxiecode/plupload/wiki/Chunking) 
   * [Upload to Amazon S3](https://github.com/moxiecode/plupload/wiki/Upload-to-Amazon-S3) 
 * [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions)
-* [Support](#support)
+* [Support](https://github.com/moxiecode/plupload/blob/master/readme.md##support)
   * [Create a Fiddle](https://github.com/moxiecode/plupload/wiki/Create-a-Fiddle)
 * [Contributing](https://github.com/moxiecode/plupload/blob/master/readme.md#contribute)
 * [License](https://github.com/moxiecode/plupload/blob/master/readme.md#license)
