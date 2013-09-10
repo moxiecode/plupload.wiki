@@ -1,0 +1,19 @@
+Currently Plupload is translated into 30+ languages. Since in the Core API there is nothing to translate really, except the error messages, translations on big part cover the widgets (UI and Queue). 
+
+We bundle language packs with the Plupload packages - they are available under `js/i18n/` folder. Alternatively you can download them from the [GitHub](https://github.com/moxiecode/plupload/tree/master/js/i18n). 
+
+To activate the language pack all you need to do is include the corresponding file _after_ the Plupload scripts, e.g.:
+
+```html
+...
+<script type="text/javascript" src="../../js/plupload.full.min.js"></script>
+<script type="text/javascript" src="../../js/jquery.ui.plupload/jquery.ui.plupload.js"></script>
+
+<!-- translate Plupload into Georgian -->
+<script type="text/javascript" src="../../js/i18n/ka.js"></script>
+...
+```
+
+### Contribute
+
+In case you are not satisfied with the quality of translation, or if there's no language pack for your language at all, you can contribute yourself. We've moved our language management facilities to [Transifex](https://www.transifex.com/projects/p/plupload/). You can easily [create an account](https://www.transifex.com/signup/) on there and join translation team for your language or request a new one.
