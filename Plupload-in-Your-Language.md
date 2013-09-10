@@ -9,7 +9,7 @@ To activate the language pack all you need to do is include the corresponding fi
 <script type="text/javascript" src="../../js/plupload.full.min.js"></script>
 <script type="text/javascript" src="../../js/jquery.ui.plupload/jquery.ui.plupload.js"></script>
 
-<!-- translate Plupload into Georgian -->
+<!-- activate Georgian translation -->
 <script type="text/javascript" src="../../js/i18n/ka.js"></script>
 ...
 ```
