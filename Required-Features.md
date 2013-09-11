@@ -9,13 +9,13 @@ Plupload has a number of options that are supported in one runtime, but aren't -
 | Capability | Description | HTML5 | Flash | Silverlight | HTML4 | 
 | ---------- | ----------- | ----- | ----- | ----------- | ----- |
 | **access_binary** | _provide access to raw binary data of the file_ |
-| **access_image_binary** | _provide access to raw binary data of the image (image extension is optional)_ |
+| **access_image_binary** | _provide access to raw binary data of the image_ |
 | display_media | _display binary data as thumbs for example_ |
 | do_cors | _make cross-domain requests_ | 
 | drag_and_drop | _accept files dragged and dropped from the desktop_ |
 | filter_by_extension | _filter files in selection dialog by their extensions_ | 
-| resize_image | _resize image (and manipulate it raw data of any file in general)_ | 
-| report_upload_progress | _periodically report how many bytes of total in the file were uploaded (loaded)_ |
+| resize_image | _resize image_ | 
+| report_upload_progress | _periodically report how many bytes were uploaded_ |
 | return_response_headers | _provide access to the headers of http response_ |
 | return_response_type | _support http response of specific type_ |
 | return_status_code | _return http status code of the response_ |
