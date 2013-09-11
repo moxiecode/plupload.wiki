@@ -8,29 +8,29 @@ Plupload has a number of options that are supported in one runtime, but aren't -
 
 | Capability | Description | HTML5 | Flash | Silverlight | HTML4 | 
 | ---------- | ----------- | ----- | ----- | ----------- | ----- |
-| access_binary | provide access to raw binary data of the file |
-| access_image_binary | provide access to raw binary data of the image (image extension is optional) |
-| display_media | display binary data as thumbs for example |
-| do_cors | make cross-domain requests | 
-| drag_and_drop | accept files dragged and dropped from the desktop |
-| filter_by_extension | filter files in selection dialog by their extensions | 
-| resize_image | resize image (and manipulate it raw data of any file in general) | 
-| report_upload_progress | periodically report how many bytes of total in the file were uploaded (loaded) |
-| return_response_headers | provide access to the headers of http response |
-| return_response_type | support http response of specific type |
-| return_status_code | return http status code of the response |
-| send_custom_headers | send custom http header with the request |
-| select_file | pick up a files from a dialog |
-| select_folder | select a folder from a dialog |
-| select_multiple | select multiple files at once from a file dialog |
-| send_binary_string | send raw binary data (typically a binary string) |
-| send_browser_cookies | send browser cookies with http request |
-| send_multipart | send multipart/form-data |
-| slice_blob | slice the file or blob | 
-| stream_upload | upload file without preloading it to memory | 
-| summon_file_dialog | programmatically trigger file dialog |
-| upload_filesize | upload file of specific size |
-| use_http_method | initiate http request with specific http method |
+| **access_binary** | _provide access to raw binary data of the file_ |
+| **access_image_binary** | _provide access to raw binary data of the image (image extension is optional)_ |
+| display_media | _display binary data as thumbs for example_ |
+| do_cors | _make cross-domain requests_ | 
+| drag_and_drop | _accept files dragged and dropped from the desktop_ |
+| filter_by_extension | _filter files in selection dialog by their extensions_ | 
+| resize_image | _resize image (and manipulate it raw data of any file in general)_ | 
+| report_upload_progress | _periodically report how many bytes of total in the file were uploaded (loaded)_ |
+| return_response_headers | _provide access to the headers of http response_ |
+| return_response_type | _support http response of specific type_ |
+| return_status_code | _return http status code of the response_ |
+| send_custom_headers | _send custom http header with the request_ |
+| select_file | _pick up a files from a dialog_ |
+| select_folder | _select a folder from a dialog_ |
+| select_multiple | _select multiple files at once from a file dialog_ |
+| send_binary_string | _send raw binary data (typically a binary string)_ |
+| send_browser_cookies | _send browser cookies with http request_ |
+| send_multipart | _send multipart/form-data_ |
+| slice_blob | _slice the file or blob_ | 
+| stream_upload | _upload file without preloading it to memory_ | 
+| summon_file_dialog | _programmatically trigger file dialog_ |
+| upload_filesize | _upload file of specific size_ |
+| use_http_method | _initiate http request with specific http method_ |
 
 
 			
