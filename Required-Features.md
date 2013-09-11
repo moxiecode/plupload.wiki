@@ -8,26 +8,29 @@ Plupload has a number of options that are supported in one runtime, but aren't -
 
 | Capability | Description | HTML5 | Flash | Silverlight | HTML4 | 
 | ---------- | ----------- | ----- | ----- | ----------- | ----- |
-| access_binary | 
-| access_image_binary | 
-| display_media | 
-| do_cors | 
-| drag_and_drop | 
-| filter_by_extension |
-| resize_image | 
-| report_upload_progress
-| return_response_headers |
-| return_response_type | 
-| return_status_code | 
-| send_custom_headers | 
-| select_file | 
-| select_folder |
-| select_multiple | 
-| send_binary_string | 
-| send_browser_cookies | 
-| send_multipart | 
-| slice_blob | 
-| stream_upload | 
-| summon_file_dialog | 
-| upload_filesize | 
-| use_http_method |
+| access_binary | provide access to raw binary data of the file |
+| access_image_binary | provide access to raw binary data of the image (image extension is optional) |
+| display_media | display binary data as thumbs for example |
+| do_cors | make cross-domain requests | 
+| drag_and_drop | accept files dragged and dropped from the desktop |
+| filter_by_extension | filter files in selection dialog by their extensions | 
+| resize_image | resize image (and manipulate it raw data of any file in general) | 
+| report_upload_progress | periodically report how many bytes of total in the file were uploaded (loaded) |
+| return_response_headers | provide access to the headers of http response |
+| return_response_type | support http response of specific type |
+| return_status_code | return http status code of the response |
+| send_custom_headers | send custom http header with the request |
+| select_file | pick up a files from a dialog |
+| select_folder | select a folder from a dialog |
+| select_multiple | select multiple files at once from a file dialog |
+| send_binary_string | send raw binary data (typically a binary string) |
+| send_browser_cookies | send browser cookies with http request |
+| send_multipart | send multipart/form-data |
+| slice_blob | slice the file or blob | 
+| stream_upload | upload file without preloading it to memory | 
+| summon_file_dialog | programmatically trigger file dialog |
+| upload_filesize | upload file of specific size |
+| use_http_method | initiate http request with specific http method |
+
+
+			
