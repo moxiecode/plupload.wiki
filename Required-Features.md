@@ -8,7 +8,7 @@ Plupload has a number of options that are supported in one runtime, but aren't -
 
 | Capability | Description | HTML5 | Flash | Silverlight | HTML4 | 
 | ---------- | ----------- | :-----: | :-----: | :-----------: | :-----: |
-| **access_binary** | _provide access to raw binary data of the file_ | &#x2714; | &#x2714;<sup>[1](#ftnt_1)</sup> | | &#x2718; |
+| **access_binary** | _provide access to raw binary data of the file_ | &#x2714; | &#x2714; <sup>[&#91;1&#93;](#fn_1)</sup> | | &#x2718; |
 | **access_image_binary** | _provide access to raw binary data of the image_ |
 | display_media | _display binary data as thumbs for example_ |
 | do_cors | _make cross-domain requests_ | 
@@ -32,5 +32,5 @@ Plupload has a number of options that are supported in one runtime, but aren't -
 | upload_filesize | _upload file of specific size_ |
 | use_http_method | _initiate http request with specific http method_ |
 
-<a name="ftnt_1" /><small>1: Has some implications</small>
+<a name="fn_1" /><sub>1. Has some implications</sub>
 			
