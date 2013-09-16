@@ -20,7 +20,7 @@ We will build up on a code from [Getting Started](https://github.com/moxiecode/p
 var uploader = new plupload.Uploader({
 	browse_button: 'browse', // this can be an id of a DOM element or the DOM element itself
 	url: 'upload.php',
-	chunks_size: '200kb',
+	chunk_size: '200kb',
 	max_retries: 3
 });
 ```
