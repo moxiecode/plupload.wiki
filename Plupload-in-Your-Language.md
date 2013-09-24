@@ -2,7 +2,7 @@ Currently Plupload is translated into _30+_ languages. Since in the Core API the
 
 We bundle language packs with the Plupload packages - they are available under `js/i18n/` folder. Alternatively you can always download them from the [GitHub](https://github.com/moxiecode/plupload/tree/master/js/i18n). 
 
-To activate the language pack all you need to do is include the corresponding file _after_ the Plupload scripts, e.g.:
+To activate the language pack you simply need to include the corresponding js file _after_ the Plupload scripts, e.g.:
 
 ```html
 ...
@@ -15,7 +15,7 @@ To activate the language pack all you need to do is include the corresponding fi
 ```
 ### Contribute
 
-In case you are not satisfied with the quality of translation, or if there's no translation for your language at all, you can contribute yourself. We've moved our language management facilities to [Transifex](https://www.transifex.com/projects/p/plupload/). After you have a [Transifex account](https://www.transifex.com/signup/) you can join a translation team for your language or request a new one. All contributions will be automatically included in the next official release.
+In case you are not satisfied with the quality of translation, or if there's no translation for your language at all, you can contribute to it yourself. We've moved our language management facilities to [Transifex](https://www.transifex.com/projects/p/plupload/). After you have a [Transifex account](https://www.transifex.com/signup/) you can join a translation team for your language or request a new one. All contributions will be automatically included in the next official release.
 
 _**Notice:**_   
 We used to accept pull requests with translations in the past, but we've deprecated this approach now. Try [Transifex](https://www.transifex.com/projects/p/plupload/) instead.
