@@ -18,4 +18,4 @@ To activate the language pack you simply need to include the corresponding js fi
 In case you are not satisfied with the quality of translation, or if there's no translation for your language at all, you can contribute to it yourself. We've moved our language management facilities to [Transifex](https://www.transifex.com/projects/p/plupload/). After you have a [Transifex account](https://www.transifex.com/signup/) you can join a translation team for your language or request a new one. All contributions will be automatically included in the next official release.
 
 _**Notice:**_   
-We used to accept pull requests with translations in the past, but we've deprecated this approach now. Try [Transifex](https://www.transifex.com/projects/p/plupload/) instead.
+We used to accept pull requests with translations in the past, but we've deprecated this approach now. Use [Transifex](https://www.transifex.com/projects/p/plupload/) instead.
