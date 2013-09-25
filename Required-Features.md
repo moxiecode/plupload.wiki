@@ -17,20 +17,19 @@ Plupload has a number of options that are supported in one runtime, but aren't -
 | **resize_image** | _resize image_ | &#x2714; | &#x2714; <sup>[&#91;1&#93;](#fn_1)</sup> | &#x2714; | &#x2718; |
 | **report_upload_progress** | _periodically report how many bytes were uploaded_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
 | **return_response_headers** | _provide access to the headers of http response_ | &#x2714; | &#x2714; <sup>[&#91;3&#93;](#fn_3)</sup> | &#x2714; <sup>[&#91;3&#93;](#fn_3)</sup> | &#x2718; |
-| **return_response_type** | _support http response of specific type_ |
-| **return_status_code** | _return http status code of the response_ |
-| **send_custom_headers** | _send custom http header with the request_ |
+| **return_response_type** | _support http response of specific type_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; |
+| **return_status_code** | _return http status code of the response_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; |
+| **send_custom_headers** | _send custom http header with the request_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; |
 | **select_file** | _pick up a files from a dialog_ | &#x2714; <sup>[&#91;3&#93;](#fn_3)</sup> | &#x2714; | &#x2714; | &#x2714; |
 | **select_folder** | _select a folder from a dialog_ | &#x2714; <sup>[&#91;3&#93;](#fn_3)</sup> | &#x2718; |&#x2718; | &#x2718; |
 | **select_multiple** | _select multiple files at once from a file dialog_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
 | **send_binary_string** | _send raw binary data (typically a binary string)_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
-| **send_browser_cookies** | _send browser cookies with http request_ |
+| **send_browser_cookies** | _send browser cookies with http request_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; |
 | **send_multipart** | _send multipart/form-data_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; |
-| **slice_blob** | _slice the file or blob_ | 
-| **stream_upload** | _upload file without preloading it to memory_ | 
+| **slice_blob** | _slice the file or blob_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
+| **stream_upload** | _upload file without preloading it to memory_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; |
 | **summon_file_dialog** | _programmatically trigger file dialog_ | &#x2714; | &#x2718; | &#x2718; | &#x2714; |
-| **upload_filesize** | _upload file of specific size_ |
-| **use_http_method** | _initiate http request with specific http method_ |
+| **upload_filesize** | _upload file of specific size_ | &#x2714; |  &#x2714; | &#x2714; | &#x2714; |
 
 <a name="fn_1" /><sub>1. Has some implications</sub>
 			
