@@ -8,29 +8,29 @@ Plupload has a number of options that are supported in one runtime, but aren't -
 
 | Capability | Description | HTML5 | Flash | Silverlight | HTML4 | 
 | ---------- | ----------- | :-----: | :-----: | :-----------: | :-----: |
-| **access_binary** | _provide access to raw binary data of the file_ | &#x2714; | &#x2714; <sup>[&#91;1&#93;](#fn_1)</sup> | | &#x2718; |
-| **access_image_binary** | _provide access to raw binary data of the image_ |
-| display_media | _display binary data as thumbs for example_ |
-| do_cors | _make cross-domain requests_ | 
-| drag_and_drop | _accept files dragged and dropped from the desktop_ |
-| filter_by_extension | _filter files in selection dialog by their extensions_ | 
-| resize_image | _resize image_ | 
-| report_upload_progress | _periodically report how many bytes were uploaded_ |
-| return_response_headers | _provide access to the headers of http response_ |
-| return_response_type | _support http response of specific type_ |
-| return_status_code | _return http status code of the response_ |
-| send_custom_headers | _send custom http header with the request_ |
-| select_file | _pick up a files from a dialog_ |
-| select_folder | _select a folder from a dialog_ |
-| select_multiple | _select multiple files at once from a file dialog_ |
-| send_binary_string | _send raw binary data (typically a binary string)_ |
-| send_browser_cookies | _send browser cookies with http request_ |
-| send_multipart | _send multipart/form-data_ |
-| slice_blob | _slice the file or blob_ | 
-| stream_upload | _upload file without preloading it to memory_ | 
-| summon_file_dialog | _programmatically trigger file dialog_ |
-| upload_filesize | _upload file of specific size_ |
-| use_http_method | _initiate http request with specific http method_ |
+| **access_binary** | _provide access to raw binary data of the file_ | &#x2714; | &#x2714; <sup>[&#91;1&#93;](#fn_1)</sup> | &#x2714; | &#x2718; |
+| **access_image_binary** | _provide access to raw binary data of the image_ | &#x2714; | &#x2714; <sup>[&#91;1&#93;](#fn_1)</sup> | &#x2714; | &#x2718; |
+| **display_media** | _display binary data as thumbs for example_ | &#x2714; | &#x2714; <sup>[&#91;1&#93;](#fn_1)</sup> | &#x2714; | &#x2718; |
+| **do_cors** | _make cross-domain requests_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
+| **drag_and_drop** | _accept files dragged and dropped from the desktop_ | &#x2714; | &#x2718; | &#x2718; | &#x2718; |
+| **filter_by_extension** | _filter files in selection dialog by their extensions_ | &#x2714; <sup>[&#91;2&#93;](#fn_2)</sup> | &#x2714; | &#x2714; | &#x2714; <sup>[&#91;2&#93;](#fn_2)</sup> |
+| **resize_image** | _resize image_ | &#x2714; | &#x2714; <sup>[&#91;1&#93;](#fn_1)</sup> | &#x2714; | &#x2718; |
+| **report_upload_progress** | _periodically report how many bytes were uploaded_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
+| **return_response_headers** | _provide access to the headers of http response_ | &#x2714; | &#x2714; <sup>[&#91;3&#93;](#fn_3)</sup> | &#x2714; <sup>[&#91;3&#93;](#fn_3)</sup> | &#x2718; |
+| **return_response_type** | _support http response of specific type_ |
+| **return_status_code** | _return http status code of the response_ |
+| **send_custom_headers** | _send custom http header with the request_ |
+| **select_file** | _pick up a files from a dialog_ | &#x2714; <sup>[&#91;3&#93;](#fn_3)</sup> | &#x2714; | &#x2714; | &#x2714; |
+| **select_folder** | _select a folder from a dialog_ | &#x2714; <sup>[&#91;3&#93;](#fn_3)</sup> | &#x2718; |&#x2718; | &#x2718; |
+| **select_multiple** | _select multiple files at once from a file dialog_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
+| **send_binary_string** | _send raw binary data (typically a binary string)_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
+| **send_browser_cookies** | _send browser cookies with http request_ |
+| **send_multipart** | _send multipart/form-data_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; |
+| **slice_blob** | _slice the file or blob_ | 
+| **stream_upload** | _upload file without preloading it to memory_ | 
+| **summon_file_dialog** | _programmatically trigger file dialog_ | &#x2714; | &#x2718; | &#x2718; | &#x2714; |
+| **upload_filesize** | _upload file of specific size_ |
+| **use_http_method** | _initiate http request with specific http method_ |
 
 <a name="fn_1" /><sub>1. Has some implications</sub>
 			
