@@ -63,7 +63,7 @@ The whole necessity of introducing additional operational mode arose from the fa
 | **send_multipart** | &#x2714; |  &#x2714; |
 | **slice_blob** |  &#x2714; |  &#x2718; |
 | **stream_upload** | &#x2718; |  &#x2714; |
-| **upload_filesize** | &#x2714; <sup>[&#91;3&#93;](#fn_fl_3 "for files less than 200mb")</sup> | &#x2714; |
+| **upload_filesize** | &#x2714; <sup>[&#91;3&#93;](#fn_fl_3 "for files smaller than 200mb")</sup> | &#x2714; |
 
 <a name="fn_fl_1" /><sub>1. We interpolate the progress feedback from the time it took the previous file to upload.</sub>   
 <a name="fn_fl_2" /><sub>2. Only _200_ and _404_.</sub>  
