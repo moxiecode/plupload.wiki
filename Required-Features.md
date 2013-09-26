@@ -4,7 +4,12 @@ In most cases you do not even need to know about these complexities, but if you 
 
 Plupload has a number of options that are supported in one runtime, but aren't - in another (see the feature table below). But when you request them in the config, by default, they do not affect the decision-making process in any way (there are exclusions to the rule however). Instead they are considered as _recommendations_, so that if a runtime that is selected in the end _can_ fulfill them, it _will_ fulfill them. Otherwise they will simply be _ignored_. This is done to achieve the ultimate purpose - to upload the file, whatever it takes.
 
+### Operational Modes
+
+Currently there are two operational modes: _browser_ and _client_. HTML runtimes (_HTML5_ and _HTML4_) operate in _browser_ mode only, so additional mode is only for third party shims - _Flash_ and _Silverlight_.
 			
+The whole necessity of introducing additional operational mode arose from the fact that features may be or may not be supported, depending on the way you initialize the runtime. In the table
+
 
 | Capability | Description | HTML5 | Flash | Silverlight | HTML4 | 
 | ---------- | ----------- | :-----: | :-----: | :-----------: | :-----: |
@@ -29,7 +34,7 @@ Plupload has a number of options that are supported in one runtime, but aren't -
 | **slice_blob** | _slice the file or blob_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
 | **stream_upload** | _upload file without preloading it to memory_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; |
 | **summon_file_dialog** | _programmatically trigger file dialog_ | &#x2714; | &#x2718; | &#x2718; | &#x2714; |
-| **upload_filesize** | _upload file of specific size_ | &#x2714; |  &#x2714; | &#x2714; | &#x2714; |
+| **upload_filesize** | _upload file of specific size_ | &#x2714; |  &#x2714; <sup>[&#91;8&#93;](#fn_8)</sup> | &#x2714; | &#x2714; |
 
 <a name="fn_1" /><sub>1. Only in _client_ mode.</sub>  
 <a name="fn_2" /><sub>2. Only if browser environment has FileReader and support for Canvas node or dataUrl as a source for Image node.</sub>  
@@ -37,4 +42,13 @@ Plupload has a number of options that are supported in one runtime, but aren't -
 <a name="fn_4" /><sub>4. All status codes available in _client_ mode, _browser_ mode reports only 200 and 404.</sub>  
 <a name="fn_5" /><sub>5. Only 200 and 404.</sub>  
 <a name="fn_6" /><sub>6. Smooth report available only in _browser_ mode, in _client_ mode it is faked.</sub>  
-<a name="fn_7" /><sub>7. In _browser_ mode - _text_, _json_, _document_. In _client_ mode - aditionally _blob_.</sub>   
+<a name="fn_7" /><sub>7. In _browser_ mode - _text_, _json_, _document_. In _client_ mode - additionally _blob_.</sub>   
+<a name="fn_8" /><sub>8. Direct upload, without preloading in memory is only possible in _client_ mode.</sub>
+
+
+
+### Flash
+   
+| Capability | Browser Mode | Client Mode | 
+| ---------- | :----------: | :---------: |
+| **access_binary** | &#x2714; | &#x2718; |
