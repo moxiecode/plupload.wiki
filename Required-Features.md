@@ -67,4 +67,4 @@ The whole necessity of introducing additional operational mode arose from the fa
 
 <a name="fn_fl_1" /><sub>1. We interpolate the progress feedback from the time it took the previous file to upload.</sub>   
 <a name="fn_fl_2" /><sub>2. Only _200_ and _404_.</sub>  
-<a name="fn_fl_3" /><sub>3. This is probably the only drawback of _browser_ mode in Flash, although quite _huge_. Because whole file must be preloaded in memory first, this mode is not really applicable for files bigger than 200mb.</sub>  
+<a name="fn_fl_3" /><sub>3. This is probably the only real drawback (but - huge!) of _browser_ mode in Flash. Since the whole file must be loaded in memory first, it is not really applicable for files bigger than 200mb.</sub>  
