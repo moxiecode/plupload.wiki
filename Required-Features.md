@@ -52,3 +52,19 @@ The whole necessity of introducing additional operational mode arose from the fa
 | Capability | Browser Mode | Client Mode | 
 | ---------- | :----------: | :---------: |
 | **access_binary** | &#x2714; | &#x2718; |
+| **access_image_binary** | &#x2714; | &#x2718; |
+| **resize_image** | &#x2714; | &#x2718; |
+| **report_upload_progress** | &#x2714; <sup>[&#91;1&#93;](#fn_fl_1 "we fake it")</sup> | &#x2714; |
+| **return_response_headers** | &#x2714; | &#x2718; |
+| **return_status_code** |  &#x2714; |  &#x2714; <sup>[&#91;2&#93;](#fn_fl_2 "only 200 and 404")</sup> |
+| **send_custom_headers** | &#x2714; | &#x2718; |
+| **send_binary_string** |  &#x2714; | &#x2718; |
+| **send_browser_cookies** | &#x2714; | &#x2718; |
+| **send_multipart** | &#x2714; |  &#x2714; |
+| **slice_blob** |  &#x2714; |  &#x2718; |
+| **stream_upload** | &#x2718; |  &#x2714; |
+| **upload_filesize** | &#x2714; <sup>[&#91;3&#93;](#fn_fl_3 "for files less than 200mb")</sup> | &#x2714; |
+
+<a name="fn_fl_1" /><sub>1. We interpolate the progress feedback from the time it took the previous file to upload.</sub>   
+<a name="fn_fl_2" /><sub>2. Only _200_ and _404_.</sub>  
+<a name="fn_fl_3" /><sub>3. This is probably the only drawback of _browser_ mode in Flash, although quite _huge_. Because whole file must be preloaded in memory first, this mode is not really applicable for files bigger than 200mb.</sub>  
