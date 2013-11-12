@@ -15,7 +15,7 @@
 * [Chunk](#chunk) _Disabled by default_
   * [chunk_size](#chunk_size) `0 (disabled)`
 * [Client-Side Image Resize](#client-side-resize) _Disabled by default_
-  * [resize](#resize) `undefined`
+  * [resize](#resize)
       * [width](#resize.width) _Defaults to original width of the image_
       * [height](#resize.height) _Defaults to original height of the image_
       * [quality](#resize.quality) `90`
@@ -177,7 +177,24 @@ _Default:_ `0 (disabled)`
 
 The size of each chunk in bytes. The value can be a number or a string with byte suffix, e.g.: `204800` or `"204800b"` or `"200kb"`. 
 
-You can read more about the chunking and the way handle it on server-side in our dedicated entry - [here](https://github.com/moxiecode/plupload/wiki/Chunking).
+You can read more about the chunking and the way to handle it on server-side in our dedicated entry - [here](https://github.com/moxiecode/plupload/wiki/Chunking).
+
+<a name="client-side-resize" />
+## Client-Side Image Resize
+
+<a name="resize" />
+### resize
+
+_Disabled by default_
+
+Images can be downsized on client-side, mainly to save the bandwidth. Perfect solution for thumbs, avatars and such. Currently not recommended for images sensible to quality drop.
+
+
+      * [width](#resize.width) _Defaults to original width of the image_
+      * [height](#resize.height) _Defaults to original height of the image_
+      * [quality](#resize.quality) `90`
+      * [crop](#resize.crop) `false`
+      * [preserve_headers](#resize.preserve_headers) `true`
 
 <a name="useful-options" />
 ## Useful Options
