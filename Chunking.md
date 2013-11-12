@@ -50,7 +50,12 @@ uploader.bind('ChunkUploaded', function(up, file, info) {
 <a name="server-side" />
 ### Server-side handling
 
-Along with each chunk three additional arguments are sent - the name of the file, total number of chunks and the ordinal number of the current chunk in a whole sequence. This is how you handle it in PHP for example:
+Each chunk is sent either as _multipart/form-data_ (default) or as _binary stream_, depending on the value of [multipart](#multipart) option. Additionally three arguments are sent with each chunk of data: 
+* `chunks` - _the total number of chunks in the file_
+* `chunk` - _the ordinal number of the current chunk in the set (starts with zero)_
+* `name` - _the name of file (usually used to associate the chunk with the actual file)_
+
+These arguments can then be used to reassemble the original file on server-side. In our [example of upload handler](https://github.com/moxiecode/plupload/blob/master/examples/upload.php) we simply append the chunks as they arrive to a temporary file. This is how you handle it in PHP for example:
 
 ```php
 <?php
@@ -98,3 +103,7 @@ die('{"OK": 1, "info": "Upload successful."}');
 _Notice_ that this code is written so that it can successfully handle upload with or without chunking.
 
 [Gist](https://gist.github.com/jayarjo/5846629) for the client-side code, and [gist](https://gist.github.com/jayarjo/5846636) for - server-side.
+
+In real world scenario you might want to store the chunks as separate files and combine them only after they all are uploaded. This way you will be able to monitor the state of each chunk, request reuploading of the failed one, resume paused or failed uploads, etc. 
+
+There is an effort currently to build a [convenient server-side handler](https://github.com/moxiecode/plupload-handler-php) class, that will handle it all. We are going to translate it into various server-side languages once it's ready. You can [contribute](https://github.com/moxiecode/plupload/blob/master/readme.md#contribute) if you want and are proficient in - some :)
