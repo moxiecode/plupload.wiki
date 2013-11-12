@@ -104,6 +104,6 @@ _Notice_ that this code is written so that it can successfully handle upload wit
 
 [Gist](https://gist.github.com/jayarjo/5846629) for the client-side code, and [gist](https://gist.github.com/jayarjo/5846636) for - server-side.
 
-In real world scenario you might want to store the chunks as separate files and combine them only after they all are uploaded. This way you will be able to monitor the state of each chunk, request reuploading of the failed one, resume paused or failed uploads, etc. 
+In real world scenario you might want to store the chunks as separate files and combine them only after all of them are uploaded. This way you will be able to monitor the state of each chunk, request reuploading of the failed one, resume paused or failed uploads, etc. 
 
 There is an effort currently to build a [convenient server-side handler](https://github.com/moxiecode/plupload-handler-php) class, that will handle it all. We are going to translate it into various server-side languages once it's ready. You can [contribute](https://github.com/moxiecode/plupload/blob/master/readme.md#contribute) if you want and are proficient in - some :)
