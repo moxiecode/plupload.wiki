@@ -162,13 +162,29 @@ multipart_params: {
 
 _Default:_ `0 (no retries)`  
 
-If `max_retries` is greater than `0`, upload will be retried that many times every time there is `plupload.HTTP_ERROR` detetcted. Be it complete file or a single [chunk](#chunk_size).
+If `max_retries` is greater than `0`, upload will be retried that many times every time there is `plupload.HTTP_ERROR` detected. Be it complete file or a single [chunk](#chunk_size).
 
 <a name="chunk" />
 ## Chunk
-Plupload has a built-in support for chunking: file is split into chunks and uploaded part by part, and then reassembled back to complete file on the server-side. Obviously that requires some [additional care](#send_chunk_number) from upload handler (see below). 
+Plupload has a built-in support for chunking: file is split into chunks and uploaded part by part, and then reassembled back on the server. Obviously that requires some additional work on server side (see below). 
 
-For more information see: ["When to use chunking and when not?"](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-when-to-use-chunking-and-when-not) from our [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions).
+The whole concept of chunking might be a bit confusing - when you should use it and when you shouldn't, etc. We have the [entry in our FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-when-to-use-chunking-and-when-not) about this.
+
+<a name="chunk_size" />
+### chunk_size 
+
+_Default:_ `0 (disabled)`  
+
+The size of each chunk in bytes. The value can be a number or a string with byte suffix, e.g.: `204800` or `"204800b"` or `"200kb"`. 
+
+Each chunk is sent either as _multipart/form-data_ (default) or binary stream, depending on the value of [multipart](#multipart) option. Along with each chunk data three additional arguments are sent: 
+* `chunks` - the total number of chunks in the file
+* `chunk` - the ordinal number of the current chunk in the whole set (starts with zero)
+* `name` - the name of file (usually is used to associate the chunk with the actual file)
+
+These arguments can then be used on a server-side to reassemble the original file. In our bundled `upload.php` we simply append the chunks as they arrive to a temporary file. In real world scenario you might want to store them as separate files and combine only after all of them are uploaded. This way you will be able to monitor the state of each chunk, request reuploading of the failed one, resume paused or failed uploads, etc. 
+
+There is an effort currently to build a [convenient server-side handler](https://github.com/moxiecode/plupload-handler-php) class, that will be then translated into various server-side languages. You are welcome to [contribute](https://github.com/moxiecode/plupload/blob/master/readme.md#contribute) :)
 
 
 
