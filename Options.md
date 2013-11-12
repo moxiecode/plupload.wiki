@@ -57,7 +57,13 @@ Url of the server-side upload handler that will accept the files, do some securi
 ### filters
 _Default:_ `{}`
 
-Plupload comes with several built-in filters that provide a way to restrict a selection (or perhaps an upload) of files that do not meet specific requirements. 
+Plupload comes with several built-in filters that provide a way to restrict a selection (or perhaps an upload) of files that do not meet specific requirements. These are:
+
+* [mime_types](#filters.mime_types)
+* [max_file_size](#filters.max_file_size)
+* [prevent_duplicates](#filters.prevent_duplicates)
+
+It is also possible to define [custom file filters](https://github.com/moxiecode/plupload/wiki/File-Filters).
 
 <a name="filters.mime_types" />
 ### filters.mime_types
@@ -110,15 +116,16 @@ If violated, triggers `Error` event with the code of `plupload.FILE_DUPLICATE_ER
 <a name="headers" />
 ### headers
 
-A way to pass custom HTTP headers with each upload request. Mere set of key/value pairs of header names and their values.
+A way to pass custom HTTP headers with each upload request. The option is simple set of key/value pairs of header names and their values.
 
-Not compatible with `html4` runtime. Requires special operational mode in case of `flash` and `silverlight` runtimes.
+* _Not supported by `html4` runtime._ 
+* _Requires special operational mode in case of `flash` and `silverlight` runtimes._
 
 <a name="multipart" />
 ### multipart
 _Default:_ `true`
 
-Whether to send the file as _multipart/form-data_ or simple binary stream. The latter case requires special care on server-side. Here's handling example from bundled `upload.php`:
+Whether to send the file as _multipart/form-data_ (default) or binary stream. The latter case is not supported by `html4` and is a bit troublesome in `flash` runtime. It also requires a special care on server-side. Here's an excerpt from our bundled `upload.php` for example:
 
 ```php
 <?php
@@ -129,10 +136,13 @@ if (!$in = @fopen("php://input", "rb")) {
 ...
 ```
 
+* _Not supported by `html4` runtime._ 
+* _`flash` runtime requires the file to be read in memory first._
+
 <a name="multipart_params" />
 ### multipart_params
 
-Set of additional parameters to be passed along with each upload request. Each parameter should be represented by key/value pair. Arrays and objects are also supported. For example:
+Additional multipart fields to be passed along with each upload request. Each field can be represented by simple key/value pair or some nested arrays and/or objects. For example:
 
 ```javascript
 multipart_params: {
@@ -152,11 +162,11 @@ multipart_params: {
 
 _Default:_ `0 (no retries)`  
 
-If `max_retries` is greater than `0`, upload will be retried that many times in case of `plupload.HTTP_ERROR`. Be it complete file or a single [chunk](#chunk_size).
+If `max_retries` is greater than `0`, upload will be retried that many times every time there is `plupload.HTTP_ERROR` detetcted. Be it complete file or a single [chunk](#chunk_size).
 
 <a name="chunk" />
 ## Chunk
-Plupload has a built-in support for chunking: file is split into chunks and uploaded part by part and then reassembled on the server-side. Obviously this requires some [additional care](#send_chunk_number) from upload handler (see below). 
+Plupload has a built-in support for chunking: file is split into chunks and uploaded part by part, and then reassembled back to complete file on the server-side. Obviously that requires some [additional care](#send_chunk_number) from upload handler (see below). 
 
 For more information see: ["When to use chunking and when not?"](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-when-to-use-chunking-and-when-not) from our [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions).
 
