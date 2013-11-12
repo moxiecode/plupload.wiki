@@ -177,14 +177,14 @@ _Default:_ `0 (disabled)`
 
 The size of each chunk in bytes. The value can be a number or a string with byte suffix, e.g.: `204800` or `"204800b"` or `"200kb"`. 
 
-Each chunk is sent either as _multipart/form-data_ (default) or binary stream, depending on the value of [multipart](#multipart) option. Along with each chunk data three additional arguments are sent: 
-* `chunks` - the total number of chunks in the file
-* `chunk` - the ordinal number of the current chunk in the whole set (starts with zero)
-* `name` - the name of file (usually is used to associate the chunk with the actual file)
+Each chunk is sent either as _multipart/form-data_ (default) or as _binary stream_, depending on the value of [multipart](#multipart) option. Additionally three arguments are sent with each chunk of data: 
+* `chunks` - _the total number of chunks in the file_
+* `chunk` - _the ordinal number of the current chunk in the set (starts with zero)_
+* `name` - _the name of file (usually used to associate the chunk with the actual file)_
 
-These arguments can then be used on a server-side to reassemble the original file. In our bundled `upload.php` we simply append the chunks as they arrive to a temporary file. In real world scenario you might want to store them as separate files and combine only after all of them are uploaded. This way you will be able to monitor the state of each chunk, request reuploading of the failed one, resume paused or failed uploads, etc. 
+These arguments can then be used to reassemble the original file on server-side. In our [example of upload handler](https://github.com/moxiecode/plupload/blob/master/examples/upload.php) we simply append the chunks as they arrive to a temporary file. But in real world scenario you might want to store them as separate files and combine only after they all are uploaded. This way you will be able to monitor the state of each chunk, request reuploading of the failed one, resume paused or failed uploads, etc. 
 
-There is an effort currently to build a [convenient server-side handler](https://github.com/moxiecode/plupload-handler-php) class, that will be then translated into various server-side languages. You are welcome to [contribute](https://github.com/moxiecode/plupload/blob/master/readme.md#contribute) :)
+There is an effort currently to build a [convenient server-side handler](https://github.com/moxiecode/plupload-handler-php) class, that will handle it all. We are going to translate it into various server-side languages once it's ready. You can [contribute](https://github.com/moxiecode/plupload/blob/master/readme.md#contribute) if you want and are proficient in - some :)
 
 
 
