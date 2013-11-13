@@ -24,7 +24,7 @@
 * [Drag&Drop Files from the Desktop](#drag-and-drop-files) _Disabled by default_
   * [drop_element](#drop_element) `undefined`
 * [Useful Options](#useful-options)
-  * [multi_selection](#multi_selection) `false`
+  * [multi_selection](#multi_selection) `true`
   * [required_features](#required_features) `undefined`
   * [unique_names](#unique_names) `false`
 * [Optional](#optional)
@@ -201,11 +201,14 @@ Images can be downsized on client-side, mainly to save the bandwidth. Perfect so
 
 <a name="multi_selection" />
 ### multi_selection 
-_Default_: `false`
+_Default_: `true`
 
-By default, Plupload lets you select only one file from the browse dialog at a time. Setting `multi_selection` to `true`, will allow you to select multiple. 
+This option allows you to select multiple files from the browse dialog. It is enabled by default, but not possible in some environments and runtimes. For example iOS7 (being an ugly update in general) brought the buggiest Safari since like version 1.0, where selection of the multiple files doesn't trigger the onchange event at all (let us know if it is fixed by the time you are reading this). So we had to forcefully disable it there (https://github.com/moxiecode/plupload/issues/905). Also `html4` runtime by it's very nature is not compatible with `multi_selection` option being set to _true_, so it's disabled there as well.
 
-_However_, this option is not compatible with `html4` runtime and will effectively exclude it from the list of potential runtime candidates (even if it is in the list, it will not be used).
+Useful Options](#useful-options)
+  * [multi_selection](#multi_selection) `false`
+  * [required_features](#required_features) `undefined`
+  * [unique_names](#unique_names) `false`
 
 <a name="optional" />
 ## Optional
@@ -248,4 +251,4 @@ _Default: `"js/Moxie.xap"`_
 
 The url of the Silverlight component, required by the `silverlight` runtime. It will fail, if the component is not found or cannot be loaded within a sane amount of time and Plupload will try the next runtime [in the list](#runtimes). You do not need to set this option manually if you are using default file structure.
 
-If this paragraph looks like a copy/paste of the `flash_swf_url` description it is because it _is_.
+If this paragraph looks like a copy/paste of the `flash_swf_url` description it's because it - _is_.
