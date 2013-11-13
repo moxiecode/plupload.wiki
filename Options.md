@@ -187,14 +187,44 @@ You can read more about the chunking and the way to handle it on server-side in 
 
 _Disabled by default_
 
-Images can be downsized on client-side, mainly to save the bandwidth. Perfect solution for thumbs, avatars and such. Currently not recommended for images sensible to quality drop.
+Plupload can downsize the images on client-side, mainly to save the bandwidth. Perfect solution for thumbs, avatars and such. Currently not recommended for images sensible to quality drop. We are working to implement bilinear resampling algorithms, but they still have to come (scheduled for version 2.2).
 
+<a name="resize.width" />
+### resize.width
 
-      * [width](#resize.width) _Defaults to original width of the image_
-      * [height](#resize.height) _Defaults to original height of the image_
-      * [quality](#resize.quality) `90`
-      * [crop](#resize.crop) `false`
-      * [preserve_headers](#resize.preserve_headers) `true`
+_Defaults to original width of the image_
+
+The new width for the downsized image. If not specified will default to the actual width of the image.
+
+<a name="resize.height" />
+### resize.height
+
+_Defaults to original height of the image_
+
+The new height for the downsized image. If not specified will default to the actual height of the image.
+
+<a name="resize.crop" />
+### resize.crop
+
+_Default: `false`_
+
+Whether to crop the image to exact dimensions, specified by `width` and `height`, or - not. Default is - _not_. By default image will be resized retaining its proportions. Enabled `crop` is good for thumbnails that frequently disregard the proportions at once.
+
+<a name="resize.quality" />
+### resize.quality
+
+_Default: `90`_
+
+This option is only applicable to JPEGs, since PNGs are lossless and are not subjected to quality cuts. The higher is quality the better the image looks, but the bigger its size is. It must said that quality can only be dropped and never improved. So this option must be used carefully. 
+
+`quality` option can be used in conjunction with the new width and height or separately. In the latter case, the dimensions of the image will stay the same, but  the file size with high probability will noticeably decrease.
+
+<a name="resize.preserve_headers" />
+### preserve_headers
+
+_Default: `true`_
+
+Another option that is only applicable to JPEGs. Controls whether the meta headers, containing Exif, GPS or IPTC data, etc, should be retained after the downsize completes. By default meta headers are preserved, but you can set this to _false_ if you do not require them and save some more bytes.
 
 <a name="drag-and-drop-files" />
 ## Drag&Drop Files from the Desktop
