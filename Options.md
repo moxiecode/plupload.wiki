@@ -189,6 +189,8 @@ _Disabled by default_
 
 Plupload can downsize the images on client-side, mainly to save the bandwidth. Perfect solution for thumbs, avatars and such. Currently not recommended for images sensible to quality drop. We are working to implement bilinear resampling algorithms, but they still have to come (scheduled for version 2.2).
 
+More information about client-side image resizing can be found in [a dedicated wiki entry](https://github.com/moxiecode/plupload/wiki/Image-Resizing-on-Client-Side).
+
 <a name="resize.width" />
 ### resize.width
 
