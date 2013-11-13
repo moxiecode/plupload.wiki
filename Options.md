@@ -21,7 +21,7 @@
       * [quality](#resize.quality) `90`
       * [crop](#resize.crop) `false`
       * [preserve_headers](#resize.preserve_headers) `true`
-* [Drag'n'Drop Files from the Desktop](#drag-and-drop-files) _Disabled by default_
+* [Drag&Drop Files from the Desktop](#drag-and-drop-files) _Disabled by default_
   * [drop_element](#drop_element) `undefined`
 * [Useful Options](#useful-options)
   * [multi_selection](#multi_selection) `false`
@@ -207,17 +207,45 @@ By default, Plupload lets you select only one file from the browse dialog at a t
 
 _However_, this option is not compatible with `html4` runtime and will effectively exclude it from the list of potential runtime candidates (even if it is in the list, it will not be used).
 
-<a name="notable-options" />
-## Notable Options
+<a name="optional" />
+## Optional
 
 <a name="runtimes" />
 ### runtimes 
 _Default: `"html5,flash,silverlight,html4"`_
 
-Comma separated list of upload runtimes to try. In most cases you do not even need to care about this option. By default, Plupload will try what it thinks is best for your configuration. Or if there are no special requirements it will take `html5` first and only if it fails proceed to `flash` or `silverlight` or legacy `html4`, until it finds a runtime that works. If none is compatible, Plupload will fail with the Error event of `plupload.INIT_ERROR`.
+Comma separated list of upload runtimes to try. In most cases you do not even need to care about this option. By default, Plupload will try what it thinks is best for your configuration. Or if there are no special requirements it will take `html5` first and only if it fails proceed to `flash` or `silverlight` or legacy `html4`, until it finds a runtime that works. If none is compatible, Plupload will fail with the `Error` event of `plupload.INIT_ERROR`.
 
 You only need to provide this option if you want to change the order in which runtimes will be tried, or want to exclude some of them at all.
 
 <a name="file_data_name" />
-### file_data_name `"file"`
-Value of `file_data_name` will be used as the name for the actual file field in multipart request. So that in PHP, for example, you will be able to access it through: `$_FILES["file"]`. If for some reason you need it to be named differently, you can do it here.
+### file_data_name
+
+_Default `"file"`_
+
+Value of `file_data_name` will be used as the name for the file field in multipart request. So that in PHP, for example, you will be able to access it through: `$_FILES["file"]`. If for some reason you need it to be named differently, you can pass a different value for `file_data_name`.
+
+<a name="container" />
+### container
+
+_Defaults to a parent node of [browse_button](#browse_button)_
+
+DOM element that will be used as a container for the Plupload html structures. By default an immediate parent of the `browse_button` element is used. If for some reason such behaviour is undesirable you can pass an _id_ of a specific DOM element or the DOM element itself as the value for the `container` option.
+
+Sometimes you might want to hide the `browse_button` after files are selected and some users tend to hide the parent container, which effectively hides the Plupload structures as well. For `flash` and `silverlight` runtimes this is equal to disabling, since due to security concerns those runtimes cannot not operate when they are not visible. In such cases better use [disableBrowse()](https://github.com/moxiecode/plupload/wiki/Uploader#wiki-disableBrowse-disable-method) instead.
+
+<a name="flash_swf_url" />
+### flash_swf_url
+
+_Default: `"js/Moxie.swf"`_
+
+The url of the Flash component, required by the `flash` runtime. It will fail with the `Error` event of `plupload.INIT_ERROR`, if the component is not found or cannot be loaded within a sane amount of time. You do not need to set this option manually if you are using default file structure.
+
+<a name="silverlight_xap_url" />
+### silverlight_xap_url
+
+_Default: `"js/Moxie.xap"`_
+
+The url of the Silverlight component, required by the `silverlight` runtime. It will fail with the `Error` event of `plupload.INIT_ERROR`, if the component is not found or cannot be loaded within a sane amount of time. You do not need to set this option manually if you are using default file structure.
+
+If this paragraph looks like a copy/paste of the `flash_swf_url` description it is because it _is_.
