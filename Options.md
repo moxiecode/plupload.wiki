@@ -196,6 +196,17 @@ Images can be downsized on client-side, mainly to save the bandwidth. Perfect so
       * [crop](#resize.crop) `false`
       * [preserve_headers](#resize.preserve_headers) `true`
 
+<a name="drag-and-drop-files" />
+## Drag&Drop Files from the Desktop
+
+In addition to file picking, Plupload supports dragging and dropping the files from the desktop. In Chrome 21+ it also supports dragging and dropping of the whole folders. It is worth to mention that files are still subjected to filtering according to the rules defined via the [filters](#filters) option.
+
+<a name="drop_element" />
+### drop_element
+_Disabled by default_
+
+The DOM element to be used as the dropzone for the files, or folders (Chrome 21+). Can be an id of the DOM element or the DOM element itself, or an array of DOM elements (in the case of multiple dropzones). Currently supported only by `html5` runtime (and this will probably never change).
+
 <a name="useful-options" />
 ## Useful Options
 
