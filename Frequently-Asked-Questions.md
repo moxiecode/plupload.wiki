@@ -60,7 +60,7 @@ header("Access-Control-Allow-Origin: *"); // * - stands for all domains
 ```
 You should put this in your server-side handler, before any output. If you are using our bundled `upload.php`, then that's the place to put it. More info about Cross-Origin Resource Sharing (CORS) [here](http://www.html5rocks.com/en/tutorials/cors/#toc-adding-cors-support-to-the-server). Examples for other languages [here](http://enable-cors.org/server.html).
 
-In case of `flash/silverlight` you need to have a [crossdomain.xml](http://kb2.adobe.com/cps/142/tn_14213.html) file in the document root of your destination server (it should be accessible at: `http://your-domain.com/crossdomain.xml`. Contents like this will allow you to upload from any domain:
+In case of `flash/silverlight` you need to have a [crossdomain.xml](http://kb2.adobe.com/cps/142/tn_14213.html) file in the document root of your destination server (it should be accessible at: `http://your-domain.com/crossdomain.xml`. Here's are the typical contents of _crossdomain.xml_ that will allow you to upload from any domain:
 
 ```xml
 <?xml version="1.0" ?>
