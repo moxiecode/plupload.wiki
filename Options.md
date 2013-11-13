@@ -239,13 +239,13 @@ Sometimes you might want to hide the `browse_button` after files are selected an
 
 _Default: `"js/Moxie.swf"`_
 
-The url of the Flash component, required by the `flash` runtime. It will fail with the `Error` event of `plupload.INIT_ERROR`, if the component is not found or cannot be loaded within a sane amount of time. You do not need to set this option manually if you are using default file structure.
+The url of the Flash component, required by the `flash` runtime. It will fail, if the component is not found or cannot be loaded within a sane amount of time and Plupload will try the next runtime [in the list](#runtimes). You do not need to set this option manually if you are using default file structure.
 
 <a name="silverlight_xap_url" />
 ### silverlight_xap_url
 
 _Default: `"js/Moxie.xap"`_
 
-The url of the Silverlight component, required by the `silverlight` runtime. It will fail with the `Error` event of `plupload.INIT_ERROR`, if the component is not found or cannot be loaded within a sane amount of time. You do not need to set this option manually if you are using default file structure.
+The url of the Silverlight component, required by the `silverlight` runtime. It will fail, if the component is not found or cannot be loaded within a sane amount of time and Plupload will try the next runtime [in the list](#runtimes). You do not need to set this option manually if you are using default file structure.
 
 If this paragraph looks like a copy/paste of the `flash_swf_url` description it is because it _is_.
