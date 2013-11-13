@@ -203,12 +203,23 @@ Images can be downsized on client-side, mainly to save the bandwidth. Perfect so
 ### multi_selection 
 _Default_: `true`
 
-This option allows you to select multiple files from the browse dialog. It is enabled by default, but not possible in some environments and runtimes. For example iOS7 (being an ugly update in general) brought the buggiest Safari since like version 1.0, where selection of the multiple files doesn't trigger the onchange event at all (let us know if it is fixed by the time you are reading this). So we had to forcefully disable it there (https://github.com/moxiecode/plupload/issues/905). Also `html4` runtime by it's very nature is not compatible with `multi_selection` option being set to _true_, so it's disabled there as well.
+This option allows you to select multiple files from the browse dialog. It is enabled by default, but not possible in some environments and runtimes. For example iOS7 (being an ugly update in general) brought the buggiest Safari since like version 1.0, where selection of the multiple files doesn't trigger the onchange event at all (let us know if it is fixed by the time you are reading this). So we had to forcefully disable it there ([#905](https://github.com/moxiecode/plupload/issues/)). Also `html4` runtime by it's very nature is not compatible with `multi_selection` option being set to _true_, so it's disabled there as well.
 
-Useful Options](#useful-options)
-  * [multi_selection](#multi_selection) `false`
-  * [required_features](#required_features) `undefined`
-  * [unique_names](#unique_names) `false`
+<a name="required_features" />
+### required_features
+
+By default Plupload will try to use the runtime that [fits the requested configuration](#runtimes) the best. But sometimes you might want to hint it to choose only a runtime that fulfills specific requirements and provides particular functionalities. That where `required_features` option comes in handy.
+
+`required_features` is of mixed type, it can be a comma-separated string of features to take into account. Or - an object of key/value pairs, where the key represents the required feature and the value must be fulfilled by the runtime in question. Or it can be simply set to `true` and then the configuration itself will be translated into a corresponding set of features that the selected runtime must have to fulfill the expectations. Without it Plupload will simply consider the options in the configuration (like `chunk_size` or `resize`) as optional - in other words fulfilled only when they can be fulfilled by the selected runtime. When `required_features` are set, runtimes that do not have appropriate capabilities will simply be ignored.
+
+The list of supported features as well as the whole topic in more detail is available - [here](https://github.com/moxiecode/plupload/wiki/Required-Features).
+
+<a name="unique_names" />
+### unique_names
+
+_Default: `false`_
+  
+When set to _true_, will generate an unique file name for the uploaded file and send it as an additional argument - `name`. This argument can then be used by the server-side upload handler to save the file under that name.
 
 <a name="optional" />
 ## Optional
