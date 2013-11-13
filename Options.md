@@ -199,7 +199,7 @@ Images can be downsized on client-side, mainly to save the bandwidth. Perfect so
 <a name="drag-and-drop-files" />
 ## Drag&Drop Files from the Desktop
 
-In addition to file picking, Plupload supports dragging and dropping the files from the desktop. In Chrome 21+ it also supports dragging and dropping of the whole folders. It is worth to mention that files are still subjected to filtering according to the rules defined via the [filters](#filters) option.
+In addition to file picking, Plupload supports dragging and dropping the files from the desktop. In Chrome 21+ it also supports dragging and dropping of the whole folders. It is worth to mention that files are still subjected to filtering according to the rules defined in the [filters](#filters) option.
 
 <a name="drop_element" />
 ### drop_element
