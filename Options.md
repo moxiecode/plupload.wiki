@@ -211,8 +211,12 @@ _However_, this option is not compatible with `html4` runtime and will effective
 ## Notable Options
 
 <a name="runtimes" />
-### runtimes `"html5,flash,silverlight,html4"`
-Usually you do not even need to care about this optionBy default, Plupload will try `html5` first.
+### runtimes 
+`Default: "html5,flash,silverlight,html4"`
+
+Comma separated list of upload runtimes to try. In most cases you do not even need to care about this option. By default, Plupload will try what it thinks is best for your configuration. Or if there are no special requirements it will take `html5` first and only if it fails proceed to `flash` or `silverlight` or legacy `html4`, until it finds a runtime that works. If none is compatible, Plupload will fail with the Error event of `plupload.INIT_ERROR`.
+
+You only need to provide this option if you want to change the order in which runtimes will be tried, or want to exclude some of them at once.
 
 <a name="file_data_name" />
 ### file_data_name `"file"`
