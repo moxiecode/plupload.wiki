@@ -222,7 +222,7 @@ This option is only applicable to JPEGs, since PNGs are lossless and are not sub
 `quality` option can be used in conjunction with the new width and height or separately. In the latter case, the dimensions of the image will stay the same, but  the file size with high probability will noticeably decrease.
 
 <a name="resize.preserve_headers" />
-### preserve_headers
+### resize.preserve_headers
 
 _Default: `true`_
 
