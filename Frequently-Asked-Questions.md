@@ -7,6 +7,7 @@
 * [How can I find out what runtime is currently in use in Plupload 2 beta?](#how-can-i-find-out-the-current-runtime-in-use)
 * [Is there a way to slow down upload for testing purposes?](#is-there-a-way-to-make-upload-go-slowly-for-testing)
 * [When to use chunking and when not?](#when-to-use-chunking-and-when-not)
+* [How can I confirm that a file was really uploaded successfully?](#confirm-that-file-was-uploaded)
 
 <a name="what-is-moxie" />
 ### What is mOxie?
@@ -124,3 +125,8 @@ In general _chunking would be a very good_ and _actually recommended feature to 
 **Do not use chunking if:**
 
 1. you need to upload huge files and absolutely require Flash to be in the list of fallback runtimes (in default mode Flash streams file directly from the disk, without preloading it in memory; other runtimes may survive this mode as well)
+
+<a name="confirm-that-file-was-uploaded" />
+### How can I confirm that a file was really uploaded successfully?
+
+Send some kind of confirmation from the server-side and listen to it in a handler for _FileUploaded_ event. Consider the file uploaded only if you receive that confirmation. This is the only reliable way currently.
