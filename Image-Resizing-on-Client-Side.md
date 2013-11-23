@@ -97,7 +97,7 @@ resize: {
 }
 ```
 
-You might save some additional bytes with this. If meta headers contain _Orientation_ tag, image will be auto-rotated accordingly.
+You might save some additional bytes with this. If meta headers contain _Orientation_ tag, JPEG will be auto-rotated accordingly.
 
 ### Limitations
 <a name="limitations" />
