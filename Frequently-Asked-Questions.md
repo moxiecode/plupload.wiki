@@ -129,4 +129,4 @@ In general _chunking would be a very good_ and _actually recommended feature to 
 <a name="confirm-that-file-was-uploaded" />
 ### How can I confirm that a file was really uploaded successfully?
 
-Send some kind of confirmation from the server-side and listen to it in a handler for _FileUploaded_ event. Consider the file uploaded only if you receive that confirmation. This is the only reliable way currently.
+Send some kind of confirmation from the server-side and listen to it in a handler for _FileUploaded_ event. Even something as simple as JSON: `{"OK": 1}` will do. Consider the file uploaded only if you receive that confirmation. This is the only reliable way currently.
