@@ -27,9 +27,9 @@ The whole necessity of introducing additional operational mode arose from the fa
       <th>Description</th>
       <td><sup>browser</sup></td>
       <td><sup>browser</sup></td>
-      <td> <sup>client</sup> </td>
+      <td>&nbsp;<sup>client</sup>&nbsp;</td>
       <td><sup>browser</sup></td>
-      <td> <sup>client</sup> </td>
+      <td>&nbsp;<sup>client</sup>&nbsp;</td>
       <td><sup>browser</sup></td>
     </tr>
     <tr>
