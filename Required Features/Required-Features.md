@@ -469,7 +469,7 @@ The whole necessity of introducing additional operational mode arose from the fa
 <sub>8. Features are supported or unsupported depending on the environment, but in generally it is usually safer to assume them - unsupported.</sub>
 <br />
 <a name="wiki-fn_9"></a>
-<sub>9. Only <em>text</em> and <em>document</em>, and additionally - 'json' (if <em>window.JSON</em> is defined).</sub>
+<sub>9. Only <em>text</em> and <em>document</em>, and additionally - <em>json</em> (if <em>window.JSON</em> is defined).</sub>
 <br />
 <a name="wiki-fn_10"></a>
 <sub>10. Only <em>200</em> and <em>404</em>.</sub>
