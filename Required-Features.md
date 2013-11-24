@@ -13,7 +13,7 @@ The whole necessity of introducing additional operational mode arose from the fa
 <table>
   <thead>
     <tr>
-      <th width="174" colspan="2"><h2>Supported Features</h2></th>
+      <th width="174" colspan="2"><h3>Supported Features</h3></th>
       <th width="56"><img src="images/html5.png" width="50" height="50" alt="html5"></th>
       <th colspan="2"><img src="images/flash.png" width="50" height="50" alt="flash"></th>
       <th colspan="2"><img src="images/silverlight.png" width="50" height="50" alt="silverlight"></th>
