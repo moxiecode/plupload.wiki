@@ -10,16 +10,10 @@ Currently there are two operational modes: _browser_ and _client_. HTML runtimes
 			
 The whole necessity of introducing additional operational mode arose from the fact that features may be or may not be supported, depending on the way you initialize the runtime. In the table
 
-
 <table>
   <thead>
     <tr>
-      <th width="174" rowspan="2">
-        Capability
-      </th>
-      <th width="325" rowspan="2">
-        Description
-      </th>
+      <th width="174" colspan="2"><h2>Supported Features</h2></th>
       <th width="56"><img src="images/html5.png" width="50" height="50" alt="html5"></th>
       <th colspan="2"><img src="images/flash.png" width="50" height="50" alt="flash"></th>
       <th colspan="2"><img src="images/silverlight.png" width="50" height="50" alt="silverlight"></th>
@@ -27,12 +21,15 @@ The whole necessity of introducing additional operational mode arose from the fa
     </tr>
   </thead>
   <tbody>
+    
     <tr>
+      <th>Capability</th>
+      <th>Description</th>
       <td><sup>browser</sup></td>
-      <td width="39"><sup>browser</sup></td>
-      <td width="26"><sup>client</sup></td>
-      <td width="39"><sup>browser</sup></td>
-      <td width="26"><sup>client</sup></td>
+      <td><sup>browser</sup></td>
+      <td><sup>client</sup></td>
+      <td><sup>browser</sup></td>
+      <td><sup>client</sup></td>
       <td><sup>browser</sup></td>
     </tr>
     <tr>
