@@ -43,12 +43,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           provide access to raw binary data of the file
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40">✘</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✘ <sup><a href="#wiki-fn_8">[8]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font> <sup><a href="#wiki-fn_8">[8]</a></sup></td>
     </tr>
     <tr>
       <td>
@@ -61,12 +61,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           provide access to raw binary data of the image
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40">✘</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✘ <sup><a href="#wiki-fn_8">[8]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font> <sup><a href="#wiki-fn_8">[8]</a></sup></td>
     </tr>
     <tr>
       <td>
@@ -79,12 +79,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           display binary data as thumbs for example
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✘ <sup><a href="#wiki-fn_8">[8]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font> <sup><a href="#wiki-fn_8">[8]</a></sup></td>
     </tr>
     <tr>
       <td>
@@ -97,12 +97,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           make cross-domain requests
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
     </tr>
     <tr>
       <td>
@@ -115,12 +115,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           accept files dragged and dropped from the desktop
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
     </tr>
     <tr>
       <td>
@@ -133,12 +133,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           filter files in selection dialog by their extensions
         </em>
       </td>
-      <td width="40">✔ <sup><a href="#wiki-fn_7">[7]</a></sup></td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_7">[7]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_7">[7]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_7">[7]</a></sup></td>
     </tr>
     <tr>
       <td>
@@ -151,12 +151,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           resize image
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40">✘</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
     </tr>
     <tr>
       <td>
@@ -169,12 +169,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           periodically report how many bytes were uploaded
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_2">[2]</a></sup></td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_2">[2]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
     </tr>
     <tr>
       <td>
@@ -187,12 +187,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           provide access to the headers of http response
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
     </tr>
     <tr>
       <td>
@@ -205,12 +205,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           support http response of specific type
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_9">[9]</a></sup></td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_9">[9]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_9">[9]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_9">[9]</a></sup></td>
     </tr>
     <tr>
       <td>
@@ -223,12 +223,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           return http status code of the response
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_10">[10]</a></sup></td>
-      <td width="40">✔ <sup><a href="#wiki-fn_10">[10]</a></sup></td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_10">[10]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_10">[10]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_10">[10]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_10">[10]</a></sup></td>
     </tr>
     <tr>
       <td>
@@ -241,12 +241,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           send custom http header with the request
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
     </tr>
     <tr>
       <td>
@@ -259,12 +259,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           pick up a files from a dialog
         </em>
       </td>
-      <td width="40">✔ <sup><a href="#wiki-fn_3">[3]</a></sup></td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_3">[3]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
     </tr>
     <tr>
       <td>
@@ -277,12 +277,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           select a folder from a dialog
         </em>
       </td>
-      <td width="40">✔ <sup><a href="#wiki-fn_3">[4]</a></sup></td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_3">[4]</a></sup></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
     </tr>
     <tr>
       <td>
@@ -295,12 +295,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           select multiple files at once from a file dialog
         </em>
       </td>
-      <td width="40">✔ <sup><a href="#wiki-fn_4">[5]</a></sup></td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_4">[5]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
     </tr>
     <tr>
       <td>
@@ -313,12 +313,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           send raw binary data (typically a binary string)
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40">✘</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
     </tr>
     <tr>
       <td>
@@ -331,12 +331,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           send browser cookies with http request
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
-      <td width="40">✔</td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
     </tr>
     <tr>
       <td>
@@ -349,12 +349,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           send multipart/form-data
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
     </tr>
     <tr>
       <td>
@@ -367,12 +367,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           slice the file or blob
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40">✘</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
     </tr>
     <tr>
       <td>
@@ -385,12 +385,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           upload file without preloading it to memory
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
     </tr>
     <tr>
       <td>
@@ -403,12 +403,12 @@ The whole necessity of introducing additional operational mode arose from the fa
           programmatically trigger file dialog
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
-      <td width="40">✘</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_6">[6]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_6">[6]</a></sup></td>
     </tr>
     <tr>
       <td>
@@ -421,23 +421,23 @@ The whole necessity of introducing additional operational mode arose from the fa
           upload file of specific size
         </em>
       </td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
-      <td width="40">✔</td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font></td>
     </tr>
       <tr>
       <td>
         <strong>use_http_method</strong></td>
       <td><em>use specific http method</em></td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_11">[11]</a></sup></td>
-      <td width="40">✔ <sup><a href="#wiki-fn_11">[11]</a></sup></td>
-      <td width="40">✔ <sup><a href="#wiki-fn_11">[11]</a></sup></td>
-      <td width="40">✔</td>
-      <td width="40">✔ <sup><a href="#wiki-fn_11">[11]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
+      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
     </tr>
   </tbody>
 </table>
@@ -446,43 +446,33 @@ The whole necessity of introducing additional operational mode arose from the fa
 <a name="wiki-fn_1"></a>
 <sub>1. Not effective on files over 200mb (the whole file should be preloaded in memory first).</sub>
 <br />
-
 <a name="wiki-fn_2"></a>
 <sub>2. Progress is estimated - <em>browser</em> mode in Flash has multiple benefits, and only two real drawbacks, although quite <em>huge</em> ones. The first one is <a href="#wiki-fn_1">[1]</a> and second is inability to report upload progress. So we approximate it.</sub>
 <br />
-
 <a name="wiki-fn_3"></a>
 <sub>3. Seems essential, but not supported in iOS5 or less (upload is simply not possible there).</sub>
 <br />
-
 <a name="wiki-fn_4"></a>
 <sub>4. Only in Chrome 11+. It should be mentioned though that this feature requires separate file picker, since the same control cannot pick up files and folders simultaneously. It has to be one or the other.</sub>
 <br />
-
 <a name="wiki-fn_5"></a>
 <sub>5. In general this feature is available in every modern environment, but sometimes, usually due to unexpected bugs, it has to be disabled. Like in iOS and Safari on Windows.</sub>
 <br />
-
 <a name="wiki-fn_6"></a>
 <sub>6. IE can trigger file dialog programmatically but fails to upload selected file to an iframe, resulting into an <em>Access Denied</em> error.</sub>
 <br />
-
 <a name="wiki-fn_7"></a>
 <sub>7. Reliably files can be filtered only after selection. There are <a href="https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-cannot-select-file-format">multiple problems with the file dialog</a>.</sub>
 <br />
-
 <a name="wiki-fn_8"></a>
 <sub>8. Features are supported or unsupported depending on the environment, but in generally it is usually safer to assume them - unsupported.</sub>
 <br />
-
 <a name="wiki-fn_9"></a>
 <sub>9. Only <em>text</em> and <em>document</em>, and additionally - <em>json</em> (if <em>window.JSON</em> is defined).</sub>
 <br />
-
 <a name="wiki-fn_10"></a>
 <sub>10. Only <em>200</em> and <em>404</em>.</sub>
 <br />
-
 <a name="wiki-fn_11"></a>
 <sub>11. Only <em>GET</em> and <em>POST</em>.</sub>
 <br />
