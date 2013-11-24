@@ -11,30 +11,527 @@ Currently there are two operational modes: _browser_ and _client_. HTML runtimes
 The whole necessity of introducing additional operational mode arose from the fact that features may be or may not be supported, depending on the way you initialize the runtime. In the table
 
 
-| Capability | Description | HTML5 | Flash | Silverlight | HTML4 | 
-| ---------- | ----------- | :-----: | :-----: | :-----------: | :-----: |
-| **access_binary** | _provide access to raw binary data of the file_ | &#x2714; | &#x2714; <sup>[&#91;1&#93;](#fn_1)</sup> | &#x2714; | &#x2718; |
-| **access_image_binary** | _provide access to raw binary data of the image_ | &#x2714; | &#x2714; <sup>[&#91;1&#93;](#fn_1)</sup> | &#x2714; | &#x2718; |
-| **display_media** | _display binary data as thumbs for example_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; <sup>[&#91;2&#93;](#fn_2)</sup> |
-| **do_cors** | _make cross-domain requests_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
-| **drag_and_drop** | _accept files dragged and dropped from the desktop_ | &#x2714; | &#x2718; | &#x2718; | &#x2718; |
-| **filter_by_extension** | _filter files in selection dialog by their extensions_ | &#x2714; <sup>[&#91;3&#93;](#fn_3)</sup> | &#x2714; | &#x2714; | &#x2714; <sup>[&#91;3&#93;](#fn_3)</sup> |
-| **resize_image** | _resize image_ | &#x2714; | &#x2714; <sup>[&#91;1&#93;](#fn_1)</sup> | &#x2714; | &#x2718; |
-| **report_upload_progress** | _periodically report how many bytes were uploaded_ | &#x2714; | &#x2714; <sup>[&#91;6&#93;](#fn_6)</sup> | &#x2714; | &#x2718; |
-| **return_response_headers** | _provide access to the headers of http response_ | &#x2714; | &#x2714; <sup>[&#91;1&#93;](#fn_1)</sup> | &#x2714; <sup>[&#91;1&#93;](#fn_1)</sup> | &#x2718; |
-| **return_response_type** | _support http response of specific type_ | &#x2714; | &#x2714; <sup>[&#91;7&#93;](#fn_7)</sup> | &#x2714; <sup>[&#91;7&#93;](#fn_7)</sup> | &#x2714; |
-| **return_status_code** | _return http status code of the response_ | &#x2714; | &#x2714; <sup>[&#91;4&#93;](#fn_4)</sup> | &#x2714; <sup>[&#91;4&#93;](#fn_4)</sup> | &#x2714; <sup>[&#91;5&#93;](#fn_5)</sup> |
-| **send_custom_headers** | _send custom http header with the request_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; |
-| **select_file** | _pick up a files from a dialog_ | &#x2714; <sup>[&#91;3&#93;](#fn_3)</sup> | &#x2714; | &#x2714; | &#x2714; |
-| **select_folder** | _select a folder from a dialog_ | &#x2714; <sup>[&#91;3&#93;](#fn_3)</sup> | &#x2718; |&#x2718; | &#x2718; |
-| **select_multiple** | _select multiple files at once from a file dialog_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
-| **send_binary_string** | _send raw binary data (typically a binary string)_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
-| **send_browser_cookies** | _send browser cookies with http request_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; |
-| **send_multipart** | _send multipart/form-data_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; |
-| **slice_blob** | _slice the file or blob_ | &#x2714; | &#x2714; | &#x2714; | &#x2718; |
-| **stream_upload** | _upload file without preloading it to memory_ | &#x2714; | &#x2714; | &#x2714; | &#x2714; |
-| **summon_file_dialog** | _programmatically trigger file dialog_ | &#x2714; | &#x2718; | &#x2718; | &#x2714; |
-| **upload_filesize** | _upload file of specific size_ | &#x2714; |  &#x2714; <sup>[&#91;8&#93;](#fn_8)</sup> | &#x2714; | &#x2714; |
+<table>
+  <thead>
+    <tr>
+      <th width="174" rowspan="2">
+        Capability
+      </th>
+      <th width="325" rowspan="2">
+        Description
+      </th>
+      <th width="56"><img src="images/html5.png" width="50" height="50" alt="html5"></th>
+      <th colspan="2"><img src="images/flash.png" width="50" height="50" alt="flash"></th>
+      <th colspan="2"><img src="images/silverlight.png" width="50" height="50" alt="silverlight"></th>
+      <th width="50"><img src="images/html4.png" width="50" height="50" alt="html4"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><sup>browser</sup></td>
+      <td width="39"><sup>browser</sup></td>
+      <td width="26"><sup>client</sup></td>
+      <td width="39"><sup>browser</sup></td>
+      <td width="26"><sup>client</sup></td>
+      <td><sup>browser</sup></td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          access_binary
+        </strong>
+      </td>
+      <td>
+        <em>
+          provide access to raw binary data of the file
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td>✘</td>
+      <td>✔</td>
+      <td>✔</td>
+      <td>✔ <sup><a href="#wiki-fn_8">[8]</a></sup></td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          access_image_binary
+        </strong>
+      </td>
+      <td>
+        <em>
+          provide access to raw binary data of the image
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td>✘</td>
+      <td>✔</td>
+      <td>✔</td>
+      <td>✔ <sup><a href="#wiki-fn_8">[8]</a></sup></td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          display_media
+        </strong>
+      </td>
+      <td>
+        <em>
+          display binary data as thumbs for example
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>✔
+      </td>
+      <td>✔</td>
+      <td>✔</td>
+      <td>✔</td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_8">[8]</a></sup></td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          do_cors
+        </strong>
+      </td>
+      <td>
+        <em>
+          make cross-domain requests
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔
+      </td>
+      <td>✔</td>
+      <td>
+        ✔</td>
+      <td>✔</td>
+      <td>
+        ✘</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          drag_and_drop
+        </strong>
+      </td>
+      <td>
+        <em>
+          accept files dragged and dropped from the desktop
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✘
+      </td>
+      <td>✘</td>
+      <td>
+        ✘</td>
+      <td>✘</td>
+      <td>
+        ✘</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          filter_by_extension
+        </strong>
+      </td>
+      <td>
+        <em>
+          filter files in selection dialog by their extensions
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔
+      </td>
+      <td>✔</td>
+      <td>
+        ✔</td>
+      <td>✔</td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_7">[7]</a></sup></td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          resize_image
+        </strong>
+      </td>
+      <td>
+        <em>
+          resize image
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td>✘</td>
+      <td>
+        ✔</td>
+      <td>✔</td>
+      <td>
+        ✘</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          report_upload_progress
+        </strong>
+      </td>
+      <td>
+        <em>
+          periodically report how many bytes were uploaded
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_2">[2]</a></sup></td>
+      <td>✔</td>
+      <td>
+        ✔</td>
+      <td>✔</td>
+      <td>
+        ✘</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          return_response_headers
+        </strong>
+      </td>
+      <td>
+        <em>
+          provide access to the headers of http response
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>✘</td>
+      <td>✘</td>
+      <td>✘</td>
+      <td>✔</td>
+      <td>
+        ✘</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          return_response_type
+        </strong>
+      </td>
+      <td>
+        <em>
+          support http response of specific type
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔</td>
+      <td>✔ <sup><a href="#wiki-fn_9">[9]</a></sup></td>
+      <td>
+        ✔</td>
+      <td>✔</td>
+      <td>
+        ✔</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          return_status_code
+        </strong>
+      </td>
+      <td>
+        <em>
+          return http status code of the response
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔</td>
+      <td>✔ <sup><a href="#wiki-fn_10">[10]</a></sup></td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_10">[10]</a></sup></td>
+      <td>✔</td>
+      <td>
+        ✔</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          send_custom_headers
+        </strong>
+      </td>
+      <td>
+        <em>
+          send custom http header with the request
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔
+      </td>
+      <td>✘</td>
+      <td>✘</td>
+      <td>✔</td>
+      <td>
+        ✔</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          select_file
+        </strong>
+      </td>
+      <td>
+        <em>
+          pick up a files from a dialog
+        </em>
+      </td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_3">[3]</a></sup></td>
+      <td>
+        ✔
+      </td>
+      <td>✔</td>
+      <td>
+        ✔
+      </td>
+      <td>✔</td>
+      <td>
+        ✔</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          select_folder
+        </strong>
+      </td>
+      <td>
+        <em>
+          select a folder from a dialog
+        </em>
+      </td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_3">[4]</a></sup></td>
+      <td>
+        ✘
+      </td>
+      <td>✘</td>
+      <td>
+        ✘
+      </td>
+      <td>✘</td>
+      <td>
+        ✘</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          select_multiple
+        </strong>
+      </td>
+      <td>
+        <em>
+          select multiple files at once from a file dialog
+        </em>
+      </td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_4">[5]</a></sup></td>
+      <td>
+        ✔
+      </td>
+      <td>✔</td>
+      <td>
+        ✔
+      </td>
+      <td>✔</td>
+      <td>
+        ✘</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          send_binary_string
+        </strong>
+      </td>
+      <td>
+        <em>
+          send raw binary data (typically a binary string)
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td>✘</td>
+      <td>
+        ✔
+      </td>
+      <td>✔</td>
+      <td>
+        ✘</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          send_browser_cookies
+        </strong>
+      </td>
+      <td>
+        <em>
+          send browser cookies with http request
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔
+      </td>
+      <td>✘</td>
+      <td>
+        ✔
+      </td>
+      <td>✘</td>
+      <td>
+        ✔</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          send_multipart
+        </strong>
+      </td>
+      <td>
+        <em>
+          send multipart/form-data
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔
+      </td>
+      <td>✔</td>
+      <td>
+        ✔
+      </td>
+      <td>✔</td>
+      <td>
+        ✔</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          slice_blob
+        </strong>
+      </td>
+      <td>
+        <em>
+          slice the file or blob
+        </em>
+      </td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_7">[7]</a></sup></td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td>✘</td>
+      <td>
+        ✔
+      </td>
+      <td>✔</td>
+      <td>
+        ✘</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          stream_upload
+        </strong>
+      </td>
+      <td>
+        <em>
+          upload file without preloading it to memory
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>✘</td>
+      <td>✔</td>
+      <td>
+        ✔
+      </td>
+      <td>✔</td>
+      <td>
+        ✔</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          summon_file_dialog
+        </strong>
+      </td>
+      <td>
+        <em>
+          programmatically trigger file dialog
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✘
+      </td>
+      <td>✘</td>
+      <td>
+        ✘
+      </td>
+      <td>✘</td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_6">[6]</a></sup></td>
+    </tr>
+    <tr>
+      <td>
+        <strong>
+          upload_filesize
+        </strong>
+      </td>
+      <td>
+        <em>
+          upload file of specific size
+        </em>
+      </td>
+      <td>
+        ✔</td>
+      <td>
+        ✔ <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td>✔</td>
+      <td>
+        ✔
+      </td>
+      <td>✔</td>
+      <td>
+        ✔</td>
+    </tr>
+  </tbody>
+</table>
 
 <a name="fn_1" /><sub>1. Only in _client_ mode.</sub>  
 <a name="fn_2" /><sub>2. Only if browser environment has FileReader and support for Canvas node or dataUrl as a source for Image node.</sub>  
