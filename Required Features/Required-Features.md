@@ -14,10 +14,10 @@ The whole necessity of introducing additional operational mode arose from the fa
   <thead>
     <tr>
       <th width="174" colspan="2"><h2>Supported Features</h2></th>
-      <th width="56">![HTML5](https://raw.github.com/wiki/moxiecode/plupload/Required%20Features/html5.png)</th>
-      <th colspan="2">![Flash](https://raw.github.com/wiki/moxiecode/plupload/Required%20Features/flash.png)</th>
-      <th colspan="2">![Silverlight](https://raw.github.com/wiki/moxiecode/plupload/Required%20Features/silverlight.png)</th>
-      <th width="50">![HTML4](https://raw.github.com/wiki/moxiecode/plupload/Required%20Features/html4.png)</th>
+      <th width="56"><img src="https://raw.github.com/wiki/moxiecode/plupload/Required%20Features/html5.png title="html5" /></th>
+      <th colspan="2"><img src="https://raw.github.com/wiki/moxiecode/plupload/Required%20Features/flash.png title="flash" /></th>
+      <th colspan="2"><img src="https://raw.github.com/wiki/moxiecode/plupload/Required%20Features/silverlight.png title="silverlight" /></th>
+      <th width="50"><img src="https://raw.github.com/wiki/moxiecode/plupload/Required%20Features/html4.png title="html4" /></th>
     </tr>
   </thead>
   <tbody>
