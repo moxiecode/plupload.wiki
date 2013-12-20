@@ -11,6 +11,7 @@ To use the widget you must include _jQuery_. It is not meant to be extended in a
 used as it is.
 
 __Arguments__
+
 * **settings** `Object`  
 For detailed information about each option check documentation.
 * **url** `String`  

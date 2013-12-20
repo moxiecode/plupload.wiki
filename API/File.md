@@ -17,11 +17,12 @@
 
 ## Constructor
 <a name="File-file-method" />
-### [File(file)](/moxiecode/plupload/blob/master/src/plupload.js#L1857 "Defined at: src/plupload.js:1857") 
+### [File(file)](/moxiecode/plupload/blob/master/src/plupload.js#L2028 "Defined at: src/plupload.js:2028") 
 
 Constructs a new file instance.
 
 __Arguments__
+
 * **file** `Object`  
 Object containing file properties
 	* **name** `String`  
@@ -33,47 +34,47 @@ Object containing file properties
 ## Properties
 
 <a name="id-property" />
-### [id](/moxiecode/plupload/blob/master/src/plupload.js#L1874 "Defined at: src/plupload.js:1874") 
+### [id](/moxiecode/plupload/blob/master/src/plupload.js#L2045 "Defined at: src/plupload.js:2045") 
 
 File id this is a globally unique id for the specific file.
 
 <a name="name-property" />
-### [name](/moxiecode/plupload/blob/master/src/plupload.js#L1882 "Defined at: src/plupload.js:1882") 
+### [name](/moxiecode/plupload/blob/master/src/plupload.js#L2053 "Defined at: src/plupload.js:2053") 
 
 File name for example "myfile.gif".
 
 <a name="type-property" />
-### [type](/moxiecode/plupload/blob/master/src/plupload.js#L1890 "Defined at: src/plupload.js:1890") 
+### [type](/moxiecode/plupload/blob/master/src/plupload.js#L2061 "Defined at: src/plupload.js:2061") 
 
 File type, `e.g image/jpeg`
 
 <a name="size-property" />
-### [size](/moxiecode/plupload/blob/master/src/plupload.js#L1898 "Defined at: src/plupload.js:1898") 
+### [size](/moxiecode/plupload/blob/master/src/plupload.js#L2069 "Defined at: src/plupload.js:2069") 
 
 File size in bytes (may change after client-side manupilation).
 
 <a name="origSize-property" />
-### [origSize](/moxiecode/plupload/blob/master/src/plupload.js#L1906 "Defined at: src/plupload.js:1906") 
+### [origSize](/moxiecode/plupload/blob/master/src/plupload.js#L2077 "Defined at: src/plupload.js:2077") 
 
 Original file size in bytes.
 
 <a name="loaded-property" />
-### [loaded](/moxiecode/plupload/blob/master/src/plupload.js#L1914 "Defined at: src/plupload.js:1914") 
+### [loaded](/moxiecode/plupload/blob/master/src/plupload.js#L2085 "Defined at: src/plupload.js:2085") 
 
 Number of bytes uploaded of the files total size.
 
 <a name="percent-property" />
-### [percent](/moxiecode/plupload/blob/master/src/plupload.js#L1922 "Defined at: src/plupload.js:1922") 
+### [percent](/moxiecode/plupload/blob/master/src/plupload.js#L2093 "Defined at: src/plupload.js:2093") 
 
 Number of percentage uploaded of the file.
 
 <a name="status-property" />
-### [status](/moxiecode/plupload/blob/master/src/plupload.js#L1930 "Defined at: src/plupload.js:1930") 
+### [status](/moxiecode/plupload/blob/master/src/plupload.js#L2101 "Defined at: src/plupload.js:2101") 
 
 Status constant matching the plupload states QUEUED, UPLOADING, FAILED, DONE.
 
 <a name="lastModifiedDate-property" />
-### [lastModifiedDate](/moxiecode/plupload/blob/master/src/plupload.js#L1939 "Defined at: src/plupload.js:1939") 
+### [lastModifiedDate](/moxiecode/plupload/blob/master/src/plupload.js#L2110 "Defined at: src/plupload.js:2110") 
 
 Date of last modification.
 
@@ -82,17 +83,17 @@ Date of last modification.
 ## Methods
 
 <a name="getNative--method" />
-### [getNative()](/moxiecode/plupload/blob/master/src/plupload.js#L1947 "Defined at: src/plupload.js:1947") 
+### [getNative()](/moxiecode/plupload/blob/master/src/plupload.js#L2118 "Defined at: src/plupload.js:2118") 
 
 Returns native window.File object, when it's available.
 
 <a name="getSource--method" />
-### [getSource()](/moxiecode/plupload/blob/master/src/plupload.js#L1958 "Defined at: src/plupload.js:1958") 
+### [getSource()](/moxiecode/plupload/blob/master/src/plupload.js#L2129 "Defined at: src/plupload.js:2129") 
 
 Returns mOxie.File - unified wrapper object that can be used across runtimes.
 
 <a name="destroy--method" />
-### [destroy()](/moxiecode/plupload/blob/master/src/plupload.js#L1971 "Defined at: src/plupload.js:1971") 
+### [destroy()](/moxiecode/plupload/blob/master/src/plupload.js#L2142 "Defined at: src/plupload.js:2142") 
 
 Destroys plupload.File object.
 

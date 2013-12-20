@@ -39,6 +39,7 @@ But! You still can intervenue, to some extent, in case you need to. Although, du
 _jQuery UI_ widget factory, there are some specifics. See examples below for more details.
 
 __Arguments__
+
 * **settings** `Object`  
 For detailed information about each option check documentation.
 	* **url** `String`  
@@ -191,6 +192,7 @@ Disable browse button.
 Retrieve file by it's unique id.
 
 __Arguments__
+
 * **id** `String`  
 Unique id of the file
 
@@ -205,6 +207,7 @@ Return array of files currently in the queue.
 Remove the file from the queue.
 
 __Arguments__
+
 * **file** `plupload.File|String`  
 File to remove, might be specified directly or by it's unique id
 
@@ -232,6 +235,7 @@ and disfunctional.
 Display a message in notification area.
 
 __Arguments__
+
 * **type** `Enum`  
 Type of the message, either `error` or `info`
 * **message** `String`  

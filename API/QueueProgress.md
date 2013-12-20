@@ -13,7 +13,7 @@
 
 ## Constructor
 <a name="QueueProgress--method" />
-### [QueueProgress()](/moxiecode/plupload/blob/master/src/plupload.js#L1992 "Defined at: src/plupload.js:1992") 
+### [QueueProgress()](/moxiecode/plupload/blob/master/src/plupload.js#L2163 "Defined at: src/plupload.js:2163") 
 
 Constructs a queue progress.
 
@@ -21,37 +21,37 @@ Constructs a queue progress.
 ## Properties
 
 <a name="size-property" />
-### [size](/moxiecode/plupload/blob/master/src/plupload.js#L2001 "Defined at: src/plupload.js:2001") 
+### [size](/moxiecode/plupload/blob/master/src/plupload.js#L2172 "Defined at: src/plupload.js:2172") 
 
 Total queue file size.
 
 <a name="loaded-property" />
-### [loaded](/moxiecode/plupload/blob/master/src/plupload.js#L2009 "Defined at: src/plupload.js:2009") 
+### [loaded](/moxiecode/plupload/blob/master/src/plupload.js#L2180 "Defined at: src/plupload.js:2180") 
 
 Total bytes uploaded.
 
 <a name="uploaded-property" />
-### [uploaded](/moxiecode/plupload/blob/master/src/plupload.js#L2017 "Defined at: src/plupload.js:2017") 
+### [uploaded](/moxiecode/plupload/blob/master/src/plupload.js#L2188 "Defined at: src/plupload.js:2188") 
 
 Number of files uploaded.
 
 <a name="failed-property" />
-### [failed](/moxiecode/plupload/blob/master/src/plupload.js#L2025 "Defined at: src/plupload.js:2025") 
+### [failed](/moxiecode/plupload/blob/master/src/plupload.js#L2196 "Defined at: src/plupload.js:2196") 
 
 Number of files failed to upload.
 
 <a name="queued-property" />
-### [queued](/moxiecode/plupload/blob/master/src/plupload.js#L2033 "Defined at: src/plupload.js:2033") 
+### [queued](/moxiecode/plupload/blob/master/src/plupload.js#L2204 "Defined at: src/plupload.js:2204") 
 
 Number of files yet to be uploaded.
 
 <a name="percent-property" />
-### [percent](/moxiecode/plupload/blob/master/src/plupload.js#L2041 "Defined at: src/plupload.js:2041") 
+### [percent](/moxiecode/plupload/blob/master/src/plupload.js#L2212 "Defined at: src/plupload.js:2212") 
 
 Total percent of the uploaded bytes.
 
 <a name="bytesPerSec-property" />
-### [bytesPerSec](/moxiecode/plupload/blob/master/src/plupload.js#L2049 "Defined at: src/plupload.js:2049") 
+### [bytesPerSec](/moxiecode/plupload/blob/master/src/plupload.js#L2220 "Defined at: src/plupload.js:2220") 
 
 Bytes uploaded per second.
 
@@ -60,7 +60,7 @@ Bytes uploaded per second.
 ## Methods
 
 <a name="reset--method" />
-### [reset()](/moxiecode/plupload/blob/master/src/plupload.js#L2057 "Defined at: src/plupload.js:2057") 
+### [reset()](/moxiecode/plupload/blob/master/src/plupload.js#L2228 "Defined at: src/plupload.js:2228") 
 
 Resets the progress to it's initial values.
 
