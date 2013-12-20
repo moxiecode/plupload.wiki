@@ -93,7 +93,7 @@ filters: {
 Unfortunately browsers do not always interpret this option consistently (especially in `html5` runtime). For example, no matter what, Firefox will still allow to select any file type by default and optionally provide a file filters at the bottom of the selection dialog. In addition to this there are differences in the interpretation of the _accept_ attribute of `input[type="file"]` itself, for more information check: ["Although I specify file extension in filters, I still cannot pick it up in file dialog or drag and drop, why?"](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-cannot-select-file-format) entry from our [FAQ](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions).
 
 <a name="filters.max_file_size" />
-### filters.max_file_size
+### filters.max\_file\_size
 
 _Default:_ `0 (unlimited)`
 
@@ -276,7 +276,7 @@ Comma separated list of upload runtimes to try. In most cases you do not even ne
 You only need to provide this option if you want to change the order in which runtimes will be tried, or want to exclude some of them at all.
 
 <a name="file_data_name" />
-### file_data_name
+### file\_data\_name
 
 _Default `"file"`_
 
@@ -292,14 +292,14 @@ DOM element that will be used as a container for the Plupload html structures. B
 Sometimes you might want to hide the `browse_button` after files are selected and some users tend to hide the parent container, which effectively hides the Plupload structures as well. For `flash` and `silverlight` runtimes this is equal to disabling, since due to security concerns those runtimes cannot not operate when they are not visible. In such cases better use [disableBrowse()](https://github.com/moxiecode/plupload/wiki/Uploader#wiki-disableBrowse-disable-method) instead.
 
 <a name="flash_swf_url" />
-### flash_swf_url
+### flash\_swf\_url
 
 _Default: `"js/Moxie.swf"`_
 
 The url of the Flash component, required by the `flash` runtime. It will fail, if the component is not found or cannot be loaded within a sane amount of time and Plupload will try the next runtime [in the list](#runtimes). You do not need to set this option manually if you are using default file structure.
 
 <a name="silverlight_xap_url" />
-### silverlight_xap_url
+### silverlight\_xap\_url
 
 _Default: `"js/Moxie.xap"`_
 
