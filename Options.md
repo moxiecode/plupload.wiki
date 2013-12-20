@@ -5,7 +5,7 @@
 * [Filters](#filters)
   * [filters](#filters) `{}`
      * [mime_types](#filters.mime_types) `[]`
-     * [max_file_size](#filters.max_file_size) `0 (unlimited)`
+     * [max\_file\_size](#filters.max_file_size) `0 (unlimited)`
      * [prevent_duplicates](#filters.prevent_duplicates) `false`
 * [Control the Request](#control-the-request)
   * [headers](#headers) `undefined`
@@ -29,10 +29,10 @@
   * [unique_names](#unique_names) `false`
 * [Optional](#optional)
   * [runtimes](#runtimes) `"html5,flash,silverlight,html4"`
-  * [file_data_name](#file_data_name) `"file"`
+  * [file\_data\_name](#file_data_name) `"file"`
   * [container](#container) _Defaults to a parent node of [browse_button](#browse_button)_
-  * [flash_swf_url](#flash_swf_url) `"js/Moxie.swf"`
-  * [silverlight_xap_url](#silverlight_xap_url) `js/Moxie.xap`
+  * [flash\_swf\_url](#flash_swf_url) `"js/Moxie.swf"`
+  * [silverlight\_xap\_url](#silverlight_xap_url) `js/Moxie.xap`
 
 <a name="required-options" />
 ## Required Options
