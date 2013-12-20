@@ -1,8 +1,8 @@
 ### Table of Contents
 * [Introduction](#intro)
 * [plupload.addFileFilter()](#add_file_filter)
-* [Example: min_file_size](#min_file_size) - _filter out files that are smaller than the specified size_
-* [Example: max_img_resolution](#max_img_resolution) - _filter out images that exceed the specified resolution_
+* [Example: min\_file\_size](#min_file_size) - _filter out files that are smaller than the specified size_
+* [Example: max\_img\_resolution](#max_img_resolution) - _filter out images that exceed the specified resolution_
 
 <a name="intro" />
 ### Introduction
@@ -76,7 +76,7 @@ Once you define the filter, every consequent Plupload instance on the page will 
 Obviously if you want your filter to have any effect you should define it _before_ you create an instance of Plupload uploader.
 
 <a name="min_file_size" />
-### Example: min_file_size
+### Example: min\_file\_size
 
 For example let's create a filter that will not allow files to the queue if they are smaller than a specific size. We name it - `min_file_size`:
 
@@ -108,7 +108,7 @@ filters: {
 From now on every file that is smaller than `100kb` will be filtered out.
 
 <a name="max_img_resolution" />
-### Example: max_img_resolution
+### Example: max\_img\_resolution
 
 As we've mentioned above, filters are asynchronous, but from [the example above](#min_file_size) it is not even clear why this might come in handy. So let's try something more _complicated_. Let's filter out the images depending on whether they exceed the specified resolution:
 
