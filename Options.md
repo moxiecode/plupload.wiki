@@ -16,11 +16,11 @@
   * [chunk_size](#chunk_size) `0 (disabled)`
 * [Client-Side Image Resize](#client-side-resize) _Disabled by default_
   * [resize](#resize)
-      * [width](#resize.width) _Defaults to original width of the image_
-      * [height](#resize.height) _Defaults to original height of the image_
-      * [quality](#resize.quality) `90`
-      * [crop](#resize.crop) `false`
-      * [preserve_headers](#resize.preserve_headers) `true`
+     * [width](#resize.width) _Defaults to original width of the image_
+     * [height](#resize.height) _Defaults to original height of the image_
+     * [quality](#resize.quality) `90`
+     * [crop](#resize.crop) `false`
+     * [preserve_headers](#resize.preserve_headers) `true`
 * [Drag&Drop Files from the Desktop](#drag-and-drop-files) _Disabled by default_
   * [drop_element](#drop_element) `undefined`
 * [Useful Options](#useful-options)
