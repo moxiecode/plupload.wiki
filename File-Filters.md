@@ -10,6 +10,7 @@
 Plupload comes with a number of built-in filters that provide a way to restrict selection of files to only those that meet specific requirements. 
 
 These are: 
+
 * [mime_types](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.mime_types) - a way to constrain file dialog to only specific file types, 
 * [max\_file\_size](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.max_file_size) - do not let files of size larger than the maximum to the queue, and 
 * [prevent_duplicates](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.prevent_duplicates) - ignore files of the same name and size.
@@ -61,6 +62,7 @@ filters: {
 ```
 
 As you see a logic is pretty simple there - the callback for the filter receives three arguments: 
+
 * `maxSize` - _the value from the config (in the case above - `200mb`)_ 
 * `file` - _the file object that is being filtered_
 * `cb` - _the callback which the filter must invoke once it comes up with the check result_
