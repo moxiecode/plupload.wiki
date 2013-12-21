@@ -18,11 +18,11 @@ We will build up on a code from [Getting Started](https://github.com/moxiecode/p
 
 ```javascript
 var uploader = new plupload.Uploader({
-        // this can be an id of a DOM element or the DOM element itself
-	browse_button: 'browse', 
-	url: 'upload.php',
-	chunk_size: '200kb',
-	max_retries: 3
+    // this can be an id of a DOM element or the DOM element itself
+    browse_button: 'browse', 
+    url: 'upload.php',
+    chunk_size: '200kb',
+    max_retries: 3
 });
 ```
 
