@@ -18,8 +18,7 @@ We will build up on a code from [Getting Started](https://github.com/moxiecode/p
 
 ```javascript
 var uploader = new plupload.Uploader({
-    // this can be an id of a DOM element or the DOM element itself
-    browse_button: 'browse', 
+    browse_button: 'browse', // this can be an id of a DOM element or the DOM element itself
     url: 'upload.php',
     chunk_size: '200kb',
     max_retries: 3
@@ -42,6 +41,7 @@ uploader.bind('ChunkUploaded', function(up, file, info) {
 ```
 
 `info` contains the following properties: 
+
 * `offset` - chunk offset in bytes from the beginning of the file
 * `total` - full file size
 * `status` - HTTP status code (e.g. 200)
@@ -52,6 +52,7 @@ uploader.bind('ChunkUploaded', function(up, file, info) {
 ### Server-side handling
 
 Each chunk is sent either as _multipart/form-data_ (default) or as _binary stream_, depending on the value of [multipart](#multipart) option. Additionally three arguments are sent with each chunk of data: 
+
 * `chunks` - _the total number of chunks in the file_
 * `chunk` - _the ordinal number of the current chunk in the set (starts with zero)_
 * `name` - _the name of file (usually used to associate the chunk with the actual file)_
