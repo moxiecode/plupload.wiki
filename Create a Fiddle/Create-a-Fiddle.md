@@ -7,7 +7,7 @@ Having a working and publicly available code sample might be immensely helpful i
 <a name="shortcut" />
 ### Shortcut
 
-Open one of [our demos](https://github.com/jayarjo/plupload-demos/blob/master/README.md) and modify completely to your needs. You can also save the result under it's own unique url, by clicking the _Save_ button in the menu above.
+Open one of [our demos](https://github.com/jayarjo/plupload-demos/blob/master/README.md) and modify completely to your needs. You can also save the result under its own unique url, by clicking the _Save_ button in the menu above.
 
 ![Save button](https://raw.github.com/wiki/moxiecode/plupload/Create%20a%20Fiddle/03-save-button.png)
 
