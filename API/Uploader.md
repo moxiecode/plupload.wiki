@@ -253,7 +253,7 @@ __Arguments__
 <a name="trigger-nameMultiple-method" />
 ### [trigger(name, Multiple)](/moxiecode/plupload/blob/master/src/plupload.js#L1963 "Defined at: src/plupload.js:1963") 
 
-Dispatches the specified event name and it's arguments to all listeners.
+Dispatches the specified event name and its arguments to all listeners.
 
 __Arguments__
 
