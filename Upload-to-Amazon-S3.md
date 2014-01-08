@@ -25,7 +25,7 @@ So now it's possible.
 <a name="preface" />
 ## Preface
 
-Do not expect it to just work. It is definitely achievable, but still requires some effort (not that much though). Each runtime has it's own specifics and requirements. Flash and Silverlight are similar in some sense and in general can share exactly the same configuration, both server- and client-side. But again - there's an option.
+Do not expect it to just work. It is definitely achievable, but still requires some effort (not that much though). Each runtime has its own specifics and requirements. Flash and Silverlight are similar in some sense and in general can share exactly the same configuration, both server- and client-side. But again - there's an option.
 
 <a name="prepare-server-side" />
 ## Prepare server-side (S3)
@@ -77,7 +77,7 @@ Finally, **do not forget** to make `crossdomain.xml` public - files do not autom
 <a name="for-silverlight-runtime" />
 ### ... for Silverlight runtime
 
-In fact you can stop here and do nothing else for Silverlight. Although Silverlight uses it's own _Security Policy File_ - `clientaccesspolicy.xml`, with slightly different format, for **the most generic case** (when all domains are allowed) it can fallback to `crossdomain.xml`. So it will basically make a request for `clientaccesspolicy.xml` and if it's not there it will request `crossdomain.xml` and try to use it.
+In fact you can stop here and do nothing else for Silverlight. Although Silverlight uses its own _Security Policy File_ - `clientaccesspolicy.xml`, with slightly different format, for **the most generic case** (when all domains are allowed) it can fallback to `crossdomain.xml`. So it will basically make a request for `clientaccesspolicy.xml` and if it's not there it will request `crossdomain.xml` and try to use it.
 
 But if you do not like that single `404 Not Found` in your network log, or you would like to allow only specific domains, rather than giving access to everyone, than you have to provide an actual `clientaccesspolicy.xml` file. Here is how typical policy file looks like:
 
