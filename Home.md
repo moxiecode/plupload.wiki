@@ -3,7 +3,7 @@
 
 Plupload started in a time when uploading a file in a responsive and customizable manner was a real pain. 
 Internally, browsers only had the `input[type="file"]` element. It was ugly and clunky at the same time. 
-One couldn't even change it's visuals, without hiding it and coding another one on top of it from scratch. 
+One couldn't even change its visuals, without hiding it and coding another one on top of it from scratch. 
 And then there was no progress indication for the upload process... Sounds pretty crazy today.
 
 It was very logical for developers to look for alternatives and writing their own implementations, using 
