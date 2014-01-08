@@ -189,7 +189,7 @@ Disable browse button.
 <a name="getFile-id-method" />
 ### [getFile(id)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L656 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:656") 
 
-Retrieve file by it's unique id.
+Retrieve file by its unique id.
 
 __Arguments__
 
@@ -209,7 +209,7 @@ Remove the file from the queue.
 __Arguments__
 
 * **file** `plupload.File|String`  
-File to remove, might be specified directly or by it's unique id
+File to remove, might be specified directly or by its unique id
 
 <a name="clearQueue--method" />
 ### [clearQueue()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L699 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:699") 
