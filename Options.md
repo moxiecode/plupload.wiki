@@ -42,7 +42,7 @@ Plupload has only two required options: [browse_button](#browse_button) and [url
 ### browse_button
 _Required_  
 
-Almost any DOM element can be turned into a file dialog trigger, but usually it is either a button, actual file input or an image. Value for the option can be either a DOM element itself or it's _id_.
+Almost any DOM element can be turned into a file dialog trigger, but usually it is either a button, actual file input or an image. Value for the option can be either a DOM element itself or its _id_.
 
 <a name="url" />
 ### url 
@@ -246,7 +246,7 @@ The DOM element to be used as the dropzone for the files, or folders (Chrome 21+
 ### multi_selection 
 _Default_: `true`
 
-This option allows you to select multiple files from the browse dialog. It is enabled by default, but not possible in some environments and runtimes. For example iOS7 (being an ugly update in general) brought the buggiest Safari since like version 1.0, where selection of the multiple files doesn't trigger the onchange event at all (let us know if it is fixed by the time you are reading this). So we had to forcefully disable it there ([#905](https://github.com/moxiecode/plupload/issues/)). Also `html4` runtime by it's very nature is not compatible with `multi_selection` option being set to _true_, so it's disabled there as well.
+This option allows you to select multiple files from the browse dialog. It is enabled by default, but not possible in some environments and runtimes. For example iOS7 (being an ugly update in general) brought the buggiest Safari since like version 1.0, where selection of the multiple files doesn't trigger the onchange event at all (let us know if it is fixed by the time you are reading this). So we had to forcefully disable it there ([#905](https://github.com/moxiecode/plupload/issues/)). Also `html4` runtime by its very nature is not compatible with `multi_selection` option being set to _true_, so it's disabled there as well.
 
 <a name="required_features" />
 ### required_features
