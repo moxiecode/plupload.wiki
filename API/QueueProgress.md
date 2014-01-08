@@ -62,6 +62,6 @@ Bytes uploaded per second.
 <a name="reset--method" />
 ### [reset()](/moxiecode/plupload/blob/master/src/plupload.js#L2228 "Defined at: src/plupload.js:2228") 
 
-Resets the progress to it's initial values.
+Resets the progress to its initial values.
 
 
