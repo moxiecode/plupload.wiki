@@ -36,7 +36,7 @@ Plupload version will be replaced on build.
 <a name="STOPPED-property" />
 ### [STOPPED](/moxiecode/plupload/blob/master/src/plupload.js#L91 "Defined at: src/plupload.js:91") `static`
 
-Inital state of the queue and also the state ones it's finished all it's uploads.
+Inital state of the queue and also the state ones it's finished all its uploads.
 
 <a name="STARTED-property" />
 ### [STARTED](/moxiecode/plupload/blob/master/src/plupload.js#L100 "Defined at: src/plupload.js:100") `static`
