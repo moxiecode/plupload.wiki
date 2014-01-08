@@ -23,7 +23,7 @@ Plupload 2 runs on top of mOxie.
 <a name="why-different-prefixes" />
 ### Sometimes I see components prefixed with moxie, or mOxie, or even simply - o, what is this?
 
-Plupload is based on [mOxie](#what-is-moxie), so it uses it's components where possible. _mOxie_ keeps complete hierarchy of all public classes and methods under single global namespace - `moxie`. It can be accessed as `window.moxie` as well. For example to instantiate _FileInput_ component using `moxie` namespace, one would have to reference it like this: `moxie.file.FileInput`. 
+Plupload is based on [mOxie](#what-is-moxie), so it uses its components where possible. _mOxie_ keeps complete hierarchy of all public classes and methods under single global namespace - `moxie`. It can be accessed as `window.moxie` as well. For example to instantiate _FileInput_ component using `moxie` namespace, one would have to reference it like this: `moxie.file.FileInput`. 
 
 Such approach is illustrative and convenient, but historically it was not always organized like that. So for backward compatibility we keep lightweight alias to all popular classes and methods under another global namespace - `o`. Here how you instantiate _FileInput_ with `o` namespace: `var fileInput = new o.FileInput(...)`. Much simpler and cleaner. 
 
