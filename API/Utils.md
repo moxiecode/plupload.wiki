@@ -96,7 +96,7 @@ Object with length field.
 <a name="inArray-needlearray-method" />
 ### [inArray(needle, array)](/moxiecode/plupload/blob/master/src/plupload.js#L379 "Defined at: src/plupload.js:379") `static`
 
-Find an element in array and return it's index if present, otherwise return -1.
+Find an element in array and return its index if present, otherwise return -1.
 
 __Arguments__
 
