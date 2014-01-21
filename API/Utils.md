@@ -29,7 +29,7 @@
 ## Methods
 
 <a name="get-id-method" />
-### [get(id)](/moxiecode/plupload/blob/master/src/plupload.js#L295 "Defined at: src/plupload.js:295") 
+### [get(id)](/moxiecode/plupload/blob/master/src/plupload.js#L294 "Defined at: src/plupload.js:294") 
 
 Get array of DOM Elements by their ids.
 
@@ -39,7 +39,7 @@ __Arguments__
 Identifier of the DOM Element
 
 <a name="each-objcallback-method" />
-### [each(obj, callback)](/moxiecode/plupload/blob/master/src/plupload.js#L321 "Defined at: src/plupload.js:321") `static`
+### [each(obj, callback)](/moxiecode/plupload/blob/master/src/plupload.js#L320 "Defined at: src/plupload.js:320") `static`
 
 Executes the callback function for each item in array/object. If you return false in the
 callback it will break the loop.
@@ -52,7 +52,7 @@ Object to iterate.
 Callback function to execute for each item.
 
 <a name="getPos-noderoot-method" />
-### [getPos(node, root)](/moxiecode/plupload/blob/master/src/plupload.js#L332 "Defined at: src/plupload.js:332") `static`
+### [getPos(node, root)](/moxiecode/plupload/blob/master/src/plupload.js#L331 "Defined at: src/plupload.js:331") `static`
 
 Returns the absolute x, y position of an Element. The position will be returned in a object with x, y fields.
 
@@ -64,7 +64,7 @@ HTML element or element id to get x, y position from.
 Optional root element to stop calculations at.
 
 <a name="getSize-node-method" />
-### [getSize(node)](/moxiecode/plupload/blob/master/src/plupload.js#L343 "Defined at: src/plupload.js:343") `static`
+### [getSize(node)](/moxiecode/plupload/blob/master/src/plupload.js#L342 "Defined at: src/plupload.js:342") `static`
 
 Returns the size of the specified node in pixels.
 
@@ -74,7 +74,7 @@ __Arguments__
 Node to get the size of.
 
 <a name="xmlEncode-s-method" />
-### [xmlEncode(s)](/moxiecode/plupload/blob/master/src/plupload.js#L353 "Defined at: src/plupload.js:353") `static`
+### [xmlEncode(s)](/moxiecode/plupload/blob/master/src/plupload.js#L352 "Defined at: src/plupload.js:352") `static`
 
 Encodes the specified string.
 
@@ -84,7 +84,7 @@ __Arguments__
 String to encode.
 
 <a name="toArray-obj-method" />
-### [toArray(obj)](/moxiecode/plupload/blob/master/src/plupload.js#L369 "Defined at: src/plupload.js:369") `static`
+### [toArray(obj)](/moxiecode/plupload/blob/master/src/plupload.js#L368 "Defined at: src/plupload.js:368") `static`
 
 Forces anything into an array.
 
@@ -94,9 +94,9 @@ __Arguments__
 Object with length field.
 
 <a name="inArray-needlearray-method" />
-### [inArray(needle, array)](/moxiecode/plupload/blob/master/src/plupload.js#L379 "Defined at: src/plupload.js:379") `static`
+### [inArray(needle, array)](/moxiecode/plupload/blob/master/src/plupload.js#L378 "Defined at: src/plupload.js:378") `static`
 
-Find an element in array and return its index if present, otherwise return -1.
+Find an element in array and return it's index if present, otherwise return -1.
 
 __Arguments__
 
@@ -106,7 +106,7 @@ Element to find
 
 
 <a name="addI18n-pack-method" />
-### [addI18n(pack)](/moxiecode/plupload/blob/master/src/plupload.js#L390 "Defined at: src/plupload.js:390") `static`
+### [addI18n(pack)](/moxiecode/plupload/blob/master/src/plupload.js#L389 "Defined at: src/plupload.js:389") `static`
 
 Extends the language pack object with new items.
 
@@ -116,7 +116,7 @@ __Arguments__
 Language pack items to add.
 
 <a name="translate-str-method" />
-### [translate(str)](/moxiecode/plupload/blob/master/src/plupload.js#L400 "Defined at: src/plupload.js:400") `static`
+### [translate(str)](/moxiecode/plupload/blob/master/src/plupload.js#L399 "Defined at: src/plupload.js:399") `static`
 
 Translates the specified string by checking for the english string in the language pack lookup.
 
@@ -126,7 +126,7 @@ __Arguments__
 String to look for.
 
 <a name="isEmptyObj-obj-method" />
-### [isEmptyObj(obj)](/moxiecode/plupload/blob/master/src/plupload.js#L410 "Defined at: src/plupload.js:410") `static`
+### [isEmptyObj(obj)](/moxiecode/plupload/blob/master/src/plupload.js#L409 "Defined at: src/plupload.js:409") `static`
 
 Checks if object is empty.
 
@@ -136,7 +136,7 @@ __Arguments__
 Object to check.
 
 <a name="hasClass-objname-method" />
-### [hasClass(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L420 "Defined at: src/plupload.js:420") `static`
+### [hasClass(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L419 "Defined at: src/plupload.js:419") `static`
 
 Checks if specified DOM element has specified class.
 
@@ -148,7 +148,7 @@ DOM element like object to add handler to.
 Class name
 
 <a name="addClass-objname-method" />
-### [addClass(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L430 "Defined at: src/plupload.js:430") `static`
+### [addClass(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L429 "Defined at: src/plupload.js:429") `static`
 
 Adds specified className to specified DOM element.
 
@@ -160,7 +160,7 @@ DOM element like object to add handler to.
 Class name
 
 <a name="removeClass-objname-method" />
-### [removeClass(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L440 "Defined at: src/plupload.js:440") `static`
+### [removeClass(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L439 "Defined at: src/plupload.js:439") `static`
 
 Removes specified className from specified DOM element.
 
@@ -172,7 +172,7 @@ DOM element like object to add handler to.
 Class name
 
 <a name="getStyle-objname-method" />
-### [getStyle(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L450 "Defined at: src/plupload.js:450") `static`
+### [getStyle(obj, name)](/moxiecode/plupload/blob/master/src/plupload.js#L449 "Defined at: src/plupload.js:449") `static`
 
 Returns a given computed style of a DOM element.
 
@@ -184,7 +184,7 @@ DOM element like object.
 Style you want to get from the DOM element
 
 <a name="addEvent-objnamecallbackoptional-method" />
-### [addEvent(obj, name, callback, (optional))](/moxiecode/plupload/blob/master/src/plupload.js#L460 "Defined at: src/plupload.js:460") `static`
+### [addEvent(obj, name, callback, (optional))](/moxiecode/plupload/blob/master/src/plupload.js#L459 "Defined at: src/plupload.js:459") `static`
 
 Adds an event handler to the specified object and store reference to the handler
 in objects internal Plupload registry (@see removeEvent).
@@ -201,7 +201,7 @@ Function to call when event occurs.
 key that might be used to add specifity to the event record.
 
 <a name="removeEvent-objnameoptional-method" />
-### [removeEvent(obj, name, (optional))](/moxiecode/plupload/blob/master/src/plupload.js#L473 "Defined at: src/plupload.js:473") `static`
+### [removeEvent(obj, name, (optional))](/moxiecode/plupload/blob/master/src/plupload.js#L472 "Defined at: src/plupload.js:472") `static`
 
 Remove event handler from the specified object. If third argument (callback)
 is not specified remove all events with the specified name.
@@ -216,7 +216,7 @@ Name of event listener to remove.
 might be a callback or unique key to match.
 
 <a name="removeAllEvents-objoptional-method" />
-### [removeAllEvents(obj, (optional))](/moxiecode/plupload/blob/master/src/plupload.js#L485 "Defined at: src/plupload.js:485") `static`
+### [removeAllEvents(obj, (optional))](/moxiecode/plupload/blob/master/src/plupload.js#L484 "Defined at: src/plupload.js:484") `static`
 
 Remove all kind of events from the specified object
 
@@ -228,7 +228,7 @@ DOM element to remove event listeners from.
 unique key to match, when removing events.
 
 <a name="cleanName-s-method" />
-### [cleanName(s)](/moxiecode/plupload/blob/master/src/plupload.js#L495 "Defined at: src/plupload.js:495") `static`
+### [cleanName(s)](/moxiecode/plupload/blob/master/src/plupload.js#L494 "Defined at: src/plupload.js:494") `static`
 
 Cleans the specified name from national characters (diacritics). The result will be a name with only a-z, 0-9 and _.
 
@@ -238,7 +238,7 @@ __Arguments__
 String to clean up.
 
 <a name="buildUrl-urlitems-method" />
-### [buildUrl(url, items)](/moxiecode/plupload/blob/master/src/plupload.js#L530 "Defined at: src/plupload.js:530") `static`
+### [buildUrl(url, items)](/moxiecode/plupload/blob/master/src/plupload.js#L529 "Defined at: src/plupload.js:529") `static`
 
 Builds a full url out of a base URL and an object with items to append as query string items.
 
@@ -250,7 +250,7 @@ Base URL to append query string items to.
 Name/value object to serialize as a querystring.
 
 <a name="formatSize-size-method" />
-### [formatSize(size)](/moxiecode/plupload/blob/master/src/plupload.js#L553 "Defined at: src/plupload.js:553") `static`
+### [formatSize(size)](/moxiecode/plupload/blob/master/src/plupload.js#L552 "Defined at: src/plupload.js:552") `static`
 
 Formats the specified number as a size string for example 1024 becomes 1 KB.
 
@@ -260,7 +260,7 @@ __Arguments__
 Size to format as string.
 
 <a name="parseSize-size-method" />
-### [parseSize(size)](/moxiecode/plupload/blob/master/src/plupload.js#L590 "Defined at: src/plupload.js:590") `static`
+### [parseSize(size)](/moxiecode/plupload/blob/master/src/plupload.js#L596 "Defined at: src/plupload.js:596") `static`
 
 Parses the specified size string into a byte value. For example 10kb becomes 10240.
 
@@ -270,7 +270,7 @@ __Arguments__
 String to parse or number to just pass through.
 
 <a name="predictRuntime-configruntimes-method" />
-### [predictRuntime(config, [runtimes])](/moxiecode/plupload/blob/master/src/plupload.js#L601 "Defined at: src/plupload.js:601") `static`
+### [predictRuntime(config, [runtimes])](/moxiecode/plupload/blob/master/src/plupload.js#L607 "Defined at: src/plupload.js:607") `static`
 
 A way to predict what runtime will be choosen in the current environment with the
 specified settings.
@@ -283,7 +283,7 @@ Plupload settings to check
 Comma-separated list of runtimes to check against
 
 <a name="addFileFilter-namecb-method" />
-### [addFileFilter(name, cb)](/moxiecode/plupload/blob/master/src/plupload.js#L620 "Defined at: src/plupload.js:620") `static`
+### [addFileFilter(name, cb)](/moxiecode/plupload/blob/master/src/plupload.js#L626 "Defined at: src/plupload.js:626") `static`
 
 Registers a filter that will be executed for each file added to the queue.
 If callback returns false, file will not be added.
