@@ -13,7 +13,7 @@ The whole necessity of introducing additional operational mode arose from the fa
 <table>
   <thead>
     <tr>
-      <th colspan="2"><h3>Supported Features</h3></th>
+      <th><h3>Supported Features</h3></th>
       <th width="40"><img src="https://raw.github.com/wiki/moxiecode/plupload/Required%20Features/html5.png" title="html5" /></th>
       <th colspan="2"><img src="https://raw.github.com/wiki/moxiecode/plupload/Required%20Features/flash.png" title="flash" /></th>
       <th colspan="2"><img src="https://raw.github.com/wiki/moxiecode/plupload/Required%20Features/silverlight.png" title="silverlight" /></th>
@@ -23,8 +23,7 @@ The whole necessity of introducing additional operational mode arose from the fa
   <tbody>
     
     <tr>
-      <th width="174">Capability</th>
-      <th width="331">Description</th>
+      <th>Capability</th>
       <td width="40"><sup>browser</sup></td>
       <td width="40"><sup>browser</sup></td>
       <td width="40"><sup>client</sup></td>
@@ -36,412 +35,357 @@ The whole necessity of introducing additional operational mode arose from the fa
       <td>
         <strong>
           access_binary
-        </strong>
-      </td>
-      <td>
+        </strong> <br />
         <em>
-          provide access to raw binary data of the file
-        </em>
+        provide access to raw binary data of the file </em>
       </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font> <sup><a href="#wiki-fn_8">[8]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span> <sup><a href="#wiki-fn_8">[8]</a></sup></td>
     </tr>
     <tr>
       <td>
         <strong>
           access_image_binary
-        </strong>
-      </td>
-      <td>
-        <em>
+        </strong><br />
+        <em style="font-size: 0.7em;">
           provide access to raw binary data of the image
         </em>
       </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font> <sup><a href="#wiki-fn_8">[8]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span> <sup><a href="#wiki-fn_8">[8]</a></sup></td>
     </tr>
     <tr>
       <td>
         <strong>
           display_media
-        </strong>
+        </strong><br />
+        <em style="font-size: 0.7em;">
+        display binary data as thumbs for example </em>
       </td>
-      <td>
-        <em>
-          display binary data as thumbs for example
-        </em>
-      </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font> <sup><a href="#wiki-fn_8">[8]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span> <sup><a href="#wiki-fn_8">[8]</a></sup></td>
     </tr>
     <tr>
       <td>
         <strong>
           do_cors
-        </strong>
-      </td>
-      <td>
-        <em>
+        </strong><br />
+        <em style="font-size: 0.7em;">
           make cross-domain requests
         </em>
       </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           drag_and_drop
-        </strong>
-      </td>
-      <td>
-        <em>
+        </strong><br />
+        <em style="font-size: 0.7em;">
           accept files dragged and dropped from the desktop
         </em>
       </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           filter_by_extension
-        </strong>
-      </td>
-      <td>
-        <em>
+        </strong><br />
+        <em style="font-size: 0.7em;">
           filter files in selection dialog by their extensions
         </em>
       </td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_7">[7]</a></sup></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_7">[7]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_7">[7]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_7">[7]</a></sup></td>
     </tr>
     <tr>
       <td>
         <strong>
           resize_image
-        </strong>
-      </td>
-      <td>
-        <em>
+        </strong><br />
+        <em style="font-size: 0.7em;">
           resize image
         </em>
       </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           report_upload_progress
-        </strong>
-      </td>
-      <td>
-        <em>
+        </strong><br />
+        <em style="font-size: 0.7em;">
           periodically report how many bytes were uploaded
         </em>
       </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_2">[2]</a></sup></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_2">[2]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           return_response_headers
-        </strong>
-      </td>
-      <td>
-        <em>
+        </strong><br />
+        <em style="font-size: 0.7em;">
           provide access to the headers of http response
         </em>
       </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           return_response_type
-        </strong>
+        </strong><br />
+        <em style="font-size: 0.7em;">
+        support http response of specific type </em>
       </td>
-      <td>
-        <em>
-          support http response of specific type
-        </em>
-      </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_9">[9]</a></sup></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_9">[9]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_9">[9]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_9">[9]</a></sup></td>
     </tr>
     <tr>
       <td>
         <strong>
           return_status_code
-        </strong>
+        </strong><br />
+        <em style="font-size: 0.7em;">
+        return http status code of the response </em>
       </td>
-      <td>
-        <em>
-          return http status code of the response
-        </em>
-      </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_10">[10]</a></sup></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_10">[10]</a></sup></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_10">[10]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_10">[10]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_10">[10]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_10">[10]</a></sup></td>
     </tr>
     <tr>
       <td>
         <strong>
           send_custom_headers
-        </strong>
-      </td>
-      <td>
-        <em>
+        </strong> <br />
+        <em style="font-size: 0.7em;">
           send custom http header with the request
         </em>
       </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           select_file
-        </strong>
-      </td>
-      <td>
-        <em>
+        </strong><br />
+        <em style="font-size: 0.7em;">
           pick up a files from a dialog
         </em>
       </td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_3">[3]</a></sup></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_3">[3]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           select_folder
-        </strong>
-      </td>
-      <td>
-        <em>
+        </strong><br />
+        <em style="font-size: 0.7em;">
           select a folder from a dialog
         </em>
       </td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_3">[4]</a></sup></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_3">[4]</a></sup></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           select_multiple
-        </strong>
+        </strong><br />
+        <em style="font-size: 0.7em;">
+        select multiple files at once from a file dialog </em>
       </td>
-      <td>
-        <em>
-          select multiple files at once from a file dialog
-        </em>
-      </td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_4">[5]</a></sup></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_4">[5]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           send_binary_string
-        </strong>
-      </td>
-      <td>
-        <em>
+        </strong><br />
+        <em style="font-size: 0.7em;">
           send raw binary data (typically a binary string)
         </em>
       </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           send_browser_cookies
-        </strong>
+        </strong><br />
+        <em style="font-size: 0.7em;">
+        send browser cookies with http request </em>
       </td>
-      <td>
-        <em>
-          send browser cookies with http request
-        </em>
-      </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           send_multipart
-        </strong>
-      </td>
-      <td>
-        <em>
+        </strong> <br />
+        <em style="font-size: 0.7em;">
           send multipart/form-data
         </em>
       </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           slice_blob
-        </strong>
+        </strong><br />
+        <em style="font-size: 0.7em;">
+        slice the file or blob </em>
       </td>
-      <td>
-        <em>
-          slice the file or blob
-        </em>
-      </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           stream_upload
-        </strong>
+        </strong><br />
+        <em style="font-size: 0.7em;">
+        upload file without preloading it to memory </em>
       </td>
-      <td>
-        <em>
-          upload file without preloading it to memory
-        </em>
-      </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
     </tr>
     <tr>
       <td>
         <strong>
           summon_file_dialog
-        </strong>
+        </strong> <br />
+        <em style="font-size: 0.7em;">
+        programmatically trigger file dialog </em>
       </td>
-      <td>
-        <em>
-          programmatically trigger file dialog
-        </em>
-      </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#cc0000">✘</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_6">[6]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_6">[6]</a></sup></td>
     </tr>
     <tr>
       <td>
         <strong>
           upload_filesize
-        </strong>
+        </strong><br />
+        <em style="font-size: 0.7em;">upload file of specific size </em>
       </td>
-      <td>
-        <em>
-          upload file of specific size
-        </em>
-      </td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
     </tr>
       <tr>
       <td>
-        <strong>use_http_method</strong></td>
-      <td><em>use specific http method</em></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
-      <td width="40"><font color="#006600">✔</font></td>
-      <td width="40"><font color="#006600">✔</font> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
+        <strong>use_http_method
+        </strong><br />
+        <em style="font-size: 0.7em;">use specific http method</em></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
+      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
     </tr>
   </tbody>
 </table>
-
 
 <a name="wiki-fn_1"></a>
 <sub>1. Not effective on files over 200mb (the whole file should be preloaded in memory first).</sub>
