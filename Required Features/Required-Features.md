@@ -41,7 +41,7 @@ The whole necessity of introducing additional operational mode arose from the fa
       </td>
       <td width="40"><span style="color: #006600;">✔</span></td>
       <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: red;">✘</span></td>
       <td width="40"><span style="color: #006600;">✔</span></td>
       <td width="40"><span style="color: #006600;">✔</span></td>
       <td width="40"><span style="color: #cc0000;">✘</span> <sup><a href="#wiki-fn_8">[8]</a></sup></td>
