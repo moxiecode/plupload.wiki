@@ -24,12 +24,12 @@ The whole necessity of introducing additional operational mode arose from the fa
     
     <tr>
       <th>Capability</th>
-      <td width="40"><em>browser</em></td>
-      <td width="40"><em>browser</em></td>
-      <td width="40"><em>client</em></td>
-      <td width="40"><em>browser</em></td>
-      <td width="40"><em>client</em></td>
-      <td width="40"><em>browser</em></td>
+      <td width="40"><sup>browser</sup></td>
+      <td width="40"><sup>browser</sup></td>
+      <td width="40"><sup>client&nbsp;</sup></td>
+      <td width="40"><sup>browser</sup></td>
+      <td width="40"><sup> client </sup></td>
+      <td width="40"><sup>browser</sup></td>
     </tr>
     <tr>
       <td>
@@ -41,7 +41,7 @@ The whole necessity of introducing additional operational mode arose from the fa
       </td>
       <td width="40"><span style="color: #006600;">✔</span></td>
       <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
-      <td width="40"><span style="color: #cc0000;">✘</span></td>
+      <td width="40"><span style="color: red;">✘</span></td>
       <td width="40"><span style="color: #006600;">✔</span></td>
       <td width="40"><span style="color: #006600;">✔</span></td>
       <td width="40"><span style="color: #cc0000;">✘</span> <sup><a href="#wiki-fn_8">[8]</a></sup></td>
@@ -51,7 +51,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           access_image_binary
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
           provide access to raw binary data of the image
         </em>
       </td>
@@ -67,7 +67,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           display_media
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
         display binary data as thumbs for example </em>
       </td>
       <td width="40"><span style="color: #006600;">✔</span></td>
@@ -82,7 +82,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           do_cors
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
           make cross-domain requests
         </em>
       </td>
@@ -98,7 +98,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           drag_and_drop
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
           accept files dragged and dropped from the desktop
         </em>
       </td>
@@ -114,7 +114,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           filter_by_extension
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
           filter files in selection dialog by their extensions
         </em>
       </td>
@@ -130,7 +130,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           resize_image
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
           resize image
         </em>
       </td>
@@ -146,7 +146,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           report_upload_progress
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
           periodically report how many bytes were uploaded
         </em>
       </td>
@@ -162,7 +162,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           return_response_headers
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
           provide access to the headers of http response
         </em>
       </td>
@@ -178,7 +178,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           return_response_type
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
         support http response of specific type </em>
       </td>
       <td width="40"><span style="color: #006600;">✔</span></td>
@@ -193,7 +193,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           return_status_code
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
         return http status code of the response </em>
       </td>
       <td width="40"><span style="color: #006600;">✔</span></td>
@@ -208,7 +208,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           send_custom_headers
         </strong> <br />
-        <em>
+        <em style="font-size: 0.7em;">
           send custom http header with the request
         </em>
       </td>
@@ -224,7 +224,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           select_file
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
           pick up a files from a dialog
         </em>
       </td>
@@ -240,7 +240,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           select_folder
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
           select a folder from a dialog
         </em>
       </td>
@@ -256,7 +256,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           select_multiple
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
         select multiple files at once from a file dialog </em>
       </td>
       <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_4">[5]</a></sup></td>
@@ -271,7 +271,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           send_binary_string
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
           send raw binary data (typically a binary string)
         </em>
       </td>
@@ -287,7 +287,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           send_browser_cookies
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
         send browser cookies with http request </em>
       </td>
       <td width="40"><span style="color: #006600;">✔</span></td>
@@ -302,7 +302,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           send_multipart
         </strong> <br />
-        <em>
+        <em style="font-size: 0.7em;">
           send multipart/form-data
         </em>
       </td>
@@ -318,7 +318,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           slice_blob
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
         slice the file or blob </em>
       </td>
       <td width="40"><span style="color: #006600;">✔</span></td>
@@ -333,7 +333,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           stream_upload
         </strong><br />
-        <em>
+        <em style="font-size: 0.7em;">
         upload file without preloading it to memory </em>
       </td>
       <td width="40"><span style="color: #006600;">✔</span></td>
@@ -348,7 +348,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           summon_file_dialog
         </strong> <br />
-        <em>
+        <em style="font-size: 0.7em;">
         programmatically trigger file dialog </em>
       </td>
       <td width="40"><span style="color: #006600;">✔</span></td>
@@ -363,7 +363,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           upload_filesize
         </strong><br />
-        <em>upload file of specific size </em>
+        <em style="font-size: 0.7em;">upload file of specific size </em>
       </td>
       <td width="40"><span style="color: #006600;">✔</span></td>
       <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_1">[1]</a></sup></td>
@@ -376,7 +376,7 @@ The whole necessity of introducing additional operational mode arose from the fa
       <td>
         <strong>use_http_method
         </strong><br />
-        <em>use specific http method</em></td>
+        <em style="font-size: 0.7em;">use specific http method</em></td>
       <td width="40"><span style="color: #006600;">✔</span></td>
       <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
       <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_11">[11]</a></sup></td>
