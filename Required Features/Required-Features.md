@@ -26,7 +26,7 @@ The whole necessity of introducing additional operational mode arose from the fa
       <th>Capability</th>
       <td width="40"><sup>browser</sup></td>
       <td width="40"><sup>browser</sup></td>
-      <td width="40"><sup> client </sup></td>
+      <td width="40"><sup>client&nbsp;</sup></td>
       <td width="40"><sup>browser</sup></td>
       <td width="40"><sup> client </sup></td>
       <td width="40"><sup>browser</sup></td>
