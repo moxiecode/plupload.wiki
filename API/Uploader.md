@@ -316,30 +316,69 @@ Destroys Plupload instance and cleans after itself.
 
 Fires when the current RunTime has been initialized.
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+
 <a name="PostInit-event" />
 ### PostInit
 
 Fires after the init event incase you need to perform actions there.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
 
 <a name="OptionChanged-event" />
 ### OptionChanged
 
 Fires when the option is changed in via uploader.setOption().
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+* **name** `String`
+Name of the option that was changed
+* **value** `Mixed`
+New value for the specified option
+* **oldValue** `Mixed`
+Previous value of the option
+
+
 <a name="Refresh-event" />
 ### Refresh
 
 Fires when the silverlight/flash or other shim needs to move.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
 
 <a name="StateChanged-event" />
 ### StateChanged
 
 Fires when the overall state is being changed for the upload queue.
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+
 <a name="UploadFile-event" />
 ### UploadFile
 
 Fires when a file is to be uploaded by the runtime.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+* **file** `plupload.File`
+File to be uploaded.
 
 <a name="BeforeUpload-event" />
 ### BeforeUpload
@@ -347,50 +386,147 @@ Fires when a file is to be uploaded by the runtime.
 Fires when just before a file is uploaded. This event enables you to override settings
 on the uploader instance before the file is uploaded.
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+* **file** `plupload.File`
+File to be uploaded.
+
 <a name="QueueChanged-event" />
 ### QueueChanged
 
 Fires when the file queue is changed. In other words when files are added/removed to the files array of the uploader instance.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
 
 <a name="UploadProgress-event" />
 ### UploadProgress
 
 Fires while a file is being uploaded. Use this event to update the current file upload progress.
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+* **file** `plupload.File`
+File that is currently being uploaded.
+
 <a name="FilesRemoved-event" />
 ### FilesRemoved
 
 Fires when file is removed from the queue.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+* **files** `plupload.File[]`
+Array of files that got removed.
 
 <a name="FileFiltered-event" />
 ### FileFiltered
 
 Fires for every filtered file before it is added to the queue.
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+* **file** `plupload.File`
+Another file that has to be added to the queue.
+
 <a name="FilesAdded-event" />
 ### FilesAdded
 
 Fires after files were filtered and added to the queue.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+* **files** `plupload.File[]`
+Array of file objects that were added to queue by the user
 
 <a name="FileUploaded-event" />
 ### FileUploaded
 
 Fires when a file is successfully uploaded.
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+* **file** `plupload.File`
+File that was uploaded.
+* **response** `Object`
+	* **response** `String`
+	The response body sent by the server.
+	* **status** `Number`
+	The HTTP status code sent by the server.
+	* **responseHeaders** `String`
+	All the response headers as a single string.
+
 <a name="ChunkUploaded-event" />
 ### ChunkUploaded
 
 Fires when file chunk is uploaded.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+* **file** `plupload.File`
+ File that the chunk was uploaded for.
+* **response** `Object`
+	* **offset** `Number`
+	The amount of bytes the server has received so far, including this chunk.
+	* **total** `Number`
+	The size of the file.
+	* **response** `String`
+	The response body sent by the server.
+	* **status** `Number`
+	The HTTP status code sent by the server.
+	* **responseHeaders** `String`
+	All the response headers as a single string.
 
 <a name="UploadComplete-event" />
 ### UploadComplete
 
 Fires when all files in a queue are uploaded.
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+* **files** `plupload.File[]`
+Array of file objects that was added to queue/selected by the user.
+
 <a name="Error-event" />
 ### Error
 
 Fires when a error occurs.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
+* **error** `Object`
+	* **code** `Number`
+	The plupload error code
+	* **message** `String`
+	An description of the error (uses internationalization)
+	* **file** `plupload.File`
+	The file that this errors belongs to. Some errors do not have this set.
+	* **response** `String`
+	The response body sent by the server. Some errors do not have this set.
+	* **status** `Number`
+	The HTTP status code sent by the server. Some errors do not have this set.
+	* **responseHeaders** `String`
+	All the response headers as a single string. Some errors do not have this set.
 
 <a name="Destroy-event" />
 ### Destroy
@@ -398,3 +534,7 @@ Fires when a error occurs.
 Fires when destroy method is called.
 
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`
+Uploader instance sending the event.
