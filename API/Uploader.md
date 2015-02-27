@@ -1,5 +1,5 @@
 ### Table of Contents
-* [Constructor](#Uploader-method)
+* [Constructor](#constructor)
 * [Properties](#properties)
 	* [id](#id-property) 
 	* [state](#state-property) 
