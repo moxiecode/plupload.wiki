@@ -1,7 +1,7 @@
 _**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
 
 ### Table of Contents
-* [Constructor](#File-method)
+* [Constructor](#Constructor-method)
 * [Properties](#properties)
 	* [id](#id-property) 
 	* [name](#name-property) 
@@ -13,13 +13,13 @@ _**Important!** This page is auto-generated from the comments in the source file
 	* [status](#status-property) 
 	* [lastModifiedDate](#lastModifiedDate-property) 
 * [Methods](#methods)
-	* [getNative()](#getNative--method) 
-	* [getSource()](#getSource--method) 
-	* [destroy()](#destroy--method) 
+	* [getNative()](#getNative-method) 
+	* [getSource()](#getSource-method) 
+	* [destroy()](#destroy-method) 
 
 ## Constructor
-<a name="File-file-method" />
-### [File(file)](/moxiecode/plupload/blob/master/src/plupload.js#L2101 "Defined at: src/plupload.js:2101") 
+<a name="Constructor-method" />
+### [Constructor(file)](/moxiecode/plupload/blob/master/src/plupload.js#L2101 "Defined at: src/plupload.js:2101") 
 
 Constructs a new file instance.
 
@@ -84,17 +84,17 @@ Date of last modification.
 <a name="methods" />
 ## Methods
 
-<a name="getNative--method" />
+<a name="getNative-method" />
 ### [getNative()](/moxiecode/plupload/blob/master/src/plupload.js#L2191 "Defined at: src/plupload.js:2191") 
 
 Returns native window.File object, when it's available.
 
-<a name="getSource--method" />
+<a name="getSource-method" />
 ### [getSource()](/moxiecode/plupload/blob/master/src/plupload.js#L2202 "Defined at: src/plupload.js:2202") 
 
 Returns mOxie.File - unified wrapper object that can be used across runtimes.
 
-<a name="destroy--method" />
+<a name="destroy-method" />
 ### [destroy()](/moxiecode/plupload/blob/master/src/plupload.js#L2215 "Defined at: src/plupload.js:2215") 
 
 Destroys plupload.File object.

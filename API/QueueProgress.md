@@ -1,7 +1,7 @@
 _**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
 
 ### Table of Contents
-* [Constructor](#QueueProgress-method)
+* [Constructor](#Constructor-method)
 * [Properties](#properties)
 	* [size](#size-property) 
 	* [loaded](#loaded-property) 
@@ -11,11 +11,11 @@ _**Important!** This page is auto-generated from the comments in the source file
 	* [percent](#percent-property) 
 	* [bytesPerSec](#bytesPerSec-property) 
 * [Methods](#methods)
-	* [reset()](#reset--method) 
+	* [reset()](#reset-method) 
 
 ## Constructor
-<a name="QueueProgress--method" />
-### [QueueProgress()](/moxiecode/plupload/blob/master/src/plupload.js#L2236 "Defined at: src/plupload.js:2236") 
+<a name="Constructor-method" />
+### [Constructor()](/moxiecode/plupload/blob/master/src/plupload.js#L2236 "Defined at: src/plupload.js:2236") 
 
 Constructs a queue progress.
 
@@ -61,7 +61,7 @@ Bytes uploaded per second.
 <a name="methods" />
 ## Methods
 
-<a name="reset--method" />
+<a name="reset-method" />
 ### [reset()](/moxiecode/plupload/blob/master/src/plupload.js#L2301 "Defined at: src/plupload.js:2301") 
 
 Resets the progress to its initial values.

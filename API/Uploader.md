@@ -1,7 +1,7 @@
 _**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
 
 ### Table of Contents
-* [Constructor](#Uploader-method)
+* [Constructor](#Constructor-method)
 * [Properties](#properties)
 	* [id](#id-property) 
 	* [state](#state-property) 
@@ -11,23 +11,23 @@ _**Important!** This page is auto-generated from the comments in the source file
 	* [settings](#settings-property) 
 	* [total](#total-property) 
 * [Methods](#methods)
-	* [init()](#init--method) 
-	* [setOption(option, [value])](#setOption-optionvalue-method) 
-	* [getOption([option])](#getOption-option-method) 
-	* [refresh()](#refresh--method) 
-	* [start()](#start--method) 
-	* [stop()](#stop--method) 
-	* [disableBrowse(disable)](#disableBrowse-disable-method) 
-	* [getFile(id)](#getFile-id-method) 
-	* [addFile(file, [fileName])](#addFile-filefileName-method) 
-	* [removeFile(file)](#removeFile-file-method) 
-	* [splice(start, length)](#splice-startlength-method) 
-	* [trigger(name, Multiple)](#trigger-nameMultiple-method) 
-	* [hasEventListener(name)](#hasEventListener-name-method) 
-	* [bind(name, func, scope)](#bind-namefuncscope-method) 
-	* [unbind(name, func)](#unbind-namefunc-method) 
-	* [unbindAll()](#unbindAll--method) 
-	* [destroy()](#destroy--method) 
+	* [init()](#init-method) 
+	* [setOption(option, [value])](#setOption-method-optionvalue) 
+	* [getOption([option])](#getOption-method-option) 
+	* [refresh()](#refresh-method) 
+	* [start()](#start-method) 
+	* [stop()](#stop-method) 
+	* [disableBrowse(disable)](#disableBrowse-method-disable) 
+	* [getFile(id)](#getFile-method-id) 
+	* [addFile(file, [fileName])](#addFile-method-filefileName) 
+	* [removeFile(file)](#removeFile-method-file) 
+	* [splice(start, length)](#splice-method-startlength) 
+	* [trigger(name, Multiple)](#trigger-method-nameMultiple) 
+	* [hasEventListener(name)](#hasEventListener-method-name) 
+	* [bind(name, func, scope)](#bind-method-namefuncscope) 
+	* [unbind(name, func)](#unbind-method-namefunc) 
+	* [unbindAll()](#unbindAll-method) 
+	* [destroy()](#destroy-method) 
 * [Events](#events)
 	* [Init](#Init-event)
 	* [PostInit](#PostInit-event)
@@ -49,8 +49,8 @@ _**Important!** This page is auto-generated from the comments in the source file
 	* [Destroy](#Destroy-event)
 
 ## Constructor
-<a name="Uploader-settings-method" />
-### [Uploader(settings)](/moxiecode/plupload/blob/master/src/plupload.js#L693 "Defined at: src/plupload.js:693") 
+<a name="Constructor-method" />
+### [Constructor(settings)](/moxiecode/plupload/blob/master/src/plupload.js#L693 "Defined at: src/plupload.js:693") 
 
 
 
@@ -158,12 +158,12 @@ Total progess information. How many files has been uploaded, total percent etc.
 <a name="methods" />
 ## Methods
 
-<a name="init--method" />
+<a name="init-method" />
 ### [init()](/moxiecode/plupload/blob/master/src/plupload.js#L1720 "Defined at: src/plupload.js:1720") 
 
 Initializes the Uploader instance and adds internal event listeners.
 
-<a name="setOption-optionvalue-method" />
+<a name="setOption-method-optionvalue" />
 ### [setOption(option, [value])](/moxiecode/plupload/blob/master/src/plupload.js#L1769 "Defined at: src/plupload.js:1769") 
 
 Set the value for the specified option(s).
@@ -175,7 +175,7 @@ Name of the option to change or the set of key/value pairs
 * **[value]** `Mixed`  
 Value for the option (is ignored, if first argument is object)
 
-<a name="getOption-option-method" />
+<a name="getOption-method-option" />
 ### [getOption([option])](/moxiecode/plupload/blob/master/src/plupload.js#L1781 "Defined at: src/plupload.js:1781") 
 
 Get the value for the specified option or the whole configuration, if not specified.
@@ -185,23 +185,23 @@ __Arguments__
 * **[option]** `String`  
 Name of the option to get
 
-<a name="refresh--method" />
+<a name="refresh-method" />
 ### [refresh()](/moxiecode/plupload/blob/master/src/plupload.js#L1796 "Defined at: src/plupload.js:1796") 
 
 Refreshes the upload instance by dispatching out a refresh event to all runtimes.
 This would for example reposition flash/silverlight shims on the page.
 
-<a name="start--method" />
+<a name="start-method" />
 ### [start()](/moxiecode/plupload/blob/master/src/plupload.js#L1811 "Defined at: src/plupload.js:1811") 
 
 Starts uploading the queued files.
 
-<a name="stop--method" />
+<a name="stop-method" />
 ### [stop()](/moxiecode/plupload/blob/master/src/plupload.js#L1825 "Defined at: src/plupload.js:1825") 
 
 Stops the upload of the queued files.
 
-<a name="disableBrowse-disable-method" />
+<a name="disableBrowse-method-disable" />
 ### [disableBrowse(disable)](/moxiecode/plupload/blob/master/src/plupload.js#L1839 "Defined at: src/plupload.js:1839") 
 
 Disables/enables browse button on request.
@@ -211,7 +211,7 @@ __Arguments__
 * **disable** `Boolean`  
 Whether to disable or enable (default: true)
 
-<a name="getFile-id-method" />
+<a name="getFile-method-id" />
 ### [getFile(id)](/moxiecode/plupload/blob/master/src/plupload.js#L1857 "Defined at: src/plupload.js:1857") 
 
 Returns the specified file object by id.
@@ -221,7 +221,7 @@ __Arguments__
 * **id** `String`  
 File id to look for.
 
-<a name="addFile-filefileName-method" />
+<a name="addFile-method-filefileName" />
 ### [addFile(file, [fileName])](/moxiecode/plupload/blob/master/src/plupload.js#L1873 "Defined at: src/plupload.js:1873") 
 
 Adds file to the queue programmatically. Can be native file, instance of Plupload.File,
@@ -235,7 +235,7 @@ File or files to add to the queue.
 * **[fileName]** `String`  
 If specified, will be used as a name for the file
 
-<a name="removeFile-file-method" />
+<a name="removeFile-method-file" />
 ### [removeFile(file)](/moxiecode/plupload/blob/master/src/plupload.js#L1979 "Defined at: src/plupload.js:1979") 
 
 Removes a specific file.
@@ -245,7 +245,7 @@ __Arguments__
 * **file** `plupload.File|String`  
 File to remove from queue.
 
-<a name="splice-startlength-method" />
+<a name="splice-method-startlength" />
 ### [splice(start, length)](/moxiecode/plupload/blob/master/src/plupload.js#L1995 "Defined at: src/plupload.js:1995") 
 
 Removes part of the queue and returns the files removed. This will also trigger the FilesRemoved and QueueChanged events.
@@ -257,7 +257,7 @@ __Arguments__
 * **length** `Number`  
 (Optional) Lengh of items to remove.
 
-<a name="trigger-nameMultiple-method" />
+<a name="trigger-method-nameMultiple" />
 ### [trigger(name, Multiple)](/moxiecode/plupload/blob/master/src/plupload.js#L2036 "Defined at: src/plupload.js:2036") 
 
 Dispatches the specified event name and its arguments to all listeners.
@@ -269,7 +269,7 @@ Event name to fire.
 * **Multiple** `Object..`  
 arguments to pass along to the listener functions.
 
-<a name="hasEventListener-name-method" />
+<a name="hasEventListener-method-name" />
 ### [hasEventListener(name)](/moxiecode/plupload/blob/master/src/plupload.js#L2045 "Defined at: src/plupload.js:2045") 
 
 Check whether uploader has any listeners to the specified event.
@@ -279,7 +279,7 @@ __Arguments__
 * **name** `String`  
 Event name to check for.
 
-<a name="bind-namefuncscope-method" />
+<a name="bind-method-namefuncscope" />
 ### [bind(name, func, scope)](/moxiecode/plupload/blob/master/src/plupload.js#L2053 "Defined at: src/plupload.js:2053") 
 
 Adds an event listener by name.
@@ -293,7 +293,7 @@ Function to call ones the event gets fired.
 * **scope** `Object`  
 Optional scope to execute the specified function in.
 
-<a name="unbind-namefunc-method" />
+<a name="unbind-method-namefunc" />
 ### [unbind(name, func)](/moxiecode/plupload/blob/master/src/plupload.js#L2071 "Defined at: src/plupload.js:2071") 
 
 Removes the specified event listener.
@@ -305,12 +305,12 @@ Name of event to remove.
 * **func** `Function`  
 Function to remove from listener.
 
-<a name="unbindAll--method" />
+<a name="unbindAll-method" />
 ### [unbindAll()](/moxiecode/plupload/blob/master/src/plupload.js#L2079 "Defined at: src/plupload.js:2079") 
 
 Removes all event listeners.
 
-<a name="destroy--method" />
+<a name="destroy-method" />
 ### [destroy()](/moxiecode/plupload/blob/master/src/plupload.js#L2086 "Defined at: src/plupload.js:2086") 
 
 Destroys Plupload instance and cleans after itself.

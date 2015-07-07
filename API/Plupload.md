@@ -1,7 +1,7 @@
 _**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
 
 ### Table of Contents
-* [Constructor](#Plupload-method)
+* [Constructor](#Constructor-method)
 * [Properties](#properties)
 	* [VERSION](#VERSION-property) `static`
 	* [STOPPED](#STOPPED-property) `static`
@@ -23,9 +23,9 @@ _**Important!** This page is auto-generated from the comments in the source file
 	* [IMAGE_DIMENSIONS_ERROR](#IMAGE_DIMENSIONS_ERROR-property) `static`
 	* [mimeTypes](#mimeTypes-property) 
 * [Methods](#methods)
-	* [typeOf(o)](#typeOf-o-method) `static`
-	* [extend(target, obj)](#extend-targetobj-method) `static`
-	* [guid()](#guid--method) `static`
+	* [typeOf(o)](#typeOf-method-o) `static`
+	* [extend(target, obj)](#extend-method-targetobj) `static`
+	* [guid()](#guid-method) `static`
 
 <a name="properties" />
 ## Properties
@@ -129,7 +129,7 @@ Mime type lookup table.
 <a name="methods" />
 ## Methods
 
-<a name="typeOf-o-method" />
+<a name="typeOf-method-o" />
 ### [typeOf(o)](/moxiecode/plupload/blob/master/src/plupload.js#L255 "Defined at: src/plupload.js:255") `static`
 
 Gets the true type of the built-in object (better version of typeof).
@@ -139,7 +139,7 @@ __Arguments__
 * **o** `Object`  
 Object to check.
 
-<a name="extend-targetobj-method" />
+<a name="extend-method-targetobj" />
 ### [extend(target, obj)](/moxiecode/plupload/blob/master/src/plupload.js#L266 "Defined at: src/plupload.js:266") `static`
 
 Extends the specified object with another object.
@@ -151,7 +151,7 @@ Object to extend.
 * **obj** `Object..`  
 Multiple objects to extend with.
 
-<a name="guid--method" />
+<a name="guid-method" />
 ### [guid()](/moxiecode/plupload/blob/master/src/plupload.js#L277 "Defined at: src/plupload.js:277") `static`
 
 Generates an unique ID. This is 99.99% unique since it takes the current time and 5 random numbers.

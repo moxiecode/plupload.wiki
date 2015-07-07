@@ -1,11 +1,11 @@
 _**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
 
 ### Table of Contents
-* [Constructor](#pluploadQueue-method)
+* [Constructor](#Constructor-method)
 
 ## Constructor
-<a name="pluploadQueue-settings-method" />
-### [pluploadQueue(settings)](/moxiecode/plupload/blob/master/src/jquery.plupload.queue/jquery.plupload.queue.js#L13 "Defined at: src/jquery.plupload.queue/jquery.plupload.queue.js:13") 
+<a name="Constructor-method" />
+### [Constructor(settings)](/moxiecode/plupload/blob/master/src/jquery.plupload.queue/jquery.plupload.queue.js#L13 "Defined at: src/jquery.plupload.queue/jquery.plupload.queue.js:13") 
 
 jQuery based implementation of the Plupload API - multi-runtime file uploading API.
 
