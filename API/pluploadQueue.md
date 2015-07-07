@@ -1,3 +1,5 @@
+_**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
+
 ### Table of Contents
 * [Constructor](#pluploadQueue-method)
 
@@ -64,7 +66,7 @@ Enable ability to rename files in the queue.
 Re-activate the widget after each upload procedure.
 
 __Example__
-	```html
+```html
 
 	<!-- Instantiating: -->
 	<div id="uploader">
@@ -82,9 +84,9 @@ __Example__
 			silverlight_xap_url : '../../js/Moxie.xap',
 		});
 	</script>
-	```
+```
 
-	```javascript
+```javascript
 
 	// Retrieving a reference to plupload.Uploader object
 	var uploader = $('#uploader').pluploadQueue();
@@ -94,6 +96,6 @@ __Example__
 		// Autostart
 		setTimeout(uploader.start, 1); // "detach" from the main thread
 	});
-	```
+```
 
 

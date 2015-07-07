@@ -1,5 +1,7 @@
+_**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
+
 ### Table of Contents
-* [Constructor](#constructor)
+* [Constructor](#Uploader-method)
 * [Properties](#properties)
 	* [id](#id-property) 
 	* [state](#state-property) 
@@ -32,22 +34,23 @@
 	* [OptionChanged](#OptionChanged-event)
 	* [Refresh](#Refresh-event)
 	* [StateChanged](#StateChanged-event)
-	* [UploadFile](#UploadFile-event)
-	* [BeforeUpload](#BeforeUpload-event)
-	* [QueueChanged](#QueueChanged-event)
-	* [UploadProgress](#UploadProgress-event)
-	* [FilesRemoved](#FilesRemoved-event)
+	* [Browse](#Browse-event)
 	* [FileFiltered](#FileFiltered-event)
+	* [QueueChanged](#QueueChanged-event)
 	* [FilesAdded](#FilesAdded-event)
-	* [FileUploaded](#FileUploaded-event)
+	* [FilesRemoved](#FilesRemoved-event)
+	* [BeforeUpload](#BeforeUpload-event)
+	* [UploadFile](#UploadFile-event)
+	* [UploadProgress](#UploadProgress-event)
 	* [ChunkUploaded](#ChunkUploaded-event)
+	* [FileUploaded](#FileUploaded-event)
 	* [UploadComplete](#UploadComplete-event)
 	* [Error](#Error-event)
 	* [Destroy](#Destroy-event)
 
 ## Constructor
 <a name="Uploader-settings-method" />
-### [Uploader(settings)](/moxiecode/plupload/blob/master/src/plupload.js#L697 "Defined at: src/plupload.js:697") 
+### [Uploader(settings)](/moxiecode/plupload/blob/master/src/plupload.js#L693 "Defined at: src/plupload.js:693") 
 
 
 
@@ -61,8 +64,10 @@ For detailed information about each option check documentation.
 	URL of the server-side upload handler.
 	* **[chunk_size=0]** `Number|String`  
 	Chunk size in bytes to slice the file into. Shorcuts with b, kb, mb, gb, tb suffixes also supported. `e.g. 204800 or "204800b" or "200kb"`. By default - disabled.
-	* **[container]** `String`  
-	id of the DOM element to use as a container for uploader structures. Defaults to document.body.
+	* **[send_chunk_number=true]** `Boolean`  
+	Whether to send chunks and chunk numbers, or total and offset bytes.
+	* **[container]** `String|DOMElement`  
+	id of the DOM element or DOM element itself that will be used to wrap uploader structures. Defaults to immediate parent of the `browse_button` element.
 	* **[drop_element]** `String|DOMElement`  
 	id of the DOM element or DOM element itself to use as a drop zone for Drag-n-Drop.
 	* **[file_data_name="file"]** `String`  
@@ -105,45 +110,47 @@ For detailed information about each option check documentation.
 	URL of the Silverlight xap.
 	* **[unique_names=false]** `Boolean`  
 	If true will generate unique filenames for uploaded files.
+	* **[send_file_name=true]** `Boolean`  
+	Whether to send file name as additional argument - 'name' (required for chunked uploads and some other cases where file name cannot be sent via normal ways).
 
 <a name="properties" />
 ## Properties
 
 <a name="id-property" />
-### [id](/moxiecode/plupload/blob/master/src/plupload.js#L1612 "Defined at: src/plupload.js:1612") 
+### [id](/moxiecode/plupload/blob/master/src/plupload.js#L1658 "Defined at: src/plupload.js:1658") 
 
 Unique id for the Uploader instance.
 
 <a name="state-property" />
-### [state](/moxiecode/plupload/blob/master/src/plupload.js#L1621 "Defined at: src/plupload.js:1621") 
+### [state](/moxiecode/plupload/blob/master/src/plupload.js#L1667 "Defined at: src/plupload.js:1667") 
 
 Current state of the total uploading progress. This one can either be plupload.STARTED or plupload.STOPPED.
 These states are controlled by the stop/start methods. The default value is STOPPED.
 
 <a name="features-property" />
-### [features](/moxiecode/plupload/blob/master/src/plupload.js#L1630 "Defined at: src/plupload.js:1630") 
+### [features](/moxiecode/plupload/blob/master/src/plupload.js#L1676 "Defined at: src/plupload.js:1676") 
 
 Map of features that are available for the uploader runtime. Features will be filled
 before the init event is called, these features can then be used to alter the UI for the end user.
 Some of the current features that might be in this map is: dragdrop, chunks, jpgresize, pngresize.
 
 <a name="runtime-property" />
-### [runtime](/moxiecode/plupload/blob/master/src/plupload.js#L1640 "Defined at: src/plupload.js:1640") 
+### [runtime](/moxiecode/plupload/blob/master/src/plupload.js#L1686 "Defined at: src/plupload.js:1686") 
 
 Current runtime name.
 
 <a name="files-property" />
-### [files](/moxiecode/plupload/blob/master/src/plupload.js#L1648 "Defined at: src/plupload.js:1648") 
+### [files](/moxiecode/plupload/blob/master/src/plupload.js#L1694 "Defined at: src/plupload.js:1694") 
 
 Current upload queue, an array of File instances.
 
 <a name="settings-property" />
-### [settings](/moxiecode/plupload/blob/master/src/plupload.js#L1657 "Defined at: src/plupload.js:1657") 
+### [settings](/moxiecode/plupload/blob/master/src/plupload.js#L1703 "Defined at: src/plupload.js:1703") 
 
 Object with name/value settings.
 
 <a name="total-property" />
-### [total](/moxiecode/plupload/blob/master/src/plupload.js#L1665 "Defined at: src/plupload.js:1665") 
+### [total](/moxiecode/plupload/blob/master/src/plupload.js#L1711 "Defined at: src/plupload.js:1711") 
 
 Total progess information. How many files has been uploaded, total percent etc.
 
@@ -152,12 +159,12 @@ Total progess information. How many files has been uploaded, total percent etc.
 ## Methods
 
 <a name="init--method" />
-### [init()](/moxiecode/plupload/blob/master/src/plupload.js#L1674 "Defined at: src/plupload.js:1674") 
+### [init()](/moxiecode/plupload/blob/master/src/plupload.js#L1720 "Defined at: src/plupload.js:1720") 
 
 Initializes the Uploader instance and adds internal event listeners.
 
 <a name="setOption-optionvalue-method" />
-### [setOption(option, [value])](/moxiecode/plupload/blob/master/src/plupload.js#L1723 "Defined at: src/plupload.js:1723") 
+### [setOption(option, [value])](/moxiecode/plupload/blob/master/src/plupload.js#L1769 "Defined at: src/plupload.js:1769") 
 
 Set the value for the specified option(s).
 
@@ -169,7 +176,7 @@ Name of the option to change or the set of key/value pairs
 Value for the option (is ignored, if first argument is object)
 
 <a name="getOption-option-method" />
-### [getOption([option])](/moxiecode/plupload/blob/master/src/plupload.js#L1735 "Defined at: src/plupload.js:1735") 
+### [getOption([option])](/moxiecode/plupload/blob/master/src/plupload.js#L1781 "Defined at: src/plupload.js:1781") 
 
 Get the value for the specified option or the whole configuration, if not specified.
 
@@ -179,23 +186,23 @@ __Arguments__
 Name of the option to get
 
 <a name="refresh--method" />
-### [refresh()](/moxiecode/plupload/blob/master/src/plupload.js#L1750 "Defined at: src/plupload.js:1750") 
+### [refresh()](/moxiecode/plupload/blob/master/src/plupload.js#L1796 "Defined at: src/plupload.js:1796") 
 
 Refreshes the upload instance by dispatching out a refresh event to all runtimes.
 This would for example reposition flash/silverlight shims on the page.
 
 <a name="start--method" />
-### [start()](/moxiecode/plupload/blob/master/src/plupload.js#L1765 "Defined at: src/plupload.js:1765") 
+### [start()](/moxiecode/plupload/blob/master/src/plupload.js#L1811 "Defined at: src/plupload.js:1811") 
 
 Starts uploading the queued files.
 
 <a name="stop--method" />
-### [stop()](/moxiecode/plupload/blob/master/src/plupload.js#L1779 "Defined at: src/plupload.js:1779") 
+### [stop()](/moxiecode/plupload/blob/master/src/plupload.js#L1825 "Defined at: src/plupload.js:1825") 
 
 Stops the upload of the queued files.
 
 <a name="disableBrowse-disable-method" />
-### [disableBrowse(disable)](/moxiecode/plupload/blob/master/src/plupload.js#L1793 "Defined at: src/plupload.js:1793") 
+### [disableBrowse(disable)](/moxiecode/plupload/blob/master/src/plupload.js#L1839 "Defined at: src/plupload.js:1839") 
 
 Disables/enables browse button on request.
 
@@ -205,7 +212,7 @@ __Arguments__
 Whether to disable or enable (default: true)
 
 <a name="getFile-id-method" />
-### [getFile(id)](/moxiecode/plupload/blob/master/src/plupload.js#L1811 "Defined at: src/plupload.js:1811") 
+### [getFile(id)](/moxiecode/plupload/blob/master/src/plupload.js#L1857 "Defined at: src/plupload.js:1857") 
 
 Returns the specified file object by id.
 
@@ -215,7 +222,7 @@ __Arguments__
 File id to look for.
 
 <a name="addFile-filefileName-method" />
-### [addFile(file, [fileName])](/moxiecode/plupload/blob/master/src/plupload.js#L1827 "Defined at: src/plupload.js:1827") 
+### [addFile(file, [fileName])](/moxiecode/plupload/blob/master/src/plupload.js#L1873 "Defined at: src/plupload.js:1873") 
 
 Adds file to the queue programmatically. Can be native file, instance of Plupload.File,
 instance of mOxie.File, input[type="file"] element, or array of these. Fires FilesAdded, 
@@ -229,7 +236,7 @@ File or files to add to the queue.
 If specified, will be used as a name for the file
 
 <a name="removeFile-file-method" />
-### [removeFile(file)](/moxiecode/plupload/blob/master/src/plupload.js#L1928 "Defined at: src/plupload.js:1928") 
+### [removeFile(file)](/moxiecode/plupload/blob/master/src/plupload.js#L1979 "Defined at: src/plupload.js:1979") 
 
 Removes a specific file.
 
@@ -239,7 +246,7 @@ __Arguments__
 File to remove from queue.
 
 <a name="splice-startlength-method" />
-### [splice(start, length)](/moxiecode/plupload/blob/master/src/plupload.js#L1944 "Defined at: src/plupload.js:1944") 
+### [splice(start, length)](/moxiecode/plupload/blob/master/src/plupload.js#L1995 "Defined at: src/plupload.js:1995") 
 
 Removes part of the queue and returns the files removed. This will also trigger the FilesRemoved and QueueChanged events.
 
@@ -251,9 +258,9 @@ __Arguments__
 (Optional) Lengh of items to remove.
 
 <a name="trigger-nameMultiple-method" />
-### [trigger(name, Multiple)](/moxiecode/plupload/blob/master/src/plupload.js#L1980 "Defined at: src/plupload.js:1980") 
+### [trigger(name, Multiple)](/moxiecode/plupload/blob/master/src/plupload.js#L2036 "Defined at: src/plupload.js:2036") 
 
-Dispatches the specified event name and it's arguments to all listeners.
+Dispatches the specified event name and its arguments to all listeners.
 
 __Arguments__
 
@@ -263,7 +270,7 @@ Event name to fire.
 arguments to pass along to the listener functions.
 
 <a name="hasEventListener-name-method" />
-### [hasEventListener(name)](/moxiecode/plupload/blob/master/src/plupload.js#L1989 "Defined at: src/plupload.js:1989") 
+### [hasEventListener(name)](/moxiecode/plupload/blob/master/src/plupload.js#L2045 "Defined at: src/plupload.js:2045") 
 
 Check whether uploader has any listeners to the specified event.
 
@@ -273,7 +280,7 @@ __Arguments__
 Event name to check for.
 
 <a name="bind-namefuncscope-method" />
-### [bind(name, func, scope)](/moxiecode/plupload/blob/master/src/plupload.js#L1997 "Defined at: src/plupload.js:1997") 
+### [bind(name, func, scope)](/moxiecode/plupload/blob/master/src/plupload.js#L2053 "Defined at: src/plupload.js:2053") 
 
 Adds an event listener by name.
 
@@ -287,7 +294,7 @@ Function to call ones the event gets fired.
 Optional scope to execute the specified function in.
 
 <a name="unbind-namefunc-method" />
-### [unbind(name, func)](/moxiecode/plupload/blob/master/src/plupload.js#L2015 "Defined at: src/plupload.js:2015") 
+### [unbind(name, func)](/moxiecode/plupload/blob/master/src/plupload.js#L2071 "Defined at: src/plupload.js:2071") 
 
 Removes the specified event listener.
 
@@ -299,12 +306,12 @@ Name of event to remove.
 Function to remove from listener.
 
 <a name="unbindAll--method" />
-### [unbindAll()](/moxiecode/plupload/blob/master/src/plupload.js#L2023 "Defined at: src/plupload.js:2023") 
+### [unbindAll()](/moxiecode/plupload/blob/master/src/plupload.js#L2079 "Defined at: src/plupload.js:2079") 
 
 Removes all event listeners.
 
 <a name="destroy--method" />
-### [destroy()](/moxiecode/plupload/blob/master/src/plupload.js#L2030 "Defined at: src/plupload.js:2030") 
+### [destroy()](/moxiecode/plupload/blob/master/src/plupload.js#L2086 "Defined at: src/plupload.js:2086") 
 
 Destroys Plupload instance and cleans after itself.
 
@@ -316,217 +323,86 @@ Destroys Plupload instance and cleans after itself.
 
 Fires when the current RunTime has been initialized.
 
-__Arguments__
-
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-
 <a name="PostInit-event" />
 ### PostInit
 
 Fires after the init event incase you need to perform actions there.
-
-__Arguments__
-
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
 
 <a name="OptionChanged-event" />
 ### OptionChanged
 
 Fires when the option is changed in via uploader.setOption().
 
-__Arguments__
-
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-* **name** `String`
-Name of the option that was changed
-* **value** `Mixed`
-New value for the specified option
-* **oldValue** `Mixed`
-Previous value of the option
-
-
 <a name="Refresh-event" />
 ### Refresh
 
 Fires when the silverlight/flash or other shim needs to move.
-
-__Arguments__
-
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
 
 <a name="StateChanged-event" />
 ### StateChanged
 
 Fires when the overall state is being changed for the upload queue.
 
-__Arguments__
+<a name="Browse-event" />
+### Browse
 
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-
-<a name="UploadFile-event" />
-### UploadFile
-
-Fires when a file is to be uploaded by the runtime.
-
-__Arguments__
-
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-* **file** `plupload.File`
-File to be uploaded.
-
-<a name="BeforeUpload-event" />
-### BeforeUpload
-
-Fires when just before a file is uploaded. This event enables you to override settings
-on the uploader instance before the file is uploaded.
-
-__Arguments__
-
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-* **file** `plupload.File`
-File to be uploaded.
-
-<a name="QueueChanged-event" />
-### QueueChanged
-
-Fires when the file queue is changed. In other words when files are added/removed to the files array of the uploader instance.
-
-__Arguments__
-
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-
-<a name="UploadProgress-event" />
-### UploadProgress
-
-Fires while a file is being uploaded. Use this event to update the current file upload progress.
-
-__Arguments__
-
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-* **file** `plupload.File`
-File that is currently being uploaded.
-
-<a name="FilesRemoved-event" />
-### FilesRemoved
-
-Fires when file is removed from the queue.
-
-__Arguments__
-
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-* **files** `plupload.File[]`
-Array of files that got removed.
+Fires when browse_button is clicked and browse dialog shows.
 
 <a name="FileFiltered-event" />
 ### FileFiltered
 
 Fires for every filtered file before it is added to the queue.
 
-__Arguments__
+<a name="QueueChanged-event" />
+### QueueChanged
 
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-* **file** `plupload.File`
-Another file that has to be added to the queue.
+Fires when the file queue is changed. In other words when files are added/removed to the files array of the uploader instance.
 
 <a name="FilesAdded-event" />
 ### FilesAdded
 
 Fires after files were filtered and added to the queue.
 
-__Arguments__
+<a name="FilesRemoved-event" />
+### FilesRemoved
 
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-* **files** `plupload.File[]`
-Array of file objects that were added to queue by the user
+Fires when file is removed from the queue.
 
-<a name="FileUploaded-event" />
-### FileUploaded
+<a name="BeforeUpload-event" />
+### BeforeUpload
 
-Fires when a file is successfully uploaded.
+Fires just before a file is uploaded. Can be used to cancel the upload for the specified file
+by returning false from the handler.
 
-__Arguments__
+<a name="UploadFile-event" />
+### UploadFile
 
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-* **file** `plupload.File`
-File that was uploaded.
-* **response** `Object`
-	* **response** `String`
-	The response body sent by the server.
-	* **status** `Number`
-	The HTTP status code sent by the server.
-	* **responseHeaders** `String`
-	All the response headers as a single string.
+Fires when a file is to be uploaded by the runtime.
+
+<a name="UploadProgress-event" />
+### UploadProgress
+
+Fires while a file is being uploaded. Use this event to update the current file upload progress.
 
 <a name="ChunkUploaded-event" />
 ### ChunkUploaded
 
 Fires when file chunk is uploaded.
 
-__Arguments__
+<a name="FileUploaded-event" />
+### FileUploaded
 
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-* **file** `plupload.File`
- File that the chunk was uploaded for.
-* **response** `Object`
-	* **offset** `Number`
-	The amount of bytes the server has received so far, including this chunk.
-	* **total** `Number`
-	The size of the file.
-	* **response** `String`
-	The response body sent by the server.
-	* **status** `Number`
-	The HTTP status code sent by the server.
-	* **responseHeaders** `String`
-	All the response headers as a single string.
+Fires when a file is successfully uploaded.
 
 <a name="UploadComplete-event" />
 ### UploadComplete
 
 Fires when all files in a queue are uploaded.
 
-__Arguments__
-
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-* **files** `plupload.File[]`
-Array of file objects that was added to queue/selected by the user.
-
 <a name="Error-event" />
 ### Error
 
 Fires when a error occurs.
-
-__Arguments__
-
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.
-* **error** `Object`
-	* **code** `Number`
-	The plupload error code
-	* **message** `String`
-	An description of the error (uses internationalization)
-	* **file** `plupload.File`
-	The file that this errors belongs to. Some errors do not have this set.
-	* **response** `String`
-	The response body sent by the server. Some errors do not have this set.
-	* **status** `Number`
-	The HTTP status code sent by the server. Some errors do not have this set.
-	* **responseHeaders** `String`
-	All the response headers as a single string. Some errors do not have this set.
 
 <a name="Destroy-event" />
 ### Destroy
@@ -534,7 +410,3 @@ Uploader instance sending the event.
 Fires when destroy method is called.
 
 
-__Arguments__
-
-* **uploader** `plupload.Uploader`
-Uploader instance sending the event.

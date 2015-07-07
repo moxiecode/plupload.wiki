@@ -1,3 +1,5 @@
+_**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
+
 ### Table of Contents
 * [Constructor](#UI.Plupload-method)
 * [Methods](#methods)
@@ -48,8 +50,16 @@ For detailed information about each option check documentation.
 	Chunk size in bytes to slice the file into. Shorcuts with b, kb, mb, gb, tb suffixes also supported. `e.g. 204800 or "204800b" or "200kb"`. By default - disabled.
 	* **[file_data_name="file"]** `String`  
 	Name for the file field in Multipart formated message.
-	* **[filters=[]** `Array`  
-	Set of file type filters, each one defined by hash of title and extensions. `e.g. {title : "Image files", extensions : "jpg,jpeg,gif,png"}`. Dispatches `plupload.FILE_EXTENSION_ERROR`
+	* **[filters={}]** `Object`  
+	Set of file type filters.
+		* **[mime_types=[]** `Array`  
+		List of file types to accept, each one defined by title and list of extensions. `e.g. {title : "Image files", extensions : "jpg,jpeg,gif,png"}`. Dispatches `plupload.FILE_EXTENSION_ERROR`
+		* **[max_file_size=0]** `String|Number`  
+		Maximum file size that the user can pick, in bytes. Optionally supports b, kb, mb, gb, tb suffixes. `e.g. "10mb" or "1gb"`. By default - not set. Dispatches `plupload.FILE_SIZE_ERROR`.
+		* **[prevent_duplicates=false]** `Boolean`  
+		Do not let duplicates into the queue. Dispatches `plupload.FILE_DUPLICATE_ERROR`.
+		* **[max_file_count=0]** `Number`  
+		Limit the number of files that can reside in the queue at the same time (default is 0 - no limit).
 	* **[flash_swf_url]** `String`  
 	URL of the Flash swf.
 	* **[headers]** `Object`  
@@ -112,11 +122,9 @@ For detailed information about each option check documentation.
 		Whether to remember the current view (requires jQuery Cookie plugin).
 	* **[multiple_queues=true]** `Boolean`  
 	Re-activate the widget after each upload procedure.
-	* **[max_file_count=0]** `Number`  
-	Limit the number of files user is able to upload in one go, autosets _multiple_queues_ to _false_ (default is 0 - no limit).
 
 __Example__
-	```html
+```html
 
 	<!-- Instantiating: -->
 	<div id="uploader">
@@ -135,18 +143,18 @@ __Example__
 			silverlight_xap_url : '../../js/Moxie.xap',
 		});
 	</script>
-	```
+```
 
-	```javascript
+```javascript
 
 	// Invoking methods:
 	$('#uploader').plupload(options);
 
 	// Display welcome message in the notification area
 	$('#uploader').plupload('notify', 'info', "This might be obvious, but you need to click 'Add Files' to add some files.");
-	```
+```
 
-	```javascript
+```javascript
 
 	// Subscribing to the events...
 	// ... on initialization:
@@ -160,36 +168,36 @@ __Example__
 	$('#uploader').on("viewchanged", function(event, args) {
 		// stuff ...
 	});
-	```
+```
 
 
 <a name="methods" />
 ## Methods
 
 <a name="start--method" />
-### [start()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L633 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:633") 
+### [start()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L652 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:652") 
 
 Start upload. Triggers `start` event.
 
 <a name="stop--method" />
-### [stop()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L644 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:644") 
+### [stop()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L663 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:663") 
 
 Stop upload. Triggers `stop` event.
 
 <a name="enable--method" />
-### [enable()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L655 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:655") 
+### [enable()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L674 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:674") 
 
 Enable browse button.
 
 <a name="disable--method" />
-### [disable()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L666 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:666") 
+### [disable()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L685 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:685") 
 
 Disable browse button.
 
 <a name="getFile-id-method" />
-### [getFile(id)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L677 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:677") 
+### [getFile(id)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L696 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:696") 
 
-Retrieve file by it's unique id.
+Retrieve file by its unique id.
 
 __Arguments__
 
@@ -197,32 +205,32 @@ __Arguments__
 Unique id of the file
 
 <a name="getFiles--method" />
-### [getFiles()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L695 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:695") 
+### [getFiles()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L714 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:714") 
 
 Return array of files currently in the queue.
 
 <a name="removeFile-file-method" />
-### [removeFile(file)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L706 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:706") 
+### [removeFile(file)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L725 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:725") 
 
 Remove the file from the queue.
 
 __Arguments__
 
 * **file** `plupload.File|String`  
-File to remove, might be specified directly or by it's unique id
+File to remove, might be specified directly or by its unique id
 
 <a name="clearQueue--method" />
-### [clearQueue()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L720 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:720") 
+### [clearQueue()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L739 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:739") 
 
 Clear the file queue.
 
 <a name="getUploader--method" />
-### [getUploader()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L730 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:730") 
+### [getUploader()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L749 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:749") 
 
 Retrieve internal plupload.Uploader object (usually not required).
 
 <a name="refresh--method" />
-### [refresh()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L741 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:741") 
+### [refresh()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L760 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:760") 
 
 Trigger refresh procedure, specifically browse_button re-measure and re-position operations.
 Might get handy, when UI Widget is placed within the popup, that is constantly hidden and shown
@@ -230,7 +238,7 @@ again - without calling this method after each show operation, dialog trigger mi
 and disfunctional.
 
 <a name="notify-typemessage-method" />
-### [notify(type, message)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L754 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:754") 
+### [notify(type, message)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L773 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:773") 
 
 Display a message in notification area.
 
@@ -242,7 +250,7 @@ Type of the message, either `error` or `info`
 The text message to display.
 
 <a name="destroy--method" />
-### [destroy()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L784 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:784") 
+### [destroy()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L803 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:803") 
 
 Destroy the widget, the uploader, free associated resources and bring back original html.
 
