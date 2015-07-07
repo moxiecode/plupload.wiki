@@ -15,7 +15,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [Constructor()](/moxiecode/plupload/blob/master/src/plupload.js#L2236 "Defined at: src/plupload.js:2236") 
+### [QueueProgress()](/moxiecode/plupload/blob/master/src/plupload.js#L2236 "Defined at: src/plupload.js:2236") 
 
 Constructs a queue progress.
 

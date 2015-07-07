@@ -19,7 +19,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [Constructor(file)](/moxiecode/plupload/blob/master/src/plupload.js#L2101 "Defined at: src/plupload.js:2101") 
+### [File(file)](/moxiecode/plupload/blob/master/src/plupload.js#L2101 "Defined at: src/plupload.js:2101") 
 
 Constructs a new file instance.
 

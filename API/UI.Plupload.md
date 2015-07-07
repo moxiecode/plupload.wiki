@@ -29,7 +29,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [Constructor(settings)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L22 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:22") 
+### [UI.Plupload(settings)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L22 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:22") 
 
 jQuery UI based implementation of the Plupload API - multi-runtime file uploading API.
 
