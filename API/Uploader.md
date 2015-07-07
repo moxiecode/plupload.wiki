@@ -480,16 +480,16 @@ Uploader instance sending the event.
 File that the chunk was uploaded for.
 * **result** `Object`  
 Object with response properties.
-* **offset** `Number`  
-The amount of bytes the server has received so far, including this chunk.
-* **total** `Number`  
-The size of the file.
-* **response** `String`  
-The response body sent by the server.
-* **status** `Number`  
-The HTTP status code sent by the server.
-* **responseHeaders** `String`  
-All the response headers as a single string.
+	* **offset** `Number`  
+	The amount of bytes the server has received so far, including this chunk.
+	* **total** `Number`  
+	The size of the file.
+	* **response** `String`  
+	The response body sent by the server.
+	* **status** `Number`  
+	The HTTP status code sent by the server.
+	* **responseHeaders** `String`  
+	All the response headers as a single string.
 
 <a name="FileUploaded-event" />
 ### FileUploaded
@@ -504,12 +504,12 @@ Uploader instance sending the event.
 File that was uploaded.
 * **result** `Object`  
 Object with response properties.
-* **response** `String`  
-The response body sent by the server.
-* **status** `Number`  
-The HTTP status code sent by the server.
-* **responseHeaders** `String`  
-All the response headers as a single string.
+	* **response** `String`  
+	The response body sent by the server.
+	* **status** `Number`  
+	The HTTP status code sent by the server.
+	* **responseHeaders** `String`  
+	All the response headers as a single string.
 
 <a name="UploadComplete-event" />
 ### UploadComplete
@@ -534,10 +534,10 @@ __Arguments__
 Uploader instance sending the event.
 * **error** `Object`  
 Contains code, message and sometimes file and other details.
-* **code** `Number`  
-The plupload error code.
-* **message** `String`  
-Description of the error (uses i18n).
+	* **code** `Number`  
+	The plupload error code.
+	* **message** `String`  
+	Description of the error (uses i18n).
 
 <a name="Destroy-event" />
 ### Destroy
