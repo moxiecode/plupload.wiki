@@ -262,49 +262,125 @@ Destroy the widget, the uploader, free associated resources and bring back origi
 
 Dispatched when the widget is initialized and ready.
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`  
+Uploader instance sending the event.
+
 <a name="selected-event" />
 ### selected
 
 Dispatched when file dialog is closed.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`  
+Uploader instance sending the event.
+* **files** `Array`  
+Array of selected files represented by plupload.File objects
 
 <a name="removed-event" />
 ### removed
 
 Dispatched when file dialog is closed.
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`  
+Uploader instance sending the event.
+* **files** `Array`  
+Array of removed files represented by plupload.File objects
+
 <a name="start-event" />
 ### start
 
 Dispatched when upload is started.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`  
+Uploader instance sending the event.
 
 <a name="stop-event" />
 ### stop
 
 Dispatched when upload is stopped.
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`  
+Uploader instance sending the event.
+
 <a name="progress-event" />
 ### progress
 
 Dispatched during the upload process.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`  
+Uploader instance sending the event.
+* **file** `plupload.File`  
+File that is being uploaded (includes loaded and percent properties among others).
+* **size** `Number`  
+Total file size in bytes.
+* **loaded** `Number`  
+Number of bytes uploaded of the files total size.
+* **percent** `Number`  
+Number of percentage uploaded of the file.
 
 <a name="uploaded-event" />
 ### uploaded
 
 Dispatched when file is uploaded.
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`  
+Uploader instance sending the event.
+* **file** `plupload.File`  
+File that was uploaded.
+* **status** `Enum`  
+Status constant matching the plupload states QUEUED, UPLOADING, FAILED, DONE.
+
 <a name="complete-event" />
 ### complete
 
 Dispatched when upload of the whole queue is complete.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`  
+Uploader instance sending the event.
+* **files** `Array`  
+Array of uploaded files represented by plupload.File objects
 
 <a name="viewchanged-event" />
 ### viewchanged
 
 Dispatched when the view is changed, e.g. from `list` to `thumbs` or vice versa.
 
+__Arguments__
+
+* **uploader** `plupload.Uploader`  
+Uploader instance sending the event.
+* **type** `String`  
+Current view type.
+
 <a name="error-event" />
 ### error
 
 Dispatched when error of some kind is detected.
+
+__Arguments__
+
+* **uploader** `plupload.Uploader`  
+Uploader instance sending the event.
+* **error** `String`  
+Error message.
+* **file** `plupload.File`  
+File that was uploaded.
+* **status** `Enum`  
+Status constant matching the plupload states QUEUED, UPLOADING, FAILED, DONE.
 
 
