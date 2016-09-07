@@ -16,7 +16,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [plupload/File()](/moxiecode/plupload/blob/master/src/File.js#L11 "Defined at: src/File.js:11") 
+### [plupload.File()](/moxiecode/plupload/blob/master/src/File.js#L11 "Defined at: src/File.js:11") 
 
 
 

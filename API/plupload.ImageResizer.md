@@ -5,7 +5,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [plupload/ImageResizer()](/moxiecode/plupload/blob/master/src/ImageResizer.js#L11 "Defined at: src/ImageResizer.js:11") 
+### [plupload.ImageResizer()](/moxiecode/plupload/blob/master/src/ImageResizer.js#L11 "Defined at: src/ImageResizer.js:11") 
 
 
 

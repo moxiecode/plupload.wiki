@@ -50,7 +50,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [plupload/Uploader(settings)](/moxiecode/plupload/blob/master/src/Uploader.js#L12 "Defined at: src/Uploader.js:12") 
+### [plupload.Uploader(settings)](/moxiecode/plupload/blob/master/src/Uploader.js#L12 "Defined at: src/Uploader.js:12") 
 
 
 

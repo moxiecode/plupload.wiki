@@ -8,7 +8,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [plupload/FileUploader()](/moxiecode/plupload/blob/master/src/FileUploader.js#L11 "Defined at: src/FileUploader.js:11") 
+### [plupload.FileUploader()](/moxiecode/plupload/blob/master/src/FileUploader.js#L11 "Defined at: src/FileUploader.js:11") 
 
 
 
