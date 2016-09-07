@@ -1,10 +1,6 @@
 ### Table of Contents
 * [[plupload.File|plupload.File]]
 * [[plupload.FileUploader|plupload.FileUploader]]
-* [[plupload.ImageResizer|plupload.ImageResizer]]
-* [[plupload/Image|plupload/Image]]
-* [[QueueResize|QueueResize]]
-* [[QueueUpload|QueueUpload]]
 * [[plupload.Uploader|plupload.Uploader]]
 * [[plupload|plupload]]
 * [[plupload.EventTarget|plupload.EventTarget]]

@@ -50,7 +50,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [plupload.Uploader(settings)](/moxiecode/plupload/blob/master/src/Uploader.js#L12 "Defined at: src/Uploader.js:12") 
+### [plupload.Uploader(settings, options.width, [options.height=width], [options.type='image/jpeg'], [options.quality=90], [options.crop='cc'], [options.fit=true], [options.preserveHeaders=true], [options.resample='default'], [options.multipass=true])](/moxiecode/plupload/blob/master/src/Uploader.js#L12 "Defined at: src/Uploader.js:12") 
 
 
 
@@ -97,15 +97,7 @@ For detailed information about each option check documentation.
 	* **[required_features]** `String|Object`  
 	Either comma-separated list or hash of required features that chosen runtime should absolutely possess.
 	* **[resize]** `Object`  
-	Enable resizng of images on client-side. Applies to `image/jpeg` and `image/png` only. `e.g. {width : 200, height : 200, quality : 90, crop: true}`
-		* **[width]** `Number`  
-		If image is bigger, it will be resized.
-		* **[height]** `Number`  
-		If image is bigger, it will be resized.
-		* **[quality=90]** `Number`  
-		Compression quality for jpegs (1-100).
-		* **[crop=false]** `Boolean`  
-		Whether to crop images to exact dimensions. By default they will be resized proportionally.
+	Enable resizing of images on client-side. Applies to `image/jpeg` and `image/png` only. `e.g. {width : 200, height : 200, quality : 90, crop: true}`
 	* **[runtimes="html5,flash,silverlight,html4"]** `String`  
 	Comma separated list of runtimes, that Plupload will try in turn, moving to the next if previous fails.
 	* **[silverlight_xap_url]** `String`  
@@ -114,45 +106,63 @@ For detailed information about each option check documentation.
 	If true will generate unique filenames for uploaded files.
 	* **[send_file_name=true]** `Boolean`  
 	Whether to send file name as additional argument - 'name' (required for chunked uploads and some other cases where file name cannot be sent via normal ways).
+* **options.width** `Number`  
+Resulting width
+* **[options.height=width]** `Number`  
+Resulting height (optional, if not supplied will default to width)
+* **[options.type='image/jpeg']** `String`  
+MIME type of the resulting image
+* **[options.quality=90]** `Number`  
+In the case of JPEG, controls the quality of resulting image
+* **[options.crop='cc']** `Boolean`  
+If not falsy, image will be cropped, by default from center
+* **[options.fit=true]** `Boolean`  
+In case of crop whether to upscale the image to fit the exact dimensions
+* **[options.preserveHeaders=true]** `Boolean`  
+Whether to preserve meta headers (on JPEGs after resize)
+* **[options.resample='default']** `String`  
+Resampling algorithm to use during resize
+* **[options.multipass=true]** `Boolean`  
+Whether to scale the image in steps (results in better quality)
 
 <a name="properties" />
 ## Properties
 
 <a name="id-property" />
-### [id](/moxiecode/plupload/blob/master/src/Uploader.js#L281 "Defined at: src/Uploader.js:281") 
+### [id](/moxiecode/plupload/blob/master/src/Uploader.js#L287 "Defined at: src/Uploader.js:287") 
 
 Unique id for the Uploader instance.
 
 <a name="state-property" />
-### [state](/moxiecode/plupload/blob/master/src/Uploader.js#L290 "Defined at: src/Uploader.js:290") 
+### [state](/moxiecode/plupload/blob/master/src/Uploader.js#L296 "Defined at: src/Uploader.js:296") 
 
 Current state of the total uploading progress. This one can either be plupload.STARTED or plupload.STOPPED.
 These states are controlled by the stop/start methods. The default value is STOPPED.
 
 <a name="features-property" />
-### [features](/moxiecode/plupload/blob/master/src/Uploader.js#L299 "Defined at: src/Uploader.js:299") 
+### [features](/moxiecode/plupload/blob/master/src/Uploader.js#L305 "Defined at: src/Uploader.js:305") 
 
 Map of features that are available for the uploader runtime. Features will be filled
 before the init event is called, these features can then be used to alter the UI for the end user.
 Some of the current features that might be in this map is: dragdrop, chunks, jpgresize, pngresize.
 
 <a name="settings-property" />
-### [settings](/moxiecode/plupload/blob/master/src/Uploader.js#L310 "Defined at: src/Uploader.js:310") 
+### [settings](/moxiecode/plupload/blob/master/src/Uploader.js#L316 "Defined at: src/Uploader.js:316") 
 
 Object with name/value settings.
 
 <a name="runtime-property" />
-### [runtime](/moxiecode/plupload/blob/master/src/Uploader.js#L319 "Defined at: src/Uploader.js:319") 
+### [runtime](/moxiecode/plupload/blob/master/src/Uploader.js#L325 "Defined at: src/Uploader.js:325") 
 
 Current runtime name
 
 <a name="files-property" />
-### [files](/moxiecode/plupload/blob/master/src/Uploader.js#L328 "Defined at: src/Uploader.js:328") 
+### [files](/moxiecode/plupload/blob/master/src/Uploader.js#L334 "Defined at: src/Uploader.js:334") 
 
 Current upload queue, an array of File instances
 
 <a name="total-property" />
-### [total](/moxiecode/plupload/blob/master/src/Uploader.js#L337 "Defined at: src/Uploader.js:337") 
+### [total](/moxiecode/plupload/blob/master/src/Uploader.js#L343 "Defined at: src/Uploader.js:343") 
 
 Total progess information. How many files has been uploaded, total percent etc.
 
@@ -161,12 +171,12 @@ Total progess information. How many files has been uploaded, total percent etc.
 ## Methods
 
 <a name="init-method" />
-### [init()](/moxiecode/plupload/blob/master/src/Uploader.js#L345 "Defined at: src/Uploader.js:345") 
+### [init()](/moxiecode/plupload/blob/master/src/Uploader.js#L351 "Defined at: src/Uploader.js:351") 
 
 Initializes the Uploader instance and adds internal event listeners.
 
 <a name="setOption-method-optionvalue" />
-### [setOption(option, [value])](/moxiecode/plupload/blob/master/src/Uploader.js#L423 "Defined at: src/Uploader.js:423") 
+### [setOption(option, [value])](/moxiecode/plupload/blob/master/src/Uploader.js#L429 "Defined at: src/Uploader.js:429") 
 
 Set the value for the specified option(s).
 
@@ -178,18 +188,18 @@ Name of the option to change or the set of key/value pairs
 Value for the option (is ignored, if first argument is object)
 
 <a name="refresh-method" />
-### [refresh()](/moxiecode/plupload/blob/master/src/Uploader.js#L466 "Defined at: src/Uploader.js:466") 
+### [refresh()](/moxiecode/plupload/blob/master/src/Uploader.js#L472 "Defined at: src/Uploader.js:472") 
 
 Refreshes the upload instance by dispatching out a refresh event to all runtimes.
 This would for example reposition flash/silverlight shims on the page.
 
 <a name="stop-method" />
-### [stop()](/moxiecode/plupload/blob/master/src/Uploader.js#L488 "Defined at: src/Uploader.js:488") 
+### [stop()](/moxiecode/plupload/blob/master/src/Uploader.js#L494 "Defined at: src/Uploader.js:494") 
 
 Stops the upload of the queued files.
 
 <a name="disableBrowse-method-disable" />
-### [disableBrowse(disable)](/moxiecode/plupload/blob/master/src/Uploader.js#L502 "Defined at: src/Uploader.js:502") 
+### [disableBrowse(disable)](/moxiecode/plupload/blob/master/src/Uploader.js#L508 "Defined at: src/Uploader.js:508") 
 
 Disables/enables browse button on request.
 
@@ -199,7 +209,7 @@ __Arguments__
 Whether to disable or enable (default: true)
 
 <a name="getFile-method-id" />
-### [getFile(id)](/moxiecode/plupload/blob/master/src/Uploader.js#L520 "Defined at: src/Uploader.js:520") 
+### [getFile(id)](/moxiecode/plupload/blob/master/src/Uploader.js#L526 "Defined at: src/Uploader.js:526") 
 
 Returns the specified FileUploader object by id
 
@@ -209,7 +219,7 @@ __Arguments__
 FileUploader id to look for
 
 <a name="addFile-method-filefileName" />
-### [addFile(file, [fileName])](/moxiecode/plupload/blob/master/src/Uploader.js#L532 "Defined at: src/Uploader.js:532") 
+### [addFile(file, [fileName])](/moxiecode/plupload/blob/master/src/Uploader.js#L538 "Defined at: src/Uploader.js:538") 
 
 Adds file to the queue programmatically. Can be native file, instance of Plupload.File,
 instance of mOxie.File, input[type="file"] element, or array of these. Fires FilesAdded, 
@@ -223,7 +233,7 @@ File or files to add to the queue.
 If specified, will be used as a name for the file
 
 <a name="removeFile-method-file" />
-### [removeFile(file)](/moxiecode/plupload/blob/master/src/Uploader.js#L666 "Defined at: src/Uploader.js:666") 
+### [removeFile(file)](/moxiecode/plupload/blob/master/src/Uploader.js#L672 "Defined at: src/Uploader.js:672") 
 
 Removes a specific item from the queue
 
@@ -233,7 +243,7 @@ __Arguments__
 
 
 <a name="splice-method-startlength" />
-### [splice(start, length)](/moxiecode/plupload/blob/master/src/Uploader.js#L680 "Defined at: src/Uploader.js:680") 
+### [splice(start, length)](/moxiecode/plupload/blob/master/src/Uploader.js#L686 "Defined at: src/Uploader.js:686") 
 
 Removes part of the queue and returns removed files.
 Triggers FilesRemoved and consequently QueueChanged events.
@@ -246,7 +256,7 @@ __Arguments__
 (Optional) Length of items to remove
 
 <a name="trigger-method-nameMultiple" />
-### [trigger(name, Multiple)](/moxiecode/plupload/blob/master/src/Uploader.js#L727 "Defined at: src/Uploader.js:727") 
+### [trigger(name, Multiple)](/moxiecode/plupload/blob/master/src/Uploader.js#L733 "Defined at: src/Uploader.js:733") 
 
 Dispatches the specified event name and its arguments to all listeners.
 
@@ -258,7 +268,7 @@ Event name to fire.
 arguments to pass along to the listener functions.
 
 <a name="hasEventListener-method-name" />
-### [hasEventListener(name)](/moxiecode/plupload/blob/master/src/Uploader.js#L764 "Defined at: src/Uploader.js:764") 
+### [hasEventListener(name)](/moxiecode/plupload/blob/master/src/Uploader.js#L770 "Defined at: src/Uploader.js:770") 
 
 Check whether uploader has any listeners to the specified event.
 
@@ -268,7 +278,7 @@ __Arguments__
 Event name to check for.
 
 <a name="bind-method-namefnscopepriority0" />
-### [bind(name, fn, [scope], [priority=0])](/moxiecode/plupload/blob/master/src/Uploader.js#L772 "Defined at: src/Uploader.js:772") 
+### [bind(name, fn, [scope], [priority=0])](/moxiecode/plupload/blob/master/src/Uploader.js#L778 "Defined at: src/Uploader.js:778") 
 
 Adds an event listener by name.
 
@@ -284,7 +294,7 @@ Optional scope to execute the specified function in.
 Priority of the event handler - handlers with higher priorities will be called first
 
 <a name="unbind-method-namefn" />
-### [unbind(name, fn)](/moxiecode/plupload/blob/master/src/Uploader.js#L786 "Defined at: src/Uploader.js:786") 
+### [unbind(name, fn)](/moxiecode/plupload/blob/master/src/Uploader.js#L792 "Defined at: src/Uploader.js:792") 
 
 Removes the specified event listener.
 
@@ -296,12 +306,12 @@ Name of event to remove.
 Function to remove from listener.
 
 <a name="unbindAll-method" />
-### [unbindAll()](/moxiecode/plupload/blob/master/src/Uploader.js#L794 "Defined at: src/Uploader.js:794") 
+### [unbindAll()](/moxiecode/plupload/blob/master/src/Uploader.js#L800 "Defined at: src/Uploader.js:800") 
 
 Removes all event listeners.
 
 <a name="addFileFilter-method-namecb" />
-### [addFileFilter(name, cb)](/moxiecode/plupload/blob/master/src/Uploader.js#L1209 "Defined at: src/Uploader.js:1209") `static`
+### [addFileFilter(name, cb)](/moxiecode/plupload/blob/master/src/Uploader.js#L1215 "Defined at: src/Uploader.js:1215") `static`
 
 Registers a filter that will be executed for each file added to the queue.
 If callback returns false, file will not be added.
@@ -317,7 +327,7 @@ Name of the filter by which it can be referenced in settings.filters
 Callback - the actual routine that every added file must pass
 
 <a name="predictRuntime-method-configruntimes" />
-### [predictRuntime(config, [runtimes])](/moxiecode/plupload/blob/master/src/Uploader.js#L1226 "Defined at: src/Uploader.js:1226") `static`
+### [predictRuntime(config, [runtimes])](/moxiecode/plupload/blob/master/src/Uploader.js#L1232 "Defined at: src/Uploader.js:1232") `static`
 
 A way to predict what runtime will be choosen in the current environment with the
 specified settings.
