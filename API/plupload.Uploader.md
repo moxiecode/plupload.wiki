@@ -98,24 +98,24 @@ For detailed information about each option check documentation.
 	Either comma-separated list or hash of required features that chosen runtime should absolutely possess.
 	* **[resize]** `Object`  
 	Enable resizing of images on client-side. Applies to `image/jpeg` and `image/png` only. `e.g. {width : 200, height : 200, quality : 90, crop: true}`
-	* **width** `Number`  
-	Resulting width
-	* **[height=width]** `Number`  
-	Resulting height (optional, if not supplied will default to width)
-	* **[type='image/jpeg']** `String`  
-	MIME type of the resulting image
-	* **[quality=90]** `Number`  
-	In the case of JPEG, controls the quality of resulting image
-	* **[crop='cc']** `Boolean`  
-	If not falsy, image will be cropped, by default from center
-	* **[fit=true]** `Boolean`  
-	In case of crop whether to upscale the image to fit the exact dimensions
-	* **[preserveHeaders=true]** `Boolean`  
-	Whether to preserve meta headers (on JPEGs after resize)
-	* **[resample='default']** `String`  
-	Resampling algorithm to use during resize
-	* **[multipass=true]** `Boolean`  
-	Whether to scale the image in steps (results in better quality)
+		* **width** `Number`  
+		Resulting width
+		* **[height=width]** `Number`  
+		Resulting height (optional, if not supplied will default to width)
+		* **[type='image/jpeg']** `String`  
+		MIME type of the resulting image
+		* **[quality=90]** `Number`  
+		In the case of JPEG, controls the quality of resulting image
+		* **[crop='cc']** `Boolean`  
+		If not falsy, image will be cropped, by default from center
+		* **[fit=true]** `Boolean`  
+		In case of crop whether to upscale the image to fit the exact dimensions
+		* **[preserveHeaders=true]** `Boolean`  
+		Whether to preserve meta headers (on JPEGs after resize)
+		* **[resample='default']** `String`  
+		Resampling algorithm to use during resize
+		* **[multipass=true]** `Boolean`  
+		Whether to scale the image in steps (results in better quality)
 	* **[runtimes="html5,flash,silverlight,html4"]** `String`  
 	Comma separated list of runtimes, that Plupload will try in turn, moving to the next if previous fails.
 	* **[silverlight_xap_url]** `String`  
