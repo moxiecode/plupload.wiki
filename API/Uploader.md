@@ -50,7 +50,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [Uploader(settings)](/moxiecode/plupload/blob/master/src/plupload.js#L709 "Defined at: src/plupload.js:709") 
+### [Uploader(settings)](/moxiecode/plupload/blob/master/src/plupload.js#L701 "Defined at: src/plupload.js:701") 
 
 
 
@@ -117,40 +117,40 @@ For detailed information about each option check documentation.
 ## Properties
 
 <a name="id-property" />
-### [id](/moxiecode/plupload/blob/master/src/plupload.js#L1686 "Defined at: src/plupload.js:1686") 
+### [id](/moxiecode/plupload/blob/master/src/plupload.js#L1675 "Defined at: src/plupload.js:1675") 
 
 Unique id for the Uploader instance.
 
 <a name="state-property" />
-### [state](/moxiecode/plupload/blob/master/src/plupload.js#L1695 "Defined at: src/plupload.js:1695") 
+### [state](/moxiecode/plupload/blob/master/src/plupload.js#L1684 "Defined at: src/plupload.js:1684") 
 
 Current state of the total uploading progress. This one can either be plupload.STARTED or plupload.STOPPED.
 These states are controlled by the stop/start methods. The default value is STOPPED.
 
 <a name="features-property" />
-### [features](/moxiecode/plupload/blob/master/src/plupload.js#L1704 "Defined at: src/plupload.js:1704") 
+### [features](/moxiecode/plupload/blob/master/src/plupload.js#L1693 "Defined at: src/plupload.js:1693") 
 
 Map of features that are available for the uploader runtime. Features will be filled
 before the init event is called, these features can then be used to alter the UI for the end user.
 Some of the current features that might be in this map is: dragdrop, chunks, jpgresize, pngresize.
 
 <a name="runtime-property" />
-### [runtime](/moxiecode/plupload/blob/master/src/plupload.js#L1714 "Defined at: src/plupload.js:1714") 
+### [runtime](/moxiecode/plupload/blob/master/src/plupload.js#L1703 "Defined at: src/plupload.js:1703") 
 
 Current runtime name.
 
 <a name="files-property" />
-### [files](/moxiecode/plupload/blob/master/src/plupload.js#L1722 "Defined at: src/plupload.js:1722") 
+### [files](/moxiecode/plupload/blob/master/src/plupload.js#L1711 "Defined at: src/plupload.js:1711") 
 
 Current upload queue, an array of File instances.
 
 <a name="settings-property" />
-### [settings](/moxiecode/plupload/blob/master/src/plupload.js#L1731 "Defined at: src/plupload.js:1731") 
+### [settings](/moxiecode/plupload/blob/master/src/plupload.js#L1720 "Defined at: src/plupload.js:1720") 
 
 Object with name/value settings.
 
 <a name="total-property" />
-### [total](/moxiecode/plupload/blob/master/src/plupload.js#L1739 "Defined at: src/plupload.js:1739") 
+### [total](/moxiecode/plupload/blob/master/src/plupload.js#L1728 "Defined at: src/plupload.js:1728") 
 
 Total progess information. How many files has been uploaded, total percent etc.
 
@@ -159,12 +159,12 @@ Total progess information. How many files has been uploaded, total percent etc.
 ## Methods
 
 <a name="init-method" />
-### [init()](/moxiecode/plupload/blob/master/src/plupload.js#L1748 "Defined at: src/plupload.js:1748") 
+### [init()](/moxiecode/plupload/blob/master/src/plupload.js#L1737 "Defined at: src/plupload.js:1737") 
 
 Initializes the Uploader instance and adds internal event listeners.
 
 <a name="setOption-method-optionvalue" />
-### [setOption(option, [value])](/moxiecode/plupload/blob/master/src/plupload.js#L1814 "Defined at: src/plupload.js:1814") 
+### [setOption(option, [value])](/moxiecode/plupload/blob/master/src/plupload.js#L1803 "Defined at: src/plupload.js:1803") 
 
 Set the value for the specified option(s).
 
@@ -176,7 +176,7 @@ Name of the option to change or the set of key/value pairs
 Value for the option (is ignored, if first argument is object)
 
 <a name="getOption-method-option" />
-### [getOption([option])](/moxiecode/plupload/blob/master/src/plupload.js#L1826 "Defined at: src/plupload.js:1826") 
+### [getOption([option])](/moxiecode/plupload/blob/master/src/plupload.js#L1815 "Defined at: src/plupload.js:1815") 
 
 Get the value for the specified option or the whole configuration, if not specified.
 
@@ -186,23 +186,23 @@ __Arguments__
 Name of the option to get
 
 <a name="refresh-method" />
-### [refresh()](/moxiecode/plupload/blob/master/src/plupload.js#L1841 "Defined at: src/plupload.js:1841") 
+### [refresh()](/moxiecode/plupload/blob/master/src/plupload.js#L1830 "Defined at: src/plupload.js:1830") 
 
 Refreshes the upload instance by dispatching out a refresh event to all runtimes.
 This would for example reposition flash/silverlight shims on the page.
 
 <a name="start-method" />
-### [start()](/moxiecode/plupload/blob/master/src/plupload.js#L1856 "Defined at: src/plupload.js:1856") 
+### [start()](/moxiecode/plupload/blob/master/src/plupload.js#L1845 "Defined at: src/plupload.js:1845") 
 
 Starts uploading the queued files.
 
 <a name="stop-method" />
-### [stop()](/moxiecode/plupload/blob/master/src/plupload.js#L1870 "Defined at: src/plupload.js:1870") 
+### [stop()](/moxiecode/plupload/blob/master/src/plupload.js#L1859 "Defined at: src/plupload.js:1859") 
 
 Stops the upload of the queued files.
 
 <a name="disableBrowse-method-disable" />
-### [disableBrowse(disable)](/moxiecode/plupload/blob/master/src/plupload.js#L1884 "Defined at: src/plupload.js:1884") 
+### [disableBrowse(disable)](/moxiecode/plupload/blob/master/src/plupload.js#L1873 "Defined at: src/plupload.js:1873") 
 
 Disables/enables browse button on request.
 
@@ -212,7 +212,7 @@ __Arguments__
 Whether to disable or enable (default: true)
 
 <a name="getFile-method-id" />
-### [getFile(id)](/moxiecode/plupload/blob/master/src/plupload.js#L1902 "Defined at: src/plupload.js:1902") 
+### [getFile(id)](/moxiecode/plupload/blob/master/src/plupload.js#L1891 "Defined at: src/plupload.js:1891") 
 
 Returns the specified file object by id.
 
@@ -222,7 +222,7 @@ __Arguments__
 File id to look for.
 
 <a name="addFile-method-filefileName" />
-### [addFile(file, [fileName])](/moxiecode/plupload/blob/master/src/plupload.js#L1918 "Defined at: src/plupload.js:1918") 
+### [addFile(file, [fileName])](/moxiecode/plupload/blob/master/src/plupload.js#L1907 "Defined at: src/plupload.js:1907") 
 
 Adds file to the queue programmatically. Can be native file, instance of Plupload.File,
 instance of mOxie.File, input[type="file"] element, or array of these. Fires FilesAdded, 
@@ -236,7 +236,7 @@ File or files to add to the queue.
 If specified, will be used as a name for the file
 
 <a name="removeFile-method-file" />
-### [removeFile(file)](/moxiecode/plupload/blob/master/src/plupload.js#L2024 "Defined at: src/plupload.js:2024") 
+### [removeFile(file)](/moxiecode/plupload/blob/master/src/plupload.js#L2013 "Defined at: src/plupload.js:2013") 
 
 Removes a specific file.
 
@@ -246,7 +246,7 @@ __Arguments__
 File to remove from queue.
 
 <a name="splice-method-startlength" />
-### [splice(start, length)](/moxiecode/plupload/blob/master/src/plupload.js#L2040 "Defined at: src/plupload.js:2040") 
+### [splice(start, length)](/moxiecode/plupload/blob/master/src/plupload.js#L2029 "Defined at: src/plupload.js:2029") 
 
 Removes part of the queue and returns the files removed. This will also trigger the FilesRemoved and QueueChanged events.
 
@@ -258,7 +258,7 @@ __Arguments__
 (Optional) Lengh of items to remove.
 
 <a name="trigger-method-nameMultiple" />
-### [trigger(name, Multiple)](/moxiecode/plupload/blob/master/src/plupload.js#L2081 "Defined at: src/plupload.js:2081") 
+### [trigger(name, Multiple)](/moxiecode/plupload/blob/master/src/plupload.js#L2070 "Defined at: src/plupload.js:2070") 
 
 Dispatches the specified event name and its arguments to all listeners.
 
@@ -270,7 +270,7 @@ Event name to fire.
 arguments to pass along to the listener functions.
 
 <a name="hasEventListener-method-name" />
-### [hasEventListener(name)](/moxiecode/plupload/blob/master/src/plupload.js#L2116 "Defined at: src/plupload.js:2116") 
+### [hasEventListener(name)](/moxiecode/plupload/blob/master/src/plupload.js#L2105 "Defined at: src/plupload.js:2105") 
 
 Check whether uploader has any listeners to the specified event.
 
@@ -280,7 +280,7 @@ __Arguments__
 Event name to check for.
 
 <a name="bind-method-namefnscopepriority0" />
-### [bind(name, fn, [scope], [priority=0])](/moxiecode/plupload/blob/master/src/plupload.js#L2124 "Defined at: src/plupload.js:2124") 
+### [bind(name, fn, [scope], [priority=0])](/moxiecode/plupload/blob/master/src/plupload.js#L2113 "Defined at: src/plupload.js:2113") 
 
 Adds an event listener by name.
 
@@ -296,7 +296,7 @@ Optional scope to execute the specified function in.
 Priority of the event handler - handlers with higher priorities will be called first
 
 <a name="unbind-method-namefn" />
-### [unbind(name, fn)](/moxiecode/plupload/blob/master/src/plupload.js#L2138 "Defined at: src/plupload.js:2138") 
+### [unbind(name, fn)](/moxiecode/plupload/blob/master/src/plupload.js#L2127 "Defined at: src/plupload.js:2127") 
 
 Removes the specified event listener.
 
@@ -308,12 +308,12 @@ Name of event to remove.
 Function to remove from listener.
 
 <a name="unbindAll-method" />
-### [unbindAll()](/moxiecode/plupload/blob/master/src/plupload.js#L2146 "Defined at: src/plupload.js:2146") 
+### [unbindAll()](/moxiecode/plupload/blob/master/src/plupload.js#L2135 "Defined at: src/plupload.js:2135") 
 
 Removes all event listeners.
 
 <a name="destroy-method" />
-### [destroy()](/moxiecode/plupload/blob/master/src/plupload.js#L2153 "Defined at: src/plupload.js:2153") 
+### [destroy()](/moxiecode/plupload/blob/master/src/plupload.js#L2142 "Defined at: src/plupload.js:2142") 
 
 Destroys Plupload instance and cleans after itself.
 
