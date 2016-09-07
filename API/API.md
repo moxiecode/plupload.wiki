@@ -1,6 +1,5 @@
 ### Table of Contents
 * [[Plupload|Plupload]]
-* [[Utils|Utils]]
 * [[Uploader|Uploader]]
 * [[File|File]]
 * [[QueueProgress|QueueProgress]]
