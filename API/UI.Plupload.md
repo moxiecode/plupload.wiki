@@ -176,28 +176,33 @@ __Example__
 
 <a name="start-method" />
 ### [start()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L663 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:663") 
+##### 
 
-##### Start upload. Triggers `start` event.
+Start upload. Triggers `start` event.
 
 <a name="stop-method" />
 ### [stop()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L673 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:673") 
+##### 
 
-##### Stop upload. Triggers `stop` event.
+Stop upload. Triggers `stop` event.
 
 <a name="enable-method" />
 ### [enable()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L683 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:683") 
+##### 
 
-##### Enable browse button.
+Enable browse button.
 
 <a name="disable-method" />
 ### [disable()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L694 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:694") 
+##### 
 
-##### Disable browse button.
+Disable browse button.
 
 <a name="getFile-method-id" />
 ### [getFile(id)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L705 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:705") 
+##### 
 
-##### Retrieve file by its unique id.
+Retrieve file by its unique id.
 
 __Arguments__
 
@@ -206,13 +211,15 @@ Unique id of the file
 
 <a name="getFiles-method" />
 ### [getFiles()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L723 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:723") 
+##### 
 
-##### Return array of files currently in the queue.
+Return array of files currently in the queue.
 
 <a name="removeFile-method-file" />
 ### [removeFile(file)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L734 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:734") 
+##### 
 
-##### Remove the file from the queue.
+Remove the file from the queue.
 
 __Arguments__
 
@@ -221,26 +228,30 @@ File to remove, might be specified directly or by its unique id
 
 <a name="clearQueue-method" />
 ### [clearQueue()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L748 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:748") 
+##### 
 
-##### Clear the file queue.
+Clear the file queue.
 
 <a name="getUploader-method" />
 ### [getUploader()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L758 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:758") 
+##### 
 
-##### Retrieve internal plupload.Uploader object (usually not required).
+Retrieve internal plupload.Uploader object (usually not required).
 
 <a name="refresh-method" />
 ### [refresh()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L769 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:769") 
+##### 
 
-##### Trigger refresh procedure, specifically browse_button re-measure and re-position operations.
+Trigger refresh procedure, specifically browse_button re-measure and re-position operations.
 Might get handy, when UI Widget is placed within the popup, that is constantly hidden and shown
 again - without calling this method after each show operation, dialog trigger might get displaced
 and disfunctional.
 
 <a name="notify-method-typemessage" />
 ### [notify(type, message)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L782 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:782") 
+##### 
 
-##### Display a message in notification area.
+Display a message in notification area.
 
 __Arguments__
 
@@ -251,16 +262,18 @@ The text message to display.
 
 <a name="destroy-method" />
 ### [destroy()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L812 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:812") 
+##### 
 
-##### Destroy the widget, the uploader, free associated resources and bring back original html.
+Destroy the widget, the uploader, free associated resources and bring back original html.
 
 
 <a name="events" />
 ## Events
 <a name="ready-event" />
 ### ready
+##### 
 
-##### Dispatched when the widget is initialized and ready.
+Dispatched when the widget is initialized and ready.
 
 __Arguments__
 
@@ -269,8 +282,9 @@ Uploader instance sending the event.
 
 <a name="selected-event" />
 ### selected
+##### 
 
-##### Dispatched when file dialog is closed.
+Dispatched when file dialog is closed.
 
 __Arguments__
 
@@ -281,8 +295,9 @@ Array of selected files represented by plupload.File objects
 
 <a name="removed-event" />
 ### removed
+##### 
 
-##### Dispatched when file dialog is closed.
+Dispatched when file dialog is closed.
 
 __Arguments__
 
@@ -293,8 +308,9 @@ Array of removed files represented by plupload.File objects
 
 <a name="started-event" />
 ### started
+##### 
 
-##### Dispatched when upload is started.
+Dispatched when upload is started.
 
 __Arguments__
 
@@ -303,8 +319,9 @@ Uploader instance sending the event.
 
 <a name="stopped-event" />
 ### stopped
+##### 
 
-##### Dispatched when upload is stopped.
+Dispatched when upload is stopped.
 
 __Arguments__
 
@@ -313,8 +330,9 @@ Uploader instance sending the event.
 
 <a name="progress-event" />
 ### progress
+##### 
 
-##### Dispatched during the upload process.
+Dispatched during the upload process.
 
 __Arguments__
 
@@ -331,8 +349,9 @@ Number of percentage uploaded of the file.
 
 <a name="uploaded-event" />
 ### uploaded
+##### 
 
-##### Dispatched when file is uploaded.
+Dispatched when file is uploaded.
 
 __Arguments__
 
@@ -345,8 +364,9 @@ Status constant matching the plupload states QUEUED, UPLOADING, FAILED, DONE.
 
 <a name="complete-event" />
 ### complete
+##### 
 
-##### Dispatched when upload of the whole queue is complete.
+Dispatched when upload of the whole queue is complete.
 
 __Arguments__
 
@@ -357,8 +377,9 @@ Array of uploaded files represented by plupload.File objects
 
 <a name="viewchanged-event" />
 ### viewchanged
+##### 
 
-##### Dispatched when the view is changed, e.g. from `list` to `thumbs` or vice versa.
+Dispatched when the view is changed, e.g. from `list` to `thumbs` or vice versa.
 
 __Arguments__
 
@@ -369,8 +390,9 @@ Current view type.
 
 <a name="error-event" />
 ### error
+##### 
 
-##### Dispatched when error of some kind is detected.
+Dispatched when error of some kind is detected.
 
 __Arguments__
 

@@ -25,39 +25,46 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 <a name="id-property" />
 ### [id](/moxiecode/plupload/blob/master/src/File.js#L33 "Defined at: src/File.js:33") 
+##### *(depricated)*
 
-##### *(depricated)*For backward compatibility
+For backward compatibility
 
 <a name="uid-property" />
 ### [uid](/moxiecode/plupload/blob/master/src/File.js#L42 "Defined at: src/File.js:42") 
+##### 
 
-##### Unique identifier
+Unique identifier
 
 <a name="name-property" />
 ### [name](/moxiecode/plupload/blob/master/src/File.js#L50 "Defined at: src/File.js:50") 
+##### 
 
-##### When send_file_name is set to true, will be sent with the request as `name` param.
+When send_file_name is set to true, will be sent with the request as `name` param.
 Can be used on server-side to override original file name.
 
 <a name="target_name-property" />
 ### [target_name](/moxiecode/plupload/blob/master/src/File.js#L59 "Defined at: src/File.js:59") 
-
 ##### *(depricated: use name)*
+
+
 
 <a name="type-property" />
 ### [type](/moxiecode/plupload/blob/master/src/File.js#L66 "Defined at: src/File.js:66") 
+##### 
 
-##### File type, `e.g image/jpeg`
+File type, `e.g image/jpeg`
 
 <a name="size-property" />
 ### [size](/moxiecode/plupload/blob/master/src/File.js#L74 "Defined at: src/File.js:74") 
+##### 
 
-##### File size in bytes (may change after client-side manupilation).
+File size in bytes (may change after client-side manupilation).
 
 <a name="origSize-property" />
 ### [origSize](/moxiecode/plupload/blob/master/src/File.js#L82 "Defined at: src/File.js:82") 
+##### 
 
-##### Original file size in bytes.
+Original file size in bytes.
 
 
 <a name="methods" />
@@ -65,13 +72,15 @@ Can be used on server-side to override original file name.
 
 <a name="getSource-method" />
 ### [getSource()](/moxiecode/plupload/blob/master/src/File.js#L107 "Defined at: src/File.js:107") 
+##### 
 
-##### Get the file for which this File is responsible
+Get the file for which this File is responsible
 
 <a name="getNative-method" />
 ### [getNative()](/moxiecode/plupload/blob/master/src/File.js#L117 "Defined at: src/File.js:117") 
+##### *(depricated)*
 
-##### *(depricated)*Returns file representation of the current runtime. For HTML5 runtime
+Returns file representation of the current runtime. For HTML5 runtime
 this is going to be native browser File object
 (for backward compatibility)
 
