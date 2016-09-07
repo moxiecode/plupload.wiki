@@ -5,7 +5,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [plupload/FileInput(options)](/moxiecode/plupload/blob/master/src/plupload.js#L660 "Defined at: src/plupload.js:660") 
+### [plupload.FileInput(options)](/moxiecode/plupload/blob/master/src/plupload.js#L661 "Defined at: src/plupload.js:661") 
 
 Provides a convenient way to create cross-browser file-picker. Generates file selection dialog on click,
 converts selected files to _File_ objects, to be used in conjunction with _Image_, preloaded in memory

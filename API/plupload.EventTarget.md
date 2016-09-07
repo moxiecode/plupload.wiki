@@ -5,7 +5,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [plupload/EventTarget()](/moxiecode/plupload/blob/master/src/plupload.js#L639 "Defined at: src/plupload.js:639") 
+### [plupload.EventTarget()](/moxiecode/plupload/blob/master/src/plupload.js#L638 "Defined at: src/plupload.js:638") 
 
 Parent object for all event dispatching components and objects
 

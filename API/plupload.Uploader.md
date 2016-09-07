@@ -161,12 +161,12 @@ Total progess information. How many files has been uploaded, total percent etc.
 ## Methods
 
 <a name="init-method" />
-### [init()](/moxiecode/plupload/blob/master/src/Uploader.js#L346 "Defined at: src/Uploader.js:346") 
+### [init()](/moxiecode/plupload/blob/master/src/Uploader.js#L345 "Defined at: src/Uploader.js:345") 
 
 Initializes the Uploader instance and adds internal event listeners.
 
 <a name="setOption-method-optionvalue" />
-### [setOption(option, [value])](/moxiecode/plupload/blob/master/src/Uploader.js#L424 "Defined at: src/Uploader.js:424") 
+### [setOption(option, [value])](/moxiecode/plupload/blob/master/src/Uploader.js#L423 "Defined at: src/Uploader.js:423") 
 
 Set the value for the specified option(s).
 
@@ -178,18 +178,18 @@ Name of the option to change or the set of key/value pairs
 Value for the option (is ignored, if first argument is object)
 
 <a name="refresh-method" />
-### [refresh()](/moxiecode/plupload/blob/master/src/Uploader.js#L467 "Defined at: src/Uploader.js:467") 
+### [refresh()](/moxiecode/plupload/blob/master/src/Uploader.js#L466 "Defined at: src/Uploader.js:466") 
 
 Refreshes the upload instance by dispatching out a refresh event to all runtimes.
 This would for example reposition flash/silverlight shims on the page.
 
 <a name="stop-method" />
-### [stop()](/moxiecode/plupload/blob/master/src/Uploader.js#L489 "Defined at: src/Uploader.js:489") 
+### [stop()](/moxiecode/plupload/blob/master/src/Uploader.js#L488 "Defined at: src/Uploader.js:488") 
 
 Stops the upload of the queued files.
 
 <a name="disableBrowse-method-disable" />
-### [disableBrowse(disable)](/moxiecode/plupload/blob/master/src/Uploader.js#L503 "Defined at: src/Uploader.js:503") 
+### [disableBrowse(disable)](/moxiecode/plupload/blob/master/src/Uploader.js#L502 "Defined at: src/Uploader.js:502") 
 
 Disables/enables browse button on request.
 
@@ -199,7 +199,7 @@ __Arguments__
 Whether to disable or enable (default: true)
 
 <a name="getFile-method-id" />
-### [getFile(id)](/moxiecode/plupload/blob/master/src/Uploader.js#L521 "Defined at: src/Uploader.js:521") 
+### [getFile(id)](/moxiecode/plupload/blob/master/src/Uploader.js#L520 "Defined at: src/Uploader.js:520") 
 
 Returns the specified FileUploader object by id
 
@@ -209,7 +209,7 @@ __Arguments__
 FileUploader id to look for
 
 <a name="addFile-method-filefileName" />
-### [addFile(file, [fileName])](/moxiecode/plupload/blob/master/src/Uploader.js#L533 "Defined at: src/Uploader.js:533") 
+### [addFile(file, [fileName])](/moxiecode/plupload/blob/master/src/Uploader.js#L532 "Defined at: src/Uploader.js:532") 
 
 Adds file to the queue programmatically. Can be native file, instance of Plupload.File,
 instance of mOxie.File, input[type="file"] element, or array of these. Fires FilesAdded, 
@@ -223,7 +223,7 @@ File or files to add to the queue.
 If specified, will be used as a name for the file
 
 <a name="removeFile-method-file" />
-### [removeFile(file)](/moxiecode/plupload/blob/master/src/Uploader.js#L667 "Defined at: src/Uploader.js:667") 
+### [removeFile(file)](/moxiecode/plupload/blob/master/src/Uploader.js#L666 "Defined at: src/Uploader.js:666") 
 
 Removes a specific item from the queue
 
@@ -233,7 +233,7 @@ __Arguments__
 
 
 <a name="splice-method-startlength" />
-### [splice(start, length)](/moxiecode/plupload/blob/master/src/Uploader.js#L681 "Defined at: src/Uploader.js:681") 
+### [splice(start, length)](/moxiecode/plupload/blob/master/src/Uploader.js#L680 "Defined at: src/Uploader.js:680") 
 
 Removes part of the queue and returns removed files.
 Triggers FilesRemoved and consequently QueueChanged events.
@@ -246,7 +246,7 @@ __Arguments__
 (Optional) Length of items to remove
 
 <a name="trigger-method-nameMultiple" />
-### [trigger(name, Multiple)](/moxiecode/plupload/blob/master/src/Uploader.js#L728 "Defined at: src/Uploader.js:728") 
+### [trigger(name, Multiple)](/moxiecode/plupload/blob/master/src/Uploader.js#L727 "Defined at: src/Uploader.js:727") 
 
 Dispatches the specified event name and its arguments to all listeners.
 
@@ -258,7 +258,7 @@ Event name to fire.
 arguments to pass along to the listener functions.
 
 <a name="hasEventListener-method-name" />
-### [hasEventListener(name)](/moxiecode/plupload/blob/master/src/Uploader.js#L765 "Defined at: src/Uploader.js:765") 
+### [hasEventListener(name)](/moxiecode/plupload/blob/master/src/Uploader.js#L764 "Defined at: src/Uploader.js:764") 
 
 Check whether uploader has any listeners to the specified event.
 
@@ -268,7 +268,7 @@ __Arguments__
 Event name to check for.
 
 <a name="bind-method-namefnscopepriority0" />
-### [bind(name, fn, [scope], [priority=0])](/moxiecode/plupload/blob/master/src/Uploader.js#L773 "Defined at: src/Uploader.js:773") 
+### [bind(name, fn, [scope], [priority=0])](/moxiecode/plupload/blob/master/src/Uploader.js#L772 "Defined at: src/Uploader.js:772") 
 
 Adds an event listener by name.
 
@@ -284,7 +284,7 @@ Optional scope to execute the specified function in.
 Priority of the event handler - handlers with higher priorities will be called first
 
 <a name="unbind-method-namefn" />
-### [unbind(name, fn)](/moxiecode/plupload/blob/master/src/Uploader.js#L787 "Defined at: src/Uploader.js:787") 
+### [unbind(name, fn)](/moxiecode/plupload/blob/master/src/Uploader.js#L786 "Defined at: src/Uploader.js:786") 
 
 Removes the specified event listener.
 
@@ -296,12 +296,12 @@ Name of event to remove.
 Function to remove from listener.
 
 <a name="unbindAll-method" />
-### [unbindAll()](/moxiecode/plupload/blob/master/src/Uploader.js#L795 "Defined at: src/Uploader.js:795") 
+### [unbindAll()](/moxiecode/plupload/blob/master/src/Uploader.js#L794 "Defined at: src/Uploader.js:794") 
 
 Removes all event listeners.
 
 <a name="addFileFilter-method-namecb" />
-### [addFileFilter(name, cb)](/moxiecode/plupload/blob/master/src/Uploader.js#L1210 "Defined at: src/Uploader.js:1210") `static`
+### [addFileFilter(name, cb)](/moxiecode/plupload/blob/master/src/Uploader.js#L1209 "Defined at: src/Uploader.js:1209") `static`
 
 Registers a filter that will be executed for each file added to the queue.
 If callback returns false, file will not be added.
@@ -317,7 +317,7 @@ Name of the filter by which it can be referenced in settings.filters
 Callback - the actual routine that every added file must pass
 
 <a name="predictRuntime-method-configruntimes" />
-### [predictRuntime(config, [runtimes])](/moxiecode/plupload/blob/master/src/Uploader.js#L1227 "Defined at: src/Uploader.js:1227") `static`
+### [predictRuntime(config, [runtimes])](/moxiecode/plupload/blob/master/src/Uploader.js#L1226 "Defined at: src/Uploader.js:1226") `static`
 
 A way to predict what runtime will be choosen in the current environment with the
 specified settings.
