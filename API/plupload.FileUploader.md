@@ -3,8 +3,8 @@ _**Important!** This page is auto-generated from the comments in the source file
 ### Table of Contents
 * [Constructor](#Constructor-method)
 * [Properties](#properties)
-	* [uid](#uid-property) 
-	* [name](#name-property) 
+	* [uid](#uid-property)  
+	* [name](#name-property)  
 
 ## Constructor
 <a name="Constructor-method" />
@@ -18,12 +18,12 @@ _**Important!** This page is auto-generated from the comments in the source file
 <a name="uid-property" />
 ### [uid](/moxiecode/plupload/blob/master/src/FileUploader.js#L47 "Defined at: src/FileUploader.js:47") 
 
-Unique identifier
+##### Unique identifier
 
 <a name="name-property" />
 ### [name](/moxiecode/plupload/blob/master/src/FileUploader.js#L55 "Defined at: src/FileUploader.js:55") 
 
-When send_file_name is set to true, will be sent with the request as `name` param. 
+##### When send_file_name is set to true, will be sent with the request as `name` param. 
             Can be used on server-side to override original file name.
 
 
