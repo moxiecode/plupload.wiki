@@ -43,29 +43,66 @@ var uploader = new plupload.Uploader({
 });
 ```
 
-Plupload will take the larger side of the image and decrease it to fit the specified dimensions. The other side will be resized proportionally.
+Plupload will take the larger side of the image and resize it to fit the specified dimensions. The other side will be resized proportionally. Bot downscaling and upscaling is supported.
 
 It is worth to mention that having `resize` option in configuration doesn't mean that Plupload will be constrained to images only (there's another option for that). It simply means that if Plupload will encounter an image in the queue it will try to process it prior to uploading (if it meets the [requirements](#limitations)), according to the specified settings. All other file types will be uploaded as usual.
 
-### Crop to exact dimensions
+### Crop
 <a name="crop" />
 
-By default image will be resized proportionally, using the larger side as maximum. If you want to crop an image to fit the exact dimensions, you need to set the `crop` sub-option to _true_ (default `false`):
+If proportional resizing is not what you are looking for and you'd rather simply cut out the portion of the image, try another sub-option - `crop`. Being a mixed variable, by default it is set to `false`, which means that crop is disabled. If all you want is - cut out the rectangle of the specific size right from the center of the image, simply set it to `true`. However we support targeted cropping, which means that you can specify the exact corner to cut the rectangle from, either by supplying one of the supported constants, like `LEFT_TOP`  or their short versions using only initials - `LT`. Here is the list of supported constants and their short equivalents to cut the portion from:
+
+* **LEFT_TOP** or **LT** - left top corner
+* **CENTER_TOP** or **CT** - the center of the top side
+* **RIGHT_TOP** or **RT** - right top corner
+* **RIGHT_CENTER** or **RC** - the center of the right side
+* **RIGHT_BOTTOM** or **RB** - right bottom corner
+* **CENTER_BOTTOM** or **CB** - the center of the bottom side
+* **LEFT_BOTTOM** or **LB** - left bottom corner
+* **LEFT_CENTER** or **LC** - the center of the left side
+* **CENTER_CENTER** or **CC** - the center (default)
+
+So the following piece of code for example will crop 100x100 rectangle from top left corner of the image.
 
 ```javascript
-resize: {
-	width: 100,
-	height: 100,
-	crop: true
-}
+var uploader = new plupload.Uploader({
+	...
+	resize: {
+		width: 100,
+		height: 100,
+		crop: 'LEFT_TOP'
+	}
+});
 ```
 
-Configuration like this will make sure that image will be center-cropped to 100x100 before it is actually uploaded. 
+Important thing to take into account is that the portion will be cropped out *without* any scaling! This is important because previous versions of Plupload cropped and scaled to fit simultaneously. We decided to separate these features and fitting functionality now has a [standalone sub-option](#crop-and-fit) - `fit`.
+
+
+### Crop and Fit
+<a name="crop-and-fit" />
+
+Fitting functionality obviously has no sense without Crop operation. Without Crop operation there is nothing to fit. So by itself `fit` sub-option, which by default is set to `false`, doesn't do anything. It works together with `crop`, that should be enabled [one way or another](#crop).
+
+On its own `crop` doesn't scales the portion of the images that it cuts out, which is useful in some cases, but it's completely inapplicable when ones goal is to get a miniature of the given image that fits particular dimensions. For example a 100 by 100 thumbnail. That's when the `fit` sub-option comes into play. You simply need to set it to `true`.
+
+So this is how you crop 100x100 thumb of the given image:
+
+```javascript
+var uploader = new plupload.Uploader({
+	...
+	resize: {
+		width: 100,
+		height: 100,
+		crop: true, // will make a center-oriented crop by default
+		fit: true
+	}
+});
+```
 
 ### Decrease quality `JPEGs only`
 <a name="drop-quality" />
 
-`quality` sub-option can be used with other resizing options or without them, since sometimes it might be required to decrease the images size without changing its dimensions. Hence it can be:
+`quality` sub-option can be used with other resizing options or without them, since sometimes it might be required to decrease the size of the image without changing its dimensions. Hence it can be:
 
 ```javascript
 resize: {
@@ -84,12 +121,12 @@ resize: {
 }
 ```
 
-It is worth to mention once more that this is applicable only to JPEGs, since PNG is lossless format and doesn't understand quality gradations.
+It is worth to mention once more that this is applicable only to JPEGs, since PNG is lossless format and simply ignores quality gradations.
 
 ### Strip meta headers `JPEGs only`
 <a name="strip-headers" />
 
-It is normal for JPEGs to have meta headers inside: _Exif_, _Gps_, _IPTC_, etc. Usually you would want them to survive the resizing operation and that's what happens by default. But when you do not care about _exif_ and such and all you need is the smallest possible file size, you might want them to be removed:
+It is normal for JPEGs to have meta headers inside: _Exif_, _Gps_, _IPTC_, etc. Usually you would want them to survive resizing operation and that's what happens by default. But when you do not care about _Exif_ and such and all you need is the smallest possible file size, you might want them to get stripped and here how you do it:
 
 ```javascript
 resize: {
