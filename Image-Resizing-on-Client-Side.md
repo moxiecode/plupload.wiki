@@ -2,7 +2,10 @@
 * [Intro](#intro)
 * [Options](#options)
 * [Enable image resizing](#enable-resizing)
-* [Crop to exact dimensions](#crop)
+* [Crop](#crop)
+* [Crop and Fit](#crop-and-fit)
+* [Resampling](#resample)
+* [Gradual resizing](#multipass)
 * [Decrease quality](#drop-quality) `JPEGs only`
 * [Strip meta headers](#strip-headers) `JPEGs only`
 * [Limitations](#limitations)
@@ -23,9 +26,14 @@ Lets build up on [the code](https://gist.github.com/jayarjo/5836202#file-getting
 
 * `width` - if image is wider, it will be resized (if not specified, original image width will be used).
 * `height` - if image is higher, it will be resized (if not specified original image height will be used).
-* `crop` - whether to crop the image to the exact dimensions, rather than resize proportionally (default `false`).
+* `crop` - whether to crop the portion of the image specified by width and height, instead of resizing (default `false`).
+* `fit` - controls whether the cropped portion should be scaled to fit the specified dimensions or not (default `false`).
+* `resample` - what resampling algorithm to use during resize; currently only bilinear resampling is supported (default `default`, which means that no resampling will happen)
+* `multipass` - whether to use gradual resizing or do it in one step (default `true` - better quality, but slower)
+* `type` - the MIME type of the resulting image (default `image/jpeg`)
 * `quality` - quality of resulting JPEG (PNGs are not affected) (default `90`).
 * `preserve_headers` - whether to preserve JPEG meta headers (PNGs are not affected), e.g.: _Exif_, _Gps_, _IPTC_, etc (default `true`).
+
 
 ### Enable resizing
 <a name="enable-resizing" />
@@ -50,7 +58,7 @@ It is worth to mention that having `resize` option in configuration doesn't mean
 ### Crop
 <a name="crop" />
 
-If proportional resizing is not what you are looking for and you'd rather simply cut out the portion of the image, try another sub-option - `crop`. Being a mixed variable, by default it is set to `false`, which means that crop is disabled. If all you want is - cut out the rectangle of the specific size right from the center of the image, simply set it to `true`. However we support targeted cropping, which means that you can specify the exact corner to cut the rectangle from, either by supplying one of the supported constants, like `LEFT_TOP`  or their short versions using only initials - `LT`. Here is the list of supported constants and their short equivalents to cut the portion from:
+If proportional resizing is not what you are looking for and you'd rather simply cut out the portion of the image, try another sub-option - `crop`. Being a mixed variable, by default it is set to `false`, which means that crop is disabled. If all you want is - cut out the rectangle of the specific size right from the center of the image, simply set it to `true`. However we support targeted cropping, which means that you can specify the exact corner to cut the rectangle from, either by supplying one of the supported constants, like `LEFT_TOP`  or their short versions using only initials - `LT`. Here is the list of supported constants and their short equivalents:
 
 * **LEFT_TOP** or **LT** - left top corner
 * **CENTER_TOP** or **CT** - the center of the top side
@@ -62,7 +70,7 @@ If proportional resizing is not what you are looking for and you'd rather simply
 * **LEFT_CENTER** or **LC** - the center of the left side
 * **CENTER_CENTER** or **CC** - the center (default)
 
-So the following piece of code for example will crop 100x100 rectangle from top left corner of the image.
+So the following piece of code for example will crop 100x100 rectangle from the top left corner of the image.
 
 ```javascript
 var uploader = new plupload.Uploader({
@@ -75,7 +83,7 @@ var uploader = new plupload.Uploader({
 });
 ```
 
-Important thing to take into account is that the portion will be cropped out *without* any scaling! This is important because previous versions of Plupload cropped and scaled to fit simultaneously. We decided to separate these features and fitting functionality now has a [standalone sub-option](#crop-and-fit) - `fit`.
+Important point to take into account is that the portion will be cropped out *without* any scaling! This is important because previous versions of Plupload cropped and scaled to fit simultaneously. We decided to separate these features and fitting functionality now has a [standalone sub-option](#crop-and-fit) - `fit`.
 
 
 ### Crop and Fit
@@ -83,7 +91,7 @@ Important thing to take into account is that the portion will be cropped out *wi
 
 Fitting functionality obviously has no sense without Crop operation. Without Crop operation there is nothing to fit. So by itself `fit` sub-option, which by default is set to `false`, doesn't do anything. It works together with `crop`, that should be enabled [one way or another](#crop).
 
-On its own `crop` doesn't scales the portion of the images that it cuts out, which is useful in some cases, but it's completely inapplicable when ones goal is to get a miniature of the given image that fits particular dimensions. For example a 100 by 100 thumbnail. That's when the `fit` sub-option comes into play. You simply need to set it to `true`.
+On its own `crop` doesn't do any scaling on the portion of the image that it cuts out. And this is useful in some cases, but it's completely inapplicable when the real goal is to acquire miniature of the given image and fit it into specific dimensions. In other words lets say we want a 100 by 100 thumbnail. That's when the `fit` sub-option comes into play. You simply need to set it to `true`.
 
 So this is how you crop 100x100 thumb of the given image:
 
@@ -98,6 +106,33 @@ var uploader = new plupload.Uploader({
 	}
 });
 ```
+
+### Resampling
+<a name="resample" />
+
+Almost all technologies that Plupload depends on use Nearest Neighbour algorithm for their image resizing operations. This might be ok for majority of generic tasks, like generation of thumbs for example, where quality doesn't matter. But there are cases when quality matters or better to say - cases when its absence becomes too noticeable, like for example resizing of the image with lots of tiny details.
+
+Plupload supports *bilinear* resampling. Here is how you enable it:
+
+```javascript
+var uploader = new plupload.Uploader({
+	...
+	resize: {
+		width: 100,
+		height: 100,
+		resample: 'bilinear'
+	}
+});
+```
+
+We've left a room for more resampling algorithms, by not making `resample` option boolean.
+
+### Gradual Resizing
+<a name="multipass" />
+
+Resizing is by its nature destructive operation. Downscaling the image requires to throw some pixels away and upscaling - just opposite - coming up with non-existent pixels and addiing them to the image. Results of this fraud (basically) go more or less unnoticeable when original and resulting images are comparable in size, but as the scaling factor increases, defects become more and more obvious. Our solution to this is gradual resizing, or incremental - whatever you choose to call it. Despite of fancy name, the idea is simple - if dimensions of the original image and resulting one differ dramatically, we are going to resize it in steps and fill the gaps in pixels gradually. If resampling is enabled, we will do this even more precisely.
+
+If you do not care or want the result as fast as possible, you can simply set `multipass` option to `false`.
 
 ### Decrease quality `JPEGs only`
 <a name="drop-quality" />
