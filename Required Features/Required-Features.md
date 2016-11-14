@@ -7,7 +7,7 @@ Plupload has a number of options that are supported in one runtime, but aren't -
 ### Operational Modes
 
 Currently there are two operational modes: _browser_ and _client_. HTML runtimes (_HTML5_ and _HTML4_) operate in _browser_ mode only, so additional mode is only for third party shims - _Flash_ and _Silverlight_.
-			
+
 The whole necessity of introducing additional operational mode arose from the fact that features may be or may not be supported, depending on the way you initialize the runtime. In the table
 
 <table>
@@ -21,7 +21,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     </tr>
   </thead>
   <tbody>
-    
+
     <tr>
       <th>Capability</th>
       <td width="40"><sup>browser</sup></td>
@@ -36,7 +36,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         <strong>
           access_binary
         </strong> <br />
-        <em>
+         <em style="font-size: 0.7em;">
         provide access to raw binary data of the file </em>
       </td>
       <td width="40"><span style="color: #006600;">✔</span></td>
@@ -49,7 +49,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     <tr>
       <td>
         <strong>
-          access_image_binary
+          access&#95;image&#95;binary
         </strong><br />
         <em style="font-size: 0.7em;">
           provide access to raw binary data of the image
@@ -96,7 +96,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     <tr>
       <td>
         <strong>
-          drag_and_drop
+          drag&#95;and&#95;drop
         </strong><br />
         <em style="font-size: 0.7em;">
           accept files dragged and dropped from the desktop
@@ -112,7 +112,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     <tr>
       <td>
         <strong>
-          filter_by_extension
+          filter&#95;by&#95;extension
         </strong><br />
         <em style="font-size: 0.7em;">
           filter files in selection dialog by their extensions
@@ -144,7 +144,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     <tr>
       <td>
         <strong>
-          report_upload_progress
+          report&#95;upload&#95;progress
         </strong><br />
         <em style="font-size: 0.7em;">
           periodically report how many bytes were uploaded
@@ -160,7 +160,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     <tr>
       <td>
         <strong>
-          return_response_headers
+          return&#95;response&#95;headers
         </strong><br />
         <em style="font-size: 0.7em;">
           provide access to the headers of http response
@@ -176,7 +176,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     <tr>
       <td>
         <strong>
-          return_response_type
+          return&#95;response&#95;type
         </strong><br />
         <em style="font-size: 0.7em;">
         support http response of specific type </em>
@@ -191,7 +191,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     <tr>
       <td>
         <strong>
-          return_status_code
+          return&#95;status&#95;code
         </strong><br />
         <em style="font-size: 0.7em;">
         return http status code of the response </em>
@@ -206,7 +206,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     <tr>
       <td>
         <strong>
-          send_custom_headers
+          send&#95;custom&#95;headers
         </strong> <br />
         <em style="font-size: 0.7em;">
           send custom http header with the request
@@ -269,7 +269,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     <tr>
       <td>
         <strong>
-          send_binary_string
+          send&#95;binary&#95;string
         </strong><br />
         <em style="font-size: 0.7em;">
           send raw binary data (typically a binary string)
@@ -285,7 +285,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     <tr>
       <td>
         <strong>
-          send_browser_cookies
+          send&#95;browser&#95;cookies
         </strong><br />
         <em style="font-size: 0.7em;">
         send browser cookies with http request </em>
@@ -346,7 +346,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     <tr>
       <td>
         <strong>
-          summon_file_dialog
+          summon&#95;file&#95;dialog
         </strong> <br />
         <em style="font-size: 0.7em;">
         programmatically trigger file dialog </em>
@@ -374,7 +374,7 @@ The whole necessity of introducing additional operational mode arose from the fa
     </tr>
       <tr>
       <td>
-        <strong>use_http_method
+        <strong>use&#95;http&#95;method
         </strong><br />
         <em style="font-size: 0.7em;">use specific http method</em></td>
       <td width="40"><span style="color: #006600;">✔</span></td>
