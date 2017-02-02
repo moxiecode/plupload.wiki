@@ -5,7 +5,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [pluploadQueue(settings)](/moxiecode/plupload/blob/master/src/jquery.plupload.queue/jquery.plupload.queue.js#L13 "Defined at: src/jquery.plupload.queue/jquery.plupload.queue.js:13") 
+### [pluploadQueue(settings)](/moxiecode/plupload/blob/master/src\jquery.plupload.queue\jquery.plupload.queue.js#L13 "Defined at: src\jquery.plupload.queue\jquery.plupload.queue.js:13") 
 
 jQuery based implementation of the Plupload API - multi-runtime file uploading API.
 
@@ -92,7 +92,7 @@ __Example__
 	var uploader = $('#uploader').pluploadQueue();
 
 	uploader.bind('FilesAdded', function() {
-		
+
 		// Autostart
 		setTimeout(uploader.start, 1); // "detach" from the main thread
 	});

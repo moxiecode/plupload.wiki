@@ -3,41 +3,41 @@ _**Important!** This page is auto-generated from the comments in the source file
 ### Table of Contents
 * [Constructor](#Constructor-method)
 * [Methods](#methods)
-	* [start()](#start-method) 
-	* [stop()](#stop-method) 
-	* [enable()](#enable-method) 
-	* [disable()](#disable-method) 
-	* [getFile(id)](#getFile-method-id) 
-	* [getFiles()](#getFiles-method) 
-	* [removeFile(file)](#removeFile-method-file) 
-	* [clearQueue()](#clearQueue-method) 
-	* [getUploader()](#getUploader-method) 
-	* [refresh()](#refresh-method) 
-	* [notify(type, message)](#notify-method-typemessage) 
-	* [destroy()](#destroy-method) 
+	* [start()](#start-method)  
+	* [stop()](#stop-method)  
+	* [enable()](#enable-method)  
+	* [disable()](#disable-method)  
+	* [getFile(id)](#getFile-method-id)  
+	* [getFiles()](#getFiles-method)  
+	* [removeFile(file)](#removeFile-method-file)  
+	* [clearQueue()](#clearQueue-method)  
+	* [getUploader()](#getUploader-method)  
+	* [refresh()](#refresh-method)  
+	* [notify(type, message)](#notify-method-typemessage)  
+	* [destroy()](#destroy-method)  
 * [Events](#events)
-	* [ready](#ready-event)
-	* [selected](#selected-event)
-	* [removed](#removed-event)
-	* [started](#started-event)
-	* [stopped](#stopped-event)
-	* [progress](#progress-event)
-	* [uploaded](#uploaded-event)
-	* [complete](#complete-event)
-	* [viewchanged](#viewchanged-event)
-	* [error](#error-event)
+	* [ready](#ready-event) 
+	* [selected](#selected-event) 
+	* [removed](#removed-event) 
+	* [started](#started-event) 
+	* [stopped](#stopped-event) 
+	* [progress](#progress-event) 
+	* [uploaded](#uploaded-event) 
+	* [complete](#complete-event) 
+	* [viewchanged](#viewchanged-event) 
+	* [error](#error-event) 
 
 ## Constructor
 <a name="Constructor-method" />
-### [UI.Plupload(settings)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L22 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:22") 
+### [UI.Plupload(settings)](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L22 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:22") 
 
 jQuery UI based implementation of the Plupload API - multi-runtime file uploading API.
 
-To use the widget you must include _jQuery_ and _jQuery UI_ bundle (including `ui.core`, `ui.widget`, `ui.button`, 
+To use the widget you must include _jQuery_ and _jQuery UI_ bundle (including `ui.core`, `ui.widget`, `ui.button`,
 `ui.progressbar` and `ui.sortable`).
 
-In general the widget is designed the way that you do not usually need to do anything to it after you instantiate it. 
-But! You still can intervenue, to some extent, in case you need to. Although, due to the fact that widget is based on 
+In general the widget is designed the way that you do not usually need to do anything to it after you instantiate it.
+But! You still can intervenue, to some extent, in case you need to. Although, due to the fact that widget is based on
 _jQuery UI_ widget factory, there are some specifics. See examples below for more details.
 
 __Arguments__
@@ -158,7 +158,7 @@ __Example__
 
 	// Subscribing to the events...
 	// ... on initialization:
-	$('#uploader').plupload({ 
+	$('#uploader').plupload({
 		...
 		viewchanged: function(event, args) {
 			// stuff ...
@@ -175,27 +175,32 @@ __Example__
 ## Methods
 
 <a name="start-method" />
-### [start()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L661 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:661") 
+### [start()](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L665 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:665") 
+##### 
 
 Start upload. Triggers `start` event.
 
 <a name="stop-method" />
-### [stop()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L671 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:671") 
+### [stop()](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L675 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:675") 
+##### 
 
 Stop upload. Triggers `stop` event.
 
 <a name="enable-method" />
-### [enable()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L681 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:681") 
+### [enable()](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L685 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:685") 
+##### 
 
 Enable browse button.
 
 <a name="disable-method" />
-### [disable()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L692 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:692") 
+### [disable()](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L696 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:696") 
+##### 
 
 Disable browse button.
 
 <a name="getFile-method-id" />
-### [getFile(id)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L703 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:703") 
+### [getFile(id)](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L707 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:707") 
+##### 
 
 Retrieve file by its unique id.
 
@@ -205,12 +210,14 @@ __Arguments__
 Unique id of the file
 
 <a name="getFiles-method" />
-### [getFiles()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L721 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:721") 
+### [getFiles()](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L725 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:725") 
+##### 
 
 Return array of files currently in the queue.
 
 <a name="removeFile-method-file" />
-### [removeFile(file)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L732 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:732") 
+### [removeFile(file)](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L736 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:736") 
+##### 
 
 Remove the file from the queue.
 
@@ -220,17 +227,20 @@ __Arguments__
 File to remove, might be specified directly or by its unique id
 
 <a name="clearQueue-method" />
-### [clearQueue()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L746 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:746") 
+### [clearQueue()](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L750 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:750") 
+##### 
 
 Clear the file queue.
 
 <a name="getUploader-method" />
-### [getUploader()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L756 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:756") 
+### [getUploader()](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L760 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:760") 
+##### 
 
 Retrieve internal plupload.Uploader object (usually not required).
 
 <a name="refresh-method" />
-### [refresh()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L767 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:767") 
+### [refresh()](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L771 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:771") 
+##### 
 
 Trigger refresh procedure, specifically browse_button re-measure and re-position operations.
 Might get handy, when UI Widget is placed within the popup, that is constantly hidden and shown
@@ -238,7 +248,8 @@ again - without calling this method after each show operation, dialog trigger mi
 and disfunctional.
 
 <a name="notify-method-typemessage" />
-### [notify(type, message)](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L780 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:780") 
+### [notify(type, message)](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L784 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:784") 
+##### 
 
 Display a message in notification area.
 
@@ -250,7 +261,8 @@ Type of the message, either `error` or `info`
 The text message to display.
 
 <a name="destroy-method" />
-### [destroy()](/moxiecode/plupload/blob/master/src/jquery.ui.plupload/jquery.ui.plupload.js#L810 "Defined at: src/jquery.ui.plupload/jquery.ui.plupload.js:810") 
+### [destroy()](/moxiecode/plupload/blob/master/src\jquery.ui.plupload\jquery.ui.plupload.js#L814 "Defined at: src\jquery.ui.plupload\jquery.ui.plupload.js:814") 
+##### 
 
 Destroy the widget, the uploader, free associated resources and bring back original html.
 
@@ -259,6 +271,7 @@ Destroy the widget, the uploader, free associated resources and bring back origi
 ## Events
 <a name="ready-event" />
 ### ready
+##### 
 
 Dispatched when the widget is initialized and ready.
 
@@ -269,6 +282,7 @@ Uploader instance sending the event.
 
 <a name="selected-event" />
 ### selected
+##### 
 
 Dispatched when file dialog is closed.
 
@@ -281,6 +295,7 @@ Array of selected files represented by plupload.File objects
 
 <a name="removed-event" />
 ### removed
+##### 
 
 Dispatched when file dialog is closed.
 
@@ -293,6 +308,7 @@ Array of removed files represented by plupload.File objects
 
 <a name="started-event" />
 ### started
+##### 
 
 Dispatched when upload is started.
 
@@ -303,6 +319,7 @@ Uploader instance sending the event.
 
 <a name="stopped-event" />
 ### stopped
+##### 
 
 Dispatched when upload is stopped.
 
@@ -313,6 +330,7 @@ Uploader instance sending the event.
 
 <a name="progress-event" />
 ### progress
+##### 
 
 Dispatched during the upload process.
 
@@ -331,6 +349,7 @@ Number of percentage uploaded of the file.
 
 <a name="uploaded-event" />
 ### uploaded
+##### 
 
 Dispatched when file is uploaded.
 
@@ -345,6 +364,7 @@ Status constant matching the plupload states QUEUED, UPLOADING, FAILED, DONE.
 
 <a name="complete-event" />
 ### complete
+##### 
 
 Dispatched when upload of the whole queue is complete.
 
@@ -357,6 +377,7 @@ Array of uploaded files represented by plupload.File objects
 
 <a name="viewchanged-event" />
 ### viewchanged
+##### 
 
 Dispatched when the view is changed, e.g. from `list` to `thumbs` or vice versa.
 
@@ -369,6 +390,7 @@ Current view type.
 
 <a name="error-event" />
 ### error
+##### 
 
 Dispatched when error of some kind is detected.
 
