@@ -522,12 +522,12 @@ __Arguments__
 Uploader instance sending the event.
 * **file** `plupload.File`  
 File to be uploaded.
-* **POST** `Object`  
-params to be sent.
-* **current** `Blob`  
-Blob.
-* **current** `Offset`  
-Slice offset.
+* **args** `Object`  
+POST params to be sent.
+* **chunkBlob** `Blob`  
+Current blob.
+* **offset** `Offset`  
+Current offset.
 
 <a name="ChunkUploaded-event" />
 ### ChunkUploaded
