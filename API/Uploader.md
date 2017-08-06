@@ -23,7 +23,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 	* [getFile(id)](#getFile-method-id)  
 	* [addFile(file, [fileName])](#addFile-method-filefileName)  
 	* [removeFile(file)](#removeFile-method-file)  
-	* [splice(start, length)](#splice-method-startlength)  
+	* [splice([start=0], [length])](#splice-method-start0length)  
 	* [trigger(name, Multiple)](#trigger-method-nameMultiple)  
 	* [hasEventListener(name)](#hasEventListener-method-name)  
 	* [bind(name, fn, [scope], [priority=0])](#bind-method-namefnscopepriority0)  
@@ -283,23 +283,24 @@ __Arguments__
 * **file** `plupload.File|String`  
 File to remove from queue.
 
-<a name="splice-method-startlength" />
+<a name="splice-method-start0length" />
 
-### [splice(start, length)](/moxiecode/plupload/blob/master/src\plupload.js#L2107 "Defined at: src\plupload.js:2107") 
+### [splice([start=0], [length])](/moxiecode/plupload/blob/master/src\plupload.js#L2107 "Defined at: src\plupload.js:2107") 
 ##### 
 
-Removes part of the queue and returns the files removed. This will also trigger the FilesRemoved and QueueChanged events.
+Removes part of the queue and returns the files removed. This will also trigger the
+FilesRemoved and QueueChanged events.
 
 __Arguments__
 
-* **start** `Number`  
-(Optional) Start index to remove from.
-* **length** `Number`  
-(Optional) Lengh of items to remove.
+* **[start=0]** `Number`  
+Start index to remove from.
+* **[length]** `Number`  
+Number of files to remove (defaults to number of files in the queue).
 
 <a name="trigger-method-nameMultiple" />
 
-### [trigger(name, Multiple)](/moxiecode/plupload/blob/master/src\plupload.js#L2148 "Defined at: src\plupload.js:2148") 
+### [trigger(name, Multiple)](/moxiecode/plupload/blob/master/src\plupload.js#L2149 "Defined at: src\plupload.js:2149") 
 ##### 
 
 Dispatches the specified event name and its arguments to all listeners.
@@ -313,7 +314,7 @@ arguments to pass along to the listener functions.
 
 <a name="hasEventListener-method-name" />
 
-### [hasEventListener(name)](/moxiecode/plupload/blob/master/src\plupload.js#L2183 "Defined at: src\plupload.js:2183") 
+### [hasEventListener(name)](/moxiecode/plupload/blob/master/src\plupload.js#L2184 "Defined at: src\plupload.js:2184") 
 ##### 
 
 Check whether uploader has any listeners to the specified event.
@@ -325,7 +326,7 @@ Event name to check for.
 
 <a name="bind-method-namefnscopepriority0" />
 
-### [bind(name, fn, [scope], [priority=0])](/moxiecode/plupload/blob/master/src\plupload.js#L2191 "Defined at: src\plupload.js:2191") 
+### [bind(name, fn, [scope], [priority=0])](/moxiecode/plupload/blob/master/src\plupload.js#L2192 "Defined at: src\plupload.js:2192") 
 ##### 
 
 Adds an event listener by name.
@@ -343,7 +344,7 @@ Priority of the event handler - handlers with higher priorities will be called f
 
 <a name="unbind-method-namefn" />
 
-### [unbind(name, fn)](/moxiecode/plupload/blob/master/src\plupload.js#L2205 "Defined at: src\plupload.js:2205") 
+### [unbind(name, fn)](/moxiecode/plupload/blob/master/src\plupload.js#L2206 "Defined at: src\plupload.js:2206") 
 ##### 
 
 Removes the specified event listener.
@@ -357,14 +358,14 @@ Function to remove from listener.
 
 <a name="unbindAll-method" />
 
-### [unbindAll()](/moxiecode/plupload/blob/master/src\plupload.js#L2213 "Defined at: src\plupload.js:2213") 
+### [unbindAll()](/moxiecode/plupload/blob/master/src\plupload.js#L2214 "Defined at: src\plupload.js:2214") 
 ##### 
 
 Removes all event listeners.
 
 <a name="destroy-method" />
 
-### [destroy()](/moxiecode/plupload/blob/master/src\plupload.js#L2220 "Defined at: src\plupload.js:2220") 
+### [destroy()](/moxiecode/plupload/blob/master/src\plupload.js#L2221 "Defined at: src\plupload.js:2221") 
 ##### 
 
 Destroys Plupload instance and cleans after itself.
