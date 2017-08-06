@@ -256,6 +256,7 @@ Another option that is only applicable to JPEGs. Controls whether the meta heade
 In addition to file picking, Plupload supports dragging and dropping the files from the desktop. In Chrome 21+ it also supports dragging and dropping of the whole folders. It is worth to mention that files are still subjected to filtering according to the rules defined in the [filters](#filters) option.
 
 <a name="drop_element" />
+
 ### drop_element
 _Disabled by default_
 
