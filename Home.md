@@ -1,4 +1,5 @@
 <a name="backstory" />
+
 ### Backstory
 
 Plupload started in a time when uploading a file in a responsive and customizable manner was a real pain. 
@@ -20,6 +21,7 @@ and [XHR L2](http://www.w3.org/TR/XMLHttpRequest/) pollyfills (currently known u
 giving Plupload a chance to evolve further.
 
 <a name="structure" />
+
 ### Structure
 
 Currently, Plupload may be considered as consisting of three parts: low-level pollyfills, 
