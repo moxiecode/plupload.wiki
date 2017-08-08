@@ -199,6 +199,7 @@ You can read more about the chunking and the way to handle it on server-side in 
 ## Client-Side Image Resize
 
 <a name="resize" />
+
 ### resize
 
 _Disabled by default_
