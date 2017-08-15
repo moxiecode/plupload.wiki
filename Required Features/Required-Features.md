@@ -212,7 +212,7 @@ The whole necessity of introducing additional operational mode arose from the fa
         </em>
       </td>
       <td width="40"><span style="color: #006600;">✔</span></td>
-      <td width="40"><span style="color: #006600;">✔</span></td>
+      <td width="40"><span style="color: #006600;">✔</span> <sup><a href="#wiki-fn_12">[12]</a></sup></td>
       <td width="40"><span style="color: #cc0000;">✘</span></td>
       <td width="40"><span style="color: #cc0000;">✘</span></td>
       <td width="40"><span style="color: #006600;">✔</span></td>
@@ -418,4 +418,7 @@ The whole necessity of introducing additional operational mode arose from the fa
 <br />
 <a name="wiki-fn_11"></a>
 <sub>11. Only <em>GET</em> and <em>POST</em>.</sub>
+<br />
+<a name="wiki-fn_12"></a>
+<sub>12. Only for <em>POST</em> requests.</sub>
 <br />
