@@ -21,7 +21,6 @@ The whole necessity of introducing additional operational mode arose from the fa
     </tr>
   </thead>
   <tbody>
-
     <tr>
       <th>Capability</th>
       <td width="40"><sup>browser</sup></td>
