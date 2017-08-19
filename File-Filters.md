@@ -5,6 +5,7 @@
 * [Example: max\_img\_resolution](#max_img_resolution) - _filter out images that exceed the specified resolution_
 
 <a name="intro" />
+
 ### Introduction
 
 Plupload comes with a number of built-in filters that provide a way to restrict selection of files to only those that meet specific requirements. 
@@ -31,6 +32,7 @@ filters: {
 However you might need - more! For example, restrict files by minimum size, or something even more fancier, like not allowing images that exceed specific resolution, etc. For this purpose _(starting from version 2)_ we provide a way to define additional file filters, via a dedicated static method: [plupload.addFileFilter()](#add_file_filter).
 
 <a name="add_file_filter" />
+
 ### plupload.addFileFilter()
 
 [plupload.addFileFilter()](https://github.com/moxiecode/plupload/wiki/Plupload#wiki-addFileFilter-namecb-method) is used by the Plupload itself to define its internal file filters. For example this is how a definition for the `max_file_size` looks like:
@@ -38,6 +40,8 @@ However you might need - more! For example, restrict files by minimum size, or s
 ```javascript
 plupload.addFileFilter('max_file_size', function(maxSize, file, cb) {
 	var undef;
+
+	maxSize = plupload.parseSize(maxSize);
 
 	// Invalid file size
 	if (file.size !== undef && maxSize && file.size > maxSize) {
@@ -78,6 +82,7 @@ Once you define the filter, every consequent Plupload instance on the page will 
 Obviously if you want your filter to have any effect you should define it _before_ you create an instance of Plupload uploader.
 
 <a name="min_file_size" />
+
 ### Example: min\_file\_size
 
 For example let's create a filter that will not allow files to the queue if they are smaller than a specific size. We name it - `min_file_size`:
@@ -85,6 +90,8 @@ For example let's create a filter that will not allow files to the queue if they
 ```javascript
 plupload.addFileFilter('min_file_size', function(minSize, file, cb) {
 	var undef;
+	
+        minSize = plupload.parseSize(minSize);
 
 	// Invalid file size
 	if (file.size !== undef && minSize && file.size < minSize) {
@@ -110,6 +117,7 @@ filters: {
 From now on every file that is smaller than `100kb` will be filtered out.
 
 <a name="max_img_resolution" />
+
 ### Example: max\_img\_resolution
 
 As we've mentioned above, filters are asynchronous, but from [the example above](#min_file_size) it is not even clear why this might come in handy. So let's try something more _complicated_. Let's filter out the images depending on whether they exceed the specified resolution:
