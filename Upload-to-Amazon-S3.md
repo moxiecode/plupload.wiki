@@ -61,6 +61,7 @@ As always [there are some options](http://docs.aws.amazon.com/AmazonS3/latest/de
 What we say here is that we allow cross-domain access from any domain, using requests with any headers, via GET or POST. [Preflight requests](http://www.html5rocks.com/en/tutorials/cors/#toc-handling-a-not-so-simple-request) will be cached for 3000 secs.
 
 <a name="for-flash-runtime" />
+
 ### ... for Flash runtime
 
 To support cross-origin requests, Flash requires `crossdomain.xml` - special policy file at the root of your bucket with such content for example:
@@ -149,6 +150,7 @@ $policy = base64_encode(json_encode(array(
 As you see the Policy is simply [Base64 encoded JSON document](http://docs.aws.amazon.com/AmazonS3/latest/dev/HTTPPOSTExamples.html).
 
 <a name="generate-signature" />
+
 ### Generate Signature
 
 In addition to sending Policy you must sign your request with [HMAC-SHA1 encrypted](http://www.ietf.org/rfc/rfc2104.txt) and Base64 encoded [signature](http://docs.aws.amazon.com/AmazonS3/latest/dev/RESTAuthentication.html#ConstructingTheAuthenticationHeader).
@@ -167,6 +169,7 @@ $signature = base64_encode(hash_hmac('sha1', $policy, $secret, true));
 More details here: [Signing and Authenticating REST Requests](http://docs.aws.amazon.com/AmazonS3/latest/dev/RESTAuthentication.html)
 
 <a name="configure-plupload" />
+
 ## Configuring Plupload
 
 ```javascript
@@ -192,6 +195,7 @@ More details here: [Signing and Authenticating REST Requests](http://docs.aws.am
 }
 ```
 <a name="putting-together" />
+
 ## Putting it all together
 
 We bundle full PHP example with [the Plupload itself](https://github.com/moxiecode/plupload/blob/master/examples/jquery/s3.php).
