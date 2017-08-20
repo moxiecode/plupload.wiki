@@ -136,6 +136,7 @@ document.getElementById('start-upload').onclick = function() {
 ```
 
 <a name="full-example" />
+
 ### Full example
 
 ```html
