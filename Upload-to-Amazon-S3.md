@@ -16,6 +16,7 @@ So now it's possible.
   * [Putting it all together](#putting-together)
 
 <a name="disclaimer" />
+
 ## Disclaimer
 
 * We assume that you already have active [S3](http://aws.amazon.com/s3/) account.
@@ -23,11 +24,13 @@ So now it's possible.
 * This is a working draft. Suggestions are welcome.
   
 <a name="preface" />
+
 ## Preface
 
 Do not expect it to just work. It is definitely achievable, but still requires some effort (not that much though). Each runtime has its own specifics and requirements. Flash and Silverlight are similar in some sense and in general can share exactly the same configuration, both server- and client-side. But again - there's an option.
 
 <a name="prepare-server-side" />
+
 ## Prepare server-side (S3)
 
 First, you need to create a bucket. This may sound simple, but there are [some implications](http://docs.aws.amazon.com/AmazonS3/latest/dev/BucketRestrictions.html) to take into account, specifically do not use `.` (dot) character in the name of the bucket, as it causes weird problems (see [#779](https://github.com/moxiecode/plupload/issues/779)) for HTTPS connections.
@@ -35,6 +38,7 @@ First, you need to create a bucket. This may sound simple, but there are [some i
 **Note that you should NOT grant `Upload/Delete` permissions to `Everyone` on this bucket** (earlier versions of this tutorial stated otherwise). The whole point of sending a signed policy along with the request is to make uploads possible while keeping standard permissions. (If you grant permissions to everyone, uploading files is possible by just sending the file and the `key` parameter.)
 
 <a name="for-html5-runtime" />
+
 ### ... for HTML5 runtime
 
 In the `Permissions` section of the bucket there is an option to `Add CORS Configuration` (if you do not know what the CORS is - HTML5 Rocks has an [excellent write-up about it](http://www.html5rocks.com/en/tutorials/cors/)):
@@ -75,6 +79,7 @@ Again, we simply allow all domains here. You might want to restrict this to spec
 Finally, **do not forget** to make `crossdomain.xml` public - files do not automatically inherit bucket permissions and you have to do it manually.
 
 <a name="for-silverlight-runtime" />
+
 ### ... for Silverlight runtime
 
 In fact you can stop here and do nothing else for Silverlight. Although Silverlight uses its own _Security Policy File_ - `clientaccesspolicy.xml`, with slightly different format, for **the most generic case** (when all domains are allowed) it can fallback to `crossdomain.xml`. So it will basically make a request for `clientaccesspolicy.xml` and if it's not there it will request `crossdomain.xml` and try to use it.
@@ -100,11 +105,13 @@ But if you do not like that single `404 Not Found` in your network log, or you w
 You can familiarize yourself with the peculiarities of the process [here](http://msdn.microsoft.com/en-us/library/cc645032.aspx). 
 
 <a name="prepare-client-side" />
+
 ## Prepare Client-side
 
 To begin with, you require **Access Key ID** and **Secret Access Key** to encrypt and sign your request. You can generate both under _Security Credentials_ section of your AWS account.
 
 <a name="generate-policy" />
+
 ### Generate Policy
 
 In order to upload successfully to S3 you need to accompany each request with special Base64 encoded document - policy, or basically a set of rules your request should conform, if you don't - Amazon will reject it and respond with `403 Forbidden`. Additionally you need to sign your request with encrypted signature (more on this [below](#generate-signature)).
