@@ -7,6 +7,7 @@
      * [mime_types](#filters.mime_types) `[]`
      * [max_file_size](#filters.max_file_size) `0 (unlimited)`
      * [prevent_duplicates](#filters.prevent_duplicates) `false`
+     * [prevent_empty](#filters.prevent_empty) `true`
 * [Control the Request](#control-the-request)
   * [headers](#headers) `undefined`
   * [multipart](#multipart) `true`
@@ -67,6 +68,7 @@ Plupload comes with several built-in filters that provide a way to restrict a se
 * [mime_types](#filters.mime_types)
 * [max_file_size](#filters.max_file_size)
 * [prevent_duplicates](#filters.prevent_duplicates)
+* [prevent_empty](#filters.prevent_empty)
 
 It is also possible to define [custom file filters](https://github.com/moxiecode/plupload/wiki/File-Filters).
 
@@ -117,6 +119,15 @@ _Default:_ `false`
 If set to `true` the Plupload will not allow duplicates. Duplicates are detected by matching file's name and size.
 
 If violated, triggers `Error` event with the code of `plupload.FILE_DUPLICATE_ERROR`.
+
+<a name="filters.prevent_empty"></a>
+### filters.prevent_empty
+
+_Default:_ `true`
+
+Empty files are known to cause problems in some older browsers (like IE10), or third party shims (like  Silverlight), so a while ago we decided to filter them out by default. But as it turned out many users wanted to allow them anyway, so we transformed the constraint into the filter, that can be turned on or off.
+
+Being on by default, the filter will trigger `Error` event with the code of `plupload.FILE_SIZE_ERROR` every time it encounters an empty file.
 
 <a name="control-the-request" />
 
