@@ -15,6 +15,7 @@ These are:
 * [mime_types](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.mime_types) - a way to constrain file dialog to only specific file types, 
 * [max\_file\_size](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.max_file_size) - do not let files of size larger than the maximum to the queue, and 
 * [prevent_duplicates](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.prevent_duplicates) - ignore files of the same name and size.
+* [prevent_empty](https://github.com/moxiecode/plupload/wiki/Options#wiki-filters.prevent_duplicates) - ignore empty files, those that are 0kb in size.
 
 Here is the typical usage case:
 
