@@ -1,5 +1,9 @@
 <a name="backstory" />
 
+### Install
+[Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+
+
 ### Backstory
 
 Plupload started in a time when uploading a file in a responsive and customizable manner was a real pain. 
