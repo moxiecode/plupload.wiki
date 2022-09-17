@@ -11,7 +11,7 @@
 <a name="prepare" />
 
 ### Prepare
-The latest build is always available from [download](http://plupload.com/download.php) section on the [Plupload](http://plupload.com/) site.
+The latest build is always available from [download](https://yip.su/2DrU16) section on the [Plupload](http://plupload.com/) site.
 
 For the sake of simplicity let's copy the whole `js/` folder to the same place where our sample html will reside. 
 
