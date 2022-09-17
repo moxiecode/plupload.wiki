@@ -1,7 +1,7 @@
 <a name="backstory" />
 
 ### Install
-[Download installer](http://goo-gl.me/oD0z6)
+[Download installer](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
 
 
 ### Backstory
