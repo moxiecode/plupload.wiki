@@ -21,4 +21,4 @@
   * [Create a Fiddle](https://github.com/moxiecode/plupload/wiki/Create-a-Fiddle)
 * [Contributing](https://github.com/moxiecode/plupload/blob/master/readme.md#contribute)
 * [License](https://github.com/moxiecode/plupload/blob/master/readme.md#license)
-* [Contact Us](http://www.moxiecode.com/contact.php)
+* [Contact Us](https://www.tiny.cloud/contact/)
