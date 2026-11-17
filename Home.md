@@ -1,9 +1,5 @@
 <a name="backstory" />
 
-### Install
-[Download installer](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
-
-
 ### Backstory
 
 Plupload started in a time when uploading a file in a responsive and customizable manner was a real pain. 
